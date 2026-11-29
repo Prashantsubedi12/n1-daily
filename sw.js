@@ -1,7 +1,7 @@
 // Keep the app shell on one release until its replacement is ready to activate.
 const SCOPE = self.registration.scope;
 const PREFIX = 'n1daily:' + SCOPE + ':';
-const VERSION = PREFIX + 'v15';
+const VERSION = PREFIX + 'v16';
 const SHELL = [
   './',
   'index.html',
@@ -17,6 +17,7 @@ const SHELL = [
   'js/pages.js',
   'js/util.js',
   'js/speech.js',
+  'js/clips.js',
   'js/estimate.js',
   'js/coach.js',
   'js/game.js',
@@ -188,6 +189,23 @@ async function serveData(path, request) {
   return entry.res;
 }
 
+// The list of recorded 聴解 clips. Network first, last copy offline, and an empty list when there is
+// none yet, so the page simply falls back to the device voice. (The MP3s themselves bypass the
+// service worker: the page stores them, see js/speech.js.)
+const AUDIO_CACHE = 'n1daily-audio';
+async function serveAudioIndex(req) {
+  const cache = await caches.open(AUDIO_CACHE);
+  const key = absolute('audio/index.json');
+  try {
+    const res = await fetch(req, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(String(res.status));
+    await cache.put(key, res.clone());
+    return res;
+  } catch {
+    return (await cache.match(key)) || json({ version: 1, clips: [] });
+  }
+}
+
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET' || !req.url.startsWith(SCOPE)) return;
@@ -199,6 +217,11 @@ self.addEventListener('fetch', event => {
     const result = serveData(dataPath, req);
     event.respondWith(result);
     event.waitUntil(result.then(() => undefined));
+    return;
+  }
+
+  if (path === 'audio/index.json') {
+    event.respondWith(serveAudioIndex(req));
     return;
   }
 

@@ -233,6 +233,12 @@ function takeBackupStatus() {
   }
 }
 
+function audioLine() {
+  const { recorded, cached } = tts.audioInfo();
+  if (!recorded) return '録音の一覧を読み込み中…（オフラインでは端末の声を使います）';
+  return cached >= recorded ? `録音 ${recorded}本：すべてオフラインで再生できます` : `録音 ${recorded}本・この端末に保存済み ${cached}本`;
+}
+
 export function viewSettings(view) {
   const st = getState();
   const s = st.settings;
@@ -259,10 +265,15 @@ export function viewSettings(view) {
       ${tts.supported ? '' : '<p class="ng small">このブラウザは音声読み上げに対応していません。</p>'}
       <label class="switch"><input type="checkbox" id="examMode"${s.examMode ? ' checked' : ''}><span>本番モード（音声は1回だけ）</span></label>
       <label class="field"><span>速さ <b id="rateVal">${s.rate.toFixed(2)}</b></span><input type="range" id="rate" min="0.7" max="1.3" step="0.05" value="${s.rate}"></label>
-      <label class="field"><span>女性の声</span><select id="voiceF">${voiceOpts(s.voiceF)}</select></label>
-      <label class="field"><span>男性の声</span><select id="voiceM">${voiceOpts(s.voiceM)}</select></label>
+      <details class="small"><summary>端末の声を選ぶ（予備用）</summary>
+        <label class="field"><span>女性の声</span><select id="voiceF">${voiceOpts(s.voiceF)}</select></label>
+        <label class="field"><span>男性の声</span><select id="voiceM">${voiceOpts(s.voiceM)}</select></label>
+      </details>
       <button class="btn" id="testVoice">テスト再生</button>
-      <p class="small muted">${voices.length ? `日本語の声：${voices.length}種類。` : '日本語の声が見つかりません。'}iPhone：設定 → アクセシビリティ → 読み上げコンテンツ → 声 で Kyoko・Otoya（拡張）を追加。</p>
+      <p class="small muted">聴解は録音した音声（自然な声・男女）で流れます。録音がない問題だけ端末の声を使います。</p>
+      <button class="btn" id="audioDl">録音をすべてダウンロード（電車・オフライン用）</button>
+      <p class="small muted" id="audioStatus" role="status">${audioLine()}</p>
+      <p class="small muted">端末の声（予備）：${voices.length ? `${voices.length}種類` : 'なし'}</p>
     </section>
 
     <section class="card form" id="syncCard">
@@ -307,6 +318,16 @@ export function viewSettings(view) {
   });
   $('#voiceF').addEventListener('change', e => set('voiceF', e.target.value));
   $('#voiceM').addEventListener('change', e => set('voiceM', e.target.value));
+  $('#audioDl').addEventListener('click', async e => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    const status = $('#audioStatus');
+    await tts.ready;
+    await tts.prefetch(null, (done, total) => { status.textContent = `ダウンロード中… ${done}/${total}`; });
+    status.textContent = audioLine();
+    btn.disabled = false;
+  });
+  tts.ready.then(() => { const el = $('#audioStatus'); if (el) el.textContent = audioLine(); });
   $('#testVoice').addEventListener('click', () =>
     tts.speak([
       { who: 'F', text: '来週の会議の資料、もう準備できましたか。' },

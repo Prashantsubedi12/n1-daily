@@ -21,7 +21,7 @@ const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Conte
 const args = process.argv.slice(2);
 const urlArg = args.includes('--url') ? args[args.indexOf('--url') + 1] : null;
 
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.mp3': 'audio/mpeg' };
 
 function serve() {
   const server = createServer(async (req, res) => {
@@ -256,9 +256,29 @@ const flow = [
     await answerOne();
     await exitRound();
   }),
+  step('聴解: recorded voices play instead of the device voice', async () => {
+    await startMenu('listen');
+    await page.evaluate(() => { speechSynthesis.speak = () => { window.__ttsUsed = true; }; });
+    await tap('[data-act="play"]');
+    await page.waitForFunction(() => document.querySelector('#lnote')?.textContent.includes('再生中'), { timeout: 20000 });
+    const r = await page.evaluate(() => ({
+      tts: !!window.__ttsUsed,
+      mp3: performance.getEntriesByType('resource').filter(e => /\/audio\/[a-z0-9]+\.mp3$/.test(e.name)).length,
+    }));
+    if (r.tts) throw new Error('device TTS was used although recordings exist');
+    if (!r.mp3) throw new Error('no recorded clip was fetched');
+    // Every line, pause and choice plays through to the end.
+    await page.waitForFunction(() => document.querySelector('#lnote')?.textContent.includes('もう一度聞く'), { timeout: 180000 });
+    await answerOne();
+    await exitRound();
+  }),
   step('聴解: listening round renders and answers', async () => {
     await startMenu('listen');
-    await page.evaluate(() => { speechSynthesis.getVoices = () => []; });
+    // Neither recordings nor a device voice can play: the transcript fallback must appear.
+    await page.evaluate(() => {
+      speechSynthesis.getVoices = () => [];
+      HTMLMediaElement.prototype.play = () => Promise.reject(new DOMException('blocked', 'NotAllowedError'));
+    });
     await tap('[data-act="play"]');
     await tap('[data-act="transcript"]');
     await page.waitForSelector('.listen .script[open]');
@@ -383,6 +403,12 @@ const flow = [
   }),
   ...(!urlArg ? [step('offline: reload an installed shell with playable bank content', async () => {
     await page.waitForFunction(() => document.querySelector('#offlineReady')?.textContent.includes('オフライン'), { timeout: 20000 });
+    // 設定 → download every recording, as he would before the train.
+    await go('#/settings');
+    await tap('#audioDl');
+    await page.waitForFunction(() => document.querySelector('#audioStatus')?.textContent.includes('すべてオフライン'), { timeout: 180000 });
+    await go('#/');
+    await page.waitForSelector('.menu');
     testingOffline = true;
     // Stop the origin itself so navigation, modules and worker fetches all lose the network.
     await new Promise((resolve, reject) => {
@@ -394,6 +420,13 @@ const flow = [
       await page.waitForSelector('.menu');
       await startMenu('read');
       await page.waitForSelector('.passage');
+      await exitRound();
+      // Offline 聴解 still uses the recordings, not the device voice.
+      await startMenu('listen');
+      await page.evaluate(() => { speechSynthesis.speak = () => { window.__ttsUsed = true; }; });
+      await tap('[data-act="play"]');
+      await page.waitForFunction(() => document.querySelector('#lnote')?.textContent.includes('再生中'), { timeout: 20000 });
+      if (await page.evaluate(() => !!window.__ttsUsed)) throw new Error('offline listening fell back to device TTS');
       await exitRound();
     } catch (err) {
       const visible = await page.evaluate(() => document.querySelector('main')?.innerText || document.body?.innerText).catch(() => '');

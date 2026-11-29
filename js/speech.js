@@ -1,8 +1,14 @@
-// Text-to-speech for 聴解 using the device's Japanese voices (iOS: Kyoko/Otoya, Android: Google 日本語).
+// 聴解 audio. Recorded neural-voice clips (tools/audio.mjs → audio/) play first; the device's Japanese
+// TTS voice (iOS: Kyoko/Otoya, Android: Google 日本語) is the fallback when a clip is missing.
 
 import { getState } from './store.js';
+import { clipId, clipPath, clipsFor } from './clips.js';
 
-export const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+export { partsFor, clipsFor } from './clips.js';
+
+const ttsSupported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+const audioSupported = typeof Audio !== 'undefined';
+export const supported = ttsSupported || audioSupported;
 
 const FEMALE = /kyoko|o-?ren|nanami|haruka|ayumi|mizuki|sayaka|google/i;
 const MALE = /otoya|hattori|ichiro|keita|daichi|naoki|male|男/i;
@@ -17,10 +23,10 @@ function best(list) {
 }
 
 function refresh() {
-  if (!supported) return;
+  if (!ttsSupported) return;
   voices = speechSynthesis.getVoices().filter(v => /^ja([-_]|$)/i.test(v.lang));
 }
-if (supported) {
+if (ttsSupported) {
   refresh();
   speechSynthesis.addEventListener?.('voiceschanged', refresh);
 }
@@ -50,10 +56,10 @@ function chunks(text) {
 }
 
 // parts: [{who: 'F'|'M'|'N', text}]
-export function speak(parts, callbacks = {}) {
-  if (!supported) return false;
+function speakTTS(parts, callbacks = {}) {
   const { onStart, onEnd, onError } = typeof callbacks === 'function' ? { onEnd: callbacks } : callbacks;
   stop();
+  if (!ttsSupported) return false;
   refresh();
   if (!voices.length) return false;
   const roles = cast();
@@ -110,32 +116,188 @@ export function speak(parts, callbacks = {}) {
   return true;
 }
 
-export function stop() {
+function stopTTS() {
   clearTimeout(playback?.timer);
   playback = null;
-  if (supported) speechSynthesis.cancel();
+  if (ttsSupported) speechSynthesis.cancel();
 }
 
-// Builds the spoken sequence for a listening question, in test order.
-export function partsFor(q, order) {
-  const parts = [];
-  const other = s => (s === 'M' ? 'F' : 'M');
-  if (q.sub === 'response') {
-    for (const l of q.script) parts.push({ who: l.s, text: l.t });
-    const responder = other(q.script[q.script.length - 1].s);
-    order.forEach((orig, i) => {
-      parts.push({ who: 'N', text: `${i + 1}。` });
-      parts.push({ who: responder, text: q.choices[orig] });
-    });
-    return parts;
+// ---------------------------------------------------------------------------------------------
+// Recorded clips
+//
+// Clips are fetched by the page and kept in their own Cache Storage bucket (not the service
+// worker's versioned cache, so app updates don't throw 30 MB of audio away). Playback uses blob
+// URLs on one <audio> element: iOS needs the first play() inside the tap, and media served
+// through a service worker breaks Safari's range requests, so the service worker never sees them.
+
+const AUDIO_CACHE = 'n1daily-audio';
+const MANIFEST = 'audio/index.json';
+// 0.6 s of silence: unlocks the element inside the tap, and is the pause between lines.
+const GAP = 'data:audio/mpeg;base64,//NExAAAAANIAAAAAExBTUU0LjBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExFMAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKYAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQu//NExKwAAANIAAAAADBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
+
+let recorded = new Set(); // clip ids listed in audio/index.json
+const cached = new Set(); // clip ids already in Cache Storage (playable offline)
+let player = null;
+let clipRun = null;
+
+const hasCaches = () => typeof caches !== 'undefined';
+const url = id => new URL(clipPath(id), document.baseURI).href;
+const online = () => typeof navigator === 'undefined' || navigator.onLine !== false;
+
+async function loadManifest() {
+  if (!audioSupported || typeof fetch === 'undefined' || typeof document === 'undefined') return;
+  const store = hasCaches() ? await caches.open(AUDIO_CACHE).catch(() => null) : null;
+  let data = null;
+  try {
+    const res = await fetch(MANIFEST, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(String(res.status));
+    data = await res.clone().json();
+    await store?.put(new URL(MANIFEST, document.baseURI).href, res);
+  } catch {
+    const saved = await store?.match(new URL(MANIFEST, document.baseURI).href);
+    data = saved ? await saved.json().catch(() => null) : null;
   }
-  if (q.intro) parts.push({ who: 'N', text: q.intro });
-  for (const l of q.script) parts.push({ who: l.s, text: l.t });
-  if (q.ask) parts.push({ who: 'N', text: q.ask });
-  if (!q.printed) {
-    order.forEach((orig, i) => {
-      parts.push({ who: 'N', text: `${i + 1}。${q.choices[orig]}` });
-    });
+  if (data?.version === 1 && Array.isArray(data.clips)) recorded = new Set(data.clips);
+  if (store) {
+    for (const req of await store.keys()) {
+      const m = req.url.match(/audio\/([a-z0-9]+)\.mp3$/);
+      if (m) cached.add(m[1]);
+    }
   }
-  return parts;
+}
+export const ready = loadManifest().catch(() => {});
+
+export function audioInfo() {
+  return { recorded: recorded.size, cached: [...recorded].filter(id => cached.has(id)).length };
+}
+
+async function clipBlob(id) {
+  const store = hasCaches() ? await caches.open(AUDIO_CACHE).catch(() => null) : null;
+  const hit = await store?.match(url(id));
+  if (hit) return hit.blob();
+  const res = await fetch(clipPath(id));
+  if (!res.ok) throw new Error('clip ' + res.status);
+  if (store) {
+    await store.put(url(id), res.clone()).catch(() => {});
+    cached.add(id);
+  }
+  return res.blob();
+}
+
+// Downloads clips ahead of time so 聴解 works offline (on the train). Returns how many are stored.
+// With no ids, downloads every recording in audio/index.json.
+export async function prefetch(ids, onProgress) {
+  await ready;
+  const todo = [...new Set(ids || recorded)].filter(id => recorded.has(id) && !cached.has(id));
+  let done = 0;
+  const queue = [...todo];
+  const worker = async () => {
+    for (let id = queue.shift(); id; id = queue.shift()) {
+      await clipBlob(id).catch(() => {});
+      onProgress?.(++done, todo.length);
+    }
+  };
+  await Promise.all(Array.from({ length: 4 }, worker));
+  return audioInfo().cached;
+}
+
+export function prefetchQuestions(questions) {
+  const ids = questions.filter(q => q?.type === 'listening').flatMap(q => clipsFor(q).map(c => c.id));
+  if (ids.length) prefetch(ids).catch(() => {});
+}
+
+// Plays parts from recordings. Decided synchronously (inside the tap) so the TTS fallback can
+// still start in the same gesture when a clip is missing or we're offline without it.
+function canPlayClips(ids) {
+  if (!audioSupported || !ids.length || !ids.every(id => recorded.has(id))) return false;
+  return online() || ids.every(id => cached.has(id));
+}
+
+function speakClips(parts, ids, callbacks) {
+  const { onStart, onEnd, onError } = callbacks;
+  stop();
+  player ||= new Audio();
+  const audio = player;
+  const rate = getState().settings.rate || 1;
+  const run = { timer: null, started: false, urls: [], cancelled: false };
+  clipRun = run;
+  const alive = () => clipRun === run && !run.cancelled;
+  const finish = error => {
+    if (!alive()) return;
+    clearTimeout(run.timer);
+    clipRun = null;
+    audio.onended = audio.onerror = audio.onplaying = null;
+    run.urls.forEach(u => URL.revokeObjectURL(u));
+    if (error) {
+      // Nothing heard yet: the recordings can't play here, so hand over to the device voice.
+      if (!run.started && speakTTS(parts, callbacks)) return;
+      onError?.(error);
+    } else onEnd?.();
+  };
+  const watch = (ms, reason) => {
+    clearTimeout(run.timer);
+    run.timer = setTimeout(() => finish(reason), ms);
+  };
+  const playSrc = src => {
+    audio.src = src;
+    audio.defaultPlaybackRate = audio.playbackRate = src === GAP ? 1 : rate;
+    const p = audio.play();
+    p?.catch?.(err => finish(err?.name || 'audio-play-error'));
+  };
+
+  // Unlock the element inside the tap; real clips follow once loaded.
+  audio.onended = audio.onerror = audio.onplaying = null;
+  playSrc(GAP);
+  watch(15000, 'audio-load-timeout');
+
+  Promise.all(ids.map(clipBlob)).then(blobs => {
+    if (!alive()) return;
+    run.urls = blobs.map(b => URL.createObjectURL(b));
+    // Line, pause, line, pause … the gap also gives time to read the choices.
+    const queue = [];
+    run.urls.forEach((u, i) => {
+      queue.push(u);
+      if (i < run.urls.length - 1) queue.push(GAP);
+    });
+    let pos = -1;
+    const next = () => {
+      if (!alive()) return;
+      pos++;
+      if (pos >= queue.length) return finish();
+      watch(30000, 'audio-stall');
+      playSrc(queue[pos]);
+    };
+    audio.onplaying = () => {
+      if (!alive() || run.started || queue[pos] === GAP || pos < 0) return;
+      run.started = true;
+      onStart?.();
+    };
+    audio.onended = next;
+    audio.onerror = () => finish('audio-error');
+    // The unlock gap may still be playing; start the first line when it ends (or now if done).
+    if (audio.ended || audio.paused) next();
+  }, () => finish('audio-load-error'));
+  return true;
+}
+
+// parts: [{who: 'F'|'M'|'N', text}] — recordings when every clip exists, device TTS otherwise.
+export function speak(parts, callbacks = {}) {
+  const cbs = typeof callbacks === 'function' ? { onEnd: callbacks } : callbacks;
+  const ids = parts.map(p => clipId(p.who, p.text));
+  if (canPlayClips(ids)) return speakClips(parts, ids, cbs);
+  return speakTTS(parts, cbs);
+}
+
+export function stop() {
+  if (clipRun) {
+    clipRun.cancelled = true;
+    clearTimeout(clipRun.timer);
+    clipRun.urls.forEach(u => URL.revokeObjectURL(u));
+    clipRun = null;
+  }
+  if (player) {
+    player.onended = player.onerror = player.onplaying = null;
+    player.pause();
+  }
+  stopTTS();
 }

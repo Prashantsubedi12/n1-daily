@@ -105,6 +105,8 @@ export function startQuiz({ ids, start = 0, title = '', retry = false, context =
     slots: [],
   };
   saveDraft();
+  // Fetch this round's 聴解 recordings now, while there is signal, so they play offline later.
+  tts.prefetchQuestions(ids.map(id => DB.q[id]).filter(Boolean));
   showQuizRoute();
 }
 

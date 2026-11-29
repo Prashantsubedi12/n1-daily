@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-11-29",
+      "version": "v16",
+      "title": "聴解が自然な声に",
+      "detail": "聴解の音声を、端末の機械的な声から録音した自然な声（女性・男性の2人）に変えました。設定の「録音をすべてダウンロード」を押しておくと、電車でもオフラインで聞けます。録音がない問題だけ、今までどおり端末の声で流れます。"
+    },
+    {
       "date": "2026-11-07",
       "version": "v14",
       "title": "解答の同期が復活",

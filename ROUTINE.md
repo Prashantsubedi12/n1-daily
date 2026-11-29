@@ -22,5 +22,9 @@ Day 1 = 2026-10-29. Explanations: Japanese + one short English line (`en`).
    - Exactly one correct answer per question; distractors plausible but definitely wrong.
 4. Add the date to `data/index.json` → `daily`.
 5. `node tools/validate.mjs` must print OK and `node tools/freshness.mjs --date YYYY-MM-DD` must print FRESH. Fix every error.
+   Then record the new 聴解 lines: `node tools/audio.mjs` (free Microsoft neural voices via edge-tts; only new lines are
+   recorded; if `.venv` is missing, first run `python3 -m venv .venv && .venv/bin/pip install edge-tts`). It must end with
+   every clip recorded (exit 0). If edge-tts fails, still publish the set — those questions fall back to the phone's voice —
+   but say so in the commit message. Commit the new `audio/*.mp3` files and `audio/index.json` together with the set.
 6. Commit `daily: YYYY-MM-DD` and push straight to `main` (GitHub Pages serves it within minutes). No branches or PRs —
    a set that sits in a PR never reaches his phone (this happened on 2026-11-06).

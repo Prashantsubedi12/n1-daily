@@ -43,6 +43,8 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   touch the token handling except to fix a bug; touch the `progress` branch; delete his data;
   remove or break sync (js/sync.js) — without it the generator and you are blind (v13 did this by accident).
   The token lives in its own localStorage key (`n1daily.sync`) and must never go into backups or the progress state.
+- Never replace the recorded 聴解 audio (js/clips.js, audio/, tools/audio.mjs) with device TTS. The phone's voice is only
+  the fallback for a missing clip; he found it too robotic to practise with (2026-11-27).
 - You may also edit ROUTINE.md (the generator's content strategy) when the data says the mix is wrong —
   e.g. more 読解 when 読解 is the lowest section. That counts as one of your 2 changes.
 - If nothing is clearly worth changing, change nothing — then skip to step 5 and mark.
@@ -114,3 +116,6 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   guessing unknown words); 読解 has 1 answer and 聴解 0, so no section estimate yet; opened-but-no-answers on 11-08, a day
   with no daily file (generator skipped 11-08). If 読解/聴解 stay near zero next week, push them from 今日の最優先 or ROUTINE.md.
   Local + live smoke OK.
+- 2026-11-29 v16 (by hand): 聴解 plays recorded Microsoft neural voices (Nanami/Keita via edge-tts, 1 file per line in
+  audio/, cached per device in its own Cache Storage bucket, 設定 has a download-all button for offline). Device TTS is
+  the fallback. ROUTINE.md step 5 records new lines nightly.
