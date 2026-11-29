@@ -1,0 +1,648 @@
+{
+ "note": "Analysis of what past JLPT N1 (and old 1級) tests asked — names, counts and topics only. No question texts, passages or choices are stored: the tests are copyrighted (JEES / Japan Foundation). Questions in this app are original sentences written on these points.",
+ "built": "2026-11-29",
+ "howToUse": "tools/coverage.mjs reads this file and lists past-test points the app has too few questions on. The nightly generator (ROUTINE.md) writes new questions on those first.",
+ "sources": [
+  {
+   "id": "lw",
+   "title": "languageweb.net — N1 grammar that appeared on past tests (1級 1995–2009 + N1 2010-07…2023-12)",
+   "url": "https://www.languageweb.net/JLPT/N1/grammar.html",
+   "used": "220 pattern names. The session of each pattern is only inside images, so sessions are not recorded."
+  },
+  {
+   "id": "xdf2012",
+   "title": "新東方 review, 2020-12 N1 (grammar)",
+   "url": "https://xyz.xdf.cn/wuhan/riyu/test/202101/11141046.html"
+  },
+  {
+   "id": "xdf2012b",
+   "title": "新東方 review, 2020-12 N1 (grammar)",
+   "url": "https://xyz.xdf.cn/beijing/riyu/test/202012/11136184.html"
+  },
+  {
+   "id": "xdf2107",
+   "title": "新東方 review, 2021-07 N1 (vocab + grammar)",
+   "url": "https://liuxue.xdf.cn/language/japanese_ks/2875315.shtml"
+  },
+  {
+   "id": "xdf2107r",
+   "title": "新東方 review, 2021-07 N1 (reading)",
+   "url": "https://liuxue.xdf.cn/language/japanese_ks/2875290.shtml"
+  },
+  {
+   "id": "xdf2207",
+   "title": "新東方 review, 2022-07 N1 (vocab + grammar)",
+   "url": "https://xyz.xdf.cn/beijing/riyu/test/n1/202207/11995709.html"
+  },
+  {
+   "id": "xdf2407",
+   "title": "新東方 review, 2024-07 N1 (vocab + grammar + reading)",
+   "url": "https://xyz.xdf.cn/riyu/test/202407/13894030.html"
+  },
+  {
+   "id": "xdf2512",
+   "title": "新東方 blog on the 2025-12 N1 grammar item 〜ながらも",
+   "url": "https://liuxue.xdf.cn/blog/blog_7788223.shtml"
+  },
+  {
+   "id": "jlpt",
+   "title": "JLPT official N1 guideline (section aims) and the 2022-12 change notice",
+   "url": "https://jlpt.jp/cn/guideline/pdf/n1_cn.pdf"
+  }
+ ],
+ "limits": [
+  "Per-session lists exist publicly for only a few sessions (2020-12, 2021-07, 2022-07, 2024-07, one item of 2025-12). jlpt.jp was under maintenance on 2026-11-29; zhihu refused automated reading.",
+  "Question counts after 2022-12 come from the change notice as reported by the reviews; recheck on jlpt.jp when it is back."
+ ],
+ "format": {
+  "note": "Questions per section on one N1 test. after = since the 2022-12 session.",
+  "sections": [
+   {
+    "part": "言語知識",
+    "mondai": 1,
+    "name": "漢字読み",
+    "type": "kanji",
+    "before": 6,
+    "after": 6
+   },
+   {
+    "part": "言語知識",
+    "mondai": 2,
+    "name": "文脈規定",
+    "type": "context",
+    "before": 7,
+    "after": 7
+   },
+   {
+    "part": "言語知識",
+    "mondai": 3,
+    "name": "言い換え類義",
+    "type": "paraphrase",
+    "before": 6,
+    "after": 6
+   },
+   {
+    "part": "言語知識",
+    "mondai": 4,
+    "name": "用法",
+    "type": "usage",
+    "before": 6,
+    "after": 6
+   },
+   {
+    "part": "言語知識",
+    "mondai": 5,
+    "name": "文法形式の判断",
+    "type": "grammar",
+    "before": 10,
+    "after": 10
+   },
+   {
+    "part": "言語知識",
+    "mondai": 6,
+    "name": "文の組み立て",
+    "type": "order",
+    "before": 5,
+    "after": 5
+   },
+   {
+    "part": "言語知識",
+    "mondai": 7,
+    "name": "文章の文法",
+    "type": "textgrammar",
+    "before": 5,
+    "after": 4
+   },
+   {
+    "part": "読解",
+    "mondai": 8,
+    "name": "内容理解（短文）",
+    "type": "reading/short",
+    "before": 4,
+    "after": 4
+   },
+   {
+    "part": "読解",
+    "mondai": 9,
+    "name": "内容理解（中文）",
+    "type": "reading/mid",
+    "before": 9,
+    "after": 8,
+    "detail": "3 passages × 3 → 4 passages × 2"
+   },
+   {
+    "part": "読解",
+    "mondai": 10,
+    "name": "内容理解（長文）",
+    "type": "reading/long",
+    "before": 4,
+    "after": 4
+   },
+   {
+    "part": "読解",
+    "mondai": 11,
+    "name": "統合理解",
+    "type": "reading/integrated",
+    "before": 2,
+    "after": 2
+   },
+   {
+    "part": "読解",
+    "mondai": 12,
+    "name": "主張理解（長文）",
+    "type": "reading/long",
+    "before": 4,
+    "after": 4
+   },
+   {
+    "part": "読解",
+    "mondai": 13,
+    "name": "情報検索",
+    "type": "reading/info",
+    "before": 2,
+    "after": 2
+   },
+   {
+    "part": "聴解",
+    "mondai": 1,
+    "name": "課題理解",
+    "type": "listening/task",
+    "before": 6,
+    "after": 5
+   },
+   {
+    "part": "聴解",
+    "mondai": 2,
+    "name": "ポイント理解",
+    "type": "listening/point",
+    "before": 7,
+    "after": 6
+   },
+   {
+    "part": "聴解",
+    "mondai": 3,
+    "name": "概要理解",
+    "type": "listening/summary",
+    "before": 6,
+    "after": 5
+   },
+   {
+    "part": "聴解",
+    "mondai": 4,
+    "name": "即時応答",
+    "type": "listening/response",
+    "before": 14,
+    "after": 11
+   },
+   {
+    "part": "聴解",
+    "mondai": 5,
+    "name": "統合理解",
+    "type": "listening/integrated",
+    "before": 4,
+    "after": 3
+   }
+  ],
+  "time": "言語知識・読解 110 min; 聴解 60 → 55 min since 2022-12."
+ },
+ "sessions": {
+  "2020-12": {
+   "grammar": [
+    "〜ならでは",
+    "〜ばかりに",
+    "〜ている（経験）",
+    "〜ように（願い）",
+    "〜てまで",
+    "〜必要はない",
+    "何も〜ない",
+    "無理に"
+   ],
+   "notes": [
+    "Only one session in 2020 (July cancelled).",
+    "〜ならでは re-used from 2011-12; the 〜ように 組み立て item re-used from 2014-07.",
+    "Grammar easier than the two years before: standard points and re-used items."
+   ]
+  },
+  "2021-07": {
+   "grammar": [
+    "〜（よ）うとする",
+    "〜ばかりに",
+    "〜あまり",
+    "〜ないことはない",
+    "〜かねない",
+    "〜にすぎない",
+    "〜まい",
+    "〜を皮切りに",
+    "〜極まりない",
+    "〜だろうと〜だろうと",
+    "〜までもない",
+    "〜だろうに",
+    "〜のみならず",
+    "〜というところだ",
+    "〜に応える"
+   ],
+   "vocab": {
+    "kanji": [
+     "遺憾",
+     "閉鎖",
+     "貧富",
+     "治癒",
+     "心遣い",
+     "憤る"
+    ],
+    "context": [
+     "目先",
+     "施す",
+     "担う"
+    ],
+    "paraphrase": [
+     "ずれ込む",
+     "ろくに",
+     "寄与",
+     "スケール"
+    ],
+    "usage": [
+     "素早い",
+     "かたくな",
+     "なつく"
+    ]
+   },
+   "reading": [
+    "Short reading: 3 of 4 passages re-used (from 2011-12, 2012-12, 2016-07).",
+    "中文: one passage re-used from 2013-07; one essay on わかる／わからない (hard).",
+    "短文 business document: new, easier than usual."
+   ],
+   "notes": [
+    "〜極まりない also in 2010-07 and 2013-12; 〜だろうと〜だろうと from 2012-12.",
+    "ない-series (〜ないことはない, 〜かねない, 〜にすぎない, 〜まい) tested many times in 2010–2012 and 2016–2018.",
+    "Vocab re-used: 貧富・憤る (2013-12), 目先 (2010-12), 担う (2013-12), 寄与・スケール (2012-12), 素早い (2016-07), かたくな (2013-07)."
+   ]
+  },
+  "2022-07": {
+   "grammar": [
+    "〜ことから",
+    "〜そうだ",
+    "〜かというとそうではない",
+    "〜（よ）うと思って",
+    "いっさい〜ない",
+    "こそあ（文章の文法）",
+    "接続詞（文章の文法）",
+    "文末表現（文章の文法）"
+   ],
+   "vocab": {
+    "context": [
+     "しわざ"
+    ],
+    "usage": [
+     "遮断",
+     "ぎこちない"
+    ]
+   },
+   "notes": [
+    "High-frequency standard points; grammar easier than past years.",
+    "しわざ and 遮断 had appeared before; 3 of the 6 言い換え words had appeared before.",
+    "用法 (問題4) was the hardest vocab part."
+   ]
+  },
+  "2024-07": {
+   "grammar": [
+    "V可能形＋は＋する（まだ使えはするが）",
+    "〜にして",
+    "お越しになる（際は）",
+    "〜はともかく",
+    "〜のごとく",
+    "〜始末だ",
+    "単に〜だけのことだ",
+    "〜ことはない",
+    "〜見込み",
+    "〜たがる",
+    "〜に限って",
+    "〜を踏まえ",
+    "〜をはじめとする",
+    "〜つつも"
+   ],
+   "vocab": {
+    "context": [
+     "根底",
+     "返上",
+     "取り次ぐ",
+     "交錯",
+     "混同",
+     "連動",
+     "反発",
+     "難航",
+     "がやがや",
+     "じわじわ",
+     "足手まとい"
+    ],
+    "paraphrase": [
+     "委託する",
+     "すがすがしい",
+     "工面する",
+     "ぞんざい",
+     "うなだれる",
+     "打撃"
+    ],
+    "usage": [
+     "風潮",
+     "もたらす",
+     "撤回",
+     "補填",
+     "コンスタント",
+     "ずばり"
+    ]
+   },
+   "reading": [
+    "Topics: a critique of how teaching works; how to improve listening by copying pronunciation.",
+    "Reading felt hard; its share has grown since the reform."
+   ],
+   "notes": [
+    "Vocab and grammar not very hard; several N2-level words (もたらす, 委託, コンスタント).",
+    "Kanji misreads cost points: 誓約書 vs 契約書."
+   ]
+  },
+  "2025-12": {
+   "grammar": [
+    "〜ながらも"
+   ],
+   "notes": [
+    "Only this item is documented publicly."
+   ]
+  }
+ },
+ "recurring": [
+  {
+   "point": "〜ならでは",
+   "seen": [
+    "2011-12",
+    "2020-12"
+   ]
+  },
+  {
+   "point": "〜極まりない",
+   "seen": [
+    "2010-07",
+    "2013-12",
+    "2021-07"
+   ]
+  },
+  {
+   "point": "〜だろうと〜だろうと",
+   "seen": [
+    "2012-12",
+    "2021-07"
+   ]
+  },
+  {
+   "point": "〜ばかりに",
+   "seen": [
+    "2020-12",
+    "2021-07"
+   ]
+  },
+  {
+   "point": "いっさい〜ない",
+   "seen": [
+    "several past sessions",
+    "2022-07"
+   ]
+  },
+  {
+   "point": "〜ないことはない／〜かねない／〜にすぎない／〜まい",
+   "seen": [
+    "2010–2012",
+    "2016–2018",
+    "2021-07"
+   ]
+  }
+ ],
+ "trends": [
+  "Past items come back, sometimes word for word (grammar, vocab and whole reading passages). Mastering past points is the best use of time.",
+  "Grammar is mostly standard N1/N2 points, with N2-level points mixed in. Hard items are in 用法 and 文の組み立て.",
+  "Reading is the heaviest and hardest part; since 2022-12, 中文 is 4 shorter passages with 2 questions each.",
+  "Listening got shorter in 2022-12 (37 → 30 questions, 55 min).",
+  "July and December balance each other: an easy July is often followed by unusual words in December."
+ ],
+ "grammarOnPastTests": [
+  "～あっての",
+  "あるまじき～だ",
+  "いうにいえない",
+  "～いかんでは・～いかんによっては",
+  "～いかんにかかわらず・～いかんによらず",
+  "～いざしらず",
+  "いざ～となると",
+  "いっさいVない",
+  "～否めない",
+  "～言わずもがな",
+  "V（よ）うがVまいが",
+  "V（よ）うとVまいと",
+  "V（よ）うと（も）",
+  "V（よ）うとする",
+  "V（よ）うにも～ない",
+  "V（よ）うものなら",
+  "～かいがない・かいもない",
+  "～かいなか",
+  "～が欠かせない",
+  "～かぎりだ",
+  "Vが最後",
+  "Nかたがた",
+  "NがNだけに",
+  "～かたわら",
+  "かつ",
+  "～がてら",
+  "かというと",
+  "かとおもえば",
+  "Vがはやいか",
+  "～からある",
+  "Nからなる",
+  "～きらいがある",
+  "～きりがない",
+  "～極まりない",
+  "Vくらいなら",
+  "～のは～ぐらいのものだ",
+  "～こそ～が",
+  "こと",
+  "～ごとく・～かのごとく・～ごとき・～ごとし",
+  "～ことだし",
+  "～こととする",
+  "～こととて",
+  "Vことなしに",
+  "Vざる",
+  "～しかあるまい",
+  "V次第だ",
+  "Vしまつだ",
+  "Vじゃないか",
+  "Nずくめ",
+  "Vずじまいだ",
+  "Vずにいる",
+  "Vずにすむ",
+  "～すら",
+  "Nそのものだ",
+  "Vそばから",
+  "Vそびれた",
+  "V（たら・ば・なら）それまで（だ）",
+  "それを",
+  "VだけはV",
+  "～だけましだ",
+  "ただ～のみ",
+  "Vたつもり",
+  "たとえ～であれ",
+  "～だに",
+  "～たら～で",
+  "～たりとも～ない",
+  "Nたる",
+  "NだろうがNだろうが・NだろうとNだろうと",
+  "VつVつ",
+  "Vっこない",
+  "Aったらない",
+  "Vっぱなし",
+  "Vてからというもの",
+  "Vてしかるべきだ",
+  "Nでなくてなんだろう",
+  "Vては",
+  "VてはV、VてはV",
+  "～ではあるまいか",
+  "Nではあるまいし・Nじゃあるまいし",
+  "～てはかなわない",
+  "Vてばかりはいられない",
+  "Vてはならない",
+  "でもあるまい",
+  "でもしたら",
+  "Vてやまない",
+  "Nとあいまって",
+  "～とあって",
+  "～とあっては",
+  "Nとあれば",
+  "どうしたものか",
+  "NといいNといい",
+  "NというN",
+  "というか～というか",
+  "～というもの",
+  "Nといえども",
+  "～といったところだ",
+  "～といったらない",
+  "NといわずNといわず",
+  "～同然",
+  "どうやら～ようだ",
+  "～と思いきや",
+  "Nときたら",
+  "Vところで",
+  "Nとて",
+  "とのN",
+  "～とは",
+  "～とはいえ",
+  "～とばかり（に）",
+  "Nともいうべき",
+  "Vともなく・Vともなしに",
+  "～ともなると",
+  "ともなれば",
+  "どんな～も・どんな～であれ",
+  "Vないではおかない・Vずにはおかない",
+  "Vないではすまない・Vずにはすまない",
+  "Vないでもない",
+  "Vないともかぎらない",
+  "Vないまでも",
+  "Vないものか",
+  "Vないものでもない",
+  "～ながら（に）",
+  "～ながらも・～ながら（に）",
+  "Nなくして（は）",
+  "Vなくもない",
+  "Nなしに",
+  "～など～Vるものか",
+  "なにも～ない",
+  "Nならでは",
+  "～ならまだしも",
+  "Vなり",
+  "～なり～なり",
+  "～なりに・～なりの",
+  "～なんてもんじゃない",
+  "なんら～ない",
+  "Nにあたる",
+  "Nにあって",
+  "～に至って（は）",
+  "Nに至るまで",
+  "Nにおかれましては",
+  "～におよばず",
+  "Nにかかわる",
+  "～にかかる・～にかかっている",
+  "Nにかこつけて",
+  "Nにかたくない",
+  "～にこしたことはない",
+  "Nにして",
+  "Nにしてみれば",
+  "Nにすぎまい",
+  "Nに即して・Nに即した",
+  "～にたえない",
+  "Vに足る",
+  "Vにたりない",
+  "につけ",
+  "Nにとどまらず",
+  "Vにはあたらない",
+  "Nにひきかえ",
+  "Nにもまして",
+  "Nによらず",
+  "NぬきにVれない",
+  "Nの極み",
+  "～のなんのと",
+  "～のみか",
+  "はいいとしても",
+  "～はいうまでもない",
+  "Nはおろか",
+  "～ばかりで",
+  "～ばこそ",
+  "はたして～か",
+  "Nはどうあれ",
+  "Vべからざる",
+  "Vべからず",
+  "Vべく",
+  "Vべくもない",
+  "～ほどの～ではない",
+  "Vまいとして",
+  "まず～ない",
+  "～まで（して）",
+  "Vまでだ・Vまでのことだ",
+  "Vまでもない・Vまでもなく",
+  "Vまま（に）",
+  "Vままになる・Vままになっている",
+  "Nまみれ",
+  "まるで～ない",
+  "みこみだ",
+  "Nめく",
+  "NもN",
+  "Nもさることながら",
+  "～もってのほかだ",
+  "もっとも～が",
+  "～もっともだ",
+  "もともと",
+  "～ものと思われる",
+  "～ものを",
+  "Vや",
+  "Vや否や",
+  "～やむをえない",
+  "～やら",
+  "～ゆえ（に）",
+  "Vようと",
+  "Nを受けて",
+  "Nをおいて",
+  "Nをおして",
+  "Nを限りに",
+  "Nを皮切りに（して）",
+  "～を機に",
+  "～を禁じえない",
+  "Nを最後に",
+  "Nを控えて",
+  "Nを踏まえ（て）",
+  "Nを経て",
+  "Nをもって",
+  "Nをものともせず（に）",
+  "Nを余儀なくされる",
+  "Nをよそに",
+  "Vんがため（に）",
+  "～んじゃないか",
+  "～んじゃなかった",
+  "～んだって",
+  "～んだもん",
+  "Vんばかりの・Vんばかりだ"
+ ]
+}

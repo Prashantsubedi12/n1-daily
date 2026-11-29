@@ -3,6 +3,12 @@
   "entries": [
     {
       "date": "2026-11-29",
+      "version": "v19",
+      "title": "44 questions on points real N1 tests asked",
+      "detail": "I compared the app with what past N1 tests asked (2010–2025 reviews and a list of 220 grammar points used on past tests). The app had no questions on several points tests keep re-using, like 〜かねない, 〜にすぎない, 〜のみならず, 〜つつも and 〜に限って. 44 new original questions cover them, plus a 文章の文法 passage and 6 用法 words from recent tests. From tonight, the daily set also fills these gaps first."
+    },
+    {
+      "date": "2026-11-29",
       "version": "v18",
       "title": "Menus in English",
       "detail": "Home, menus, buttons and settings are now in English, so the screen is calmer. Questions, choices, passages, listening and explanations stay in Japanese, like the real test. To switch back: 設定 → 表示言語 / Menu language → 日本語."

@@ -126,3 +126,6 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
 - 2026-11-29 v17 (by hand): furigana on every explanation (`expR`, kuromoji at build time, toggle in 設定).
 - 2026-11-29 v18 (by hand): English menus by default (js/i18n.js), questions/explanations stay Japanese; smoke runs
   its first step in English and the rest in 日本語.
+- 2026-11-29 v19 (by hand): past-test research. `data/research/n1-past-patterns.json` (names, counts, topics only — no
+  real items), `tools/coverage.mjs` (section balance vs the real test + past-test grammar points with fewest questions),
+  `data/bank/past-points.json` (44 original questions on tier A/B points). ROUTINE.md uses coverage on review days.

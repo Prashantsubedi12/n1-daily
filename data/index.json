@@ -5,7 +5,7 @@
   "bank": [
     "bank/kanji.json",
     "bank/vocab.json",
-    "bank/grammar.json",
+    "bank/grammar.json", "bank/past-points.json",
     "bank/reading.json",
     "bank/listening.json",
     "bank/n2.json"
