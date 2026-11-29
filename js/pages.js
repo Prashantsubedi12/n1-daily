@@ -251,6 +251,9 @@ export function viewSettings(view) {
 
     <section class="card form">
       <div class="card-label">学習</div>
+      <label class="field"><span>表示言語 / Menu language</span>
+        <select id="uiLang"><option value="en"${s.ui !== 'ja' ? ' selected' : ''}>English (問題は日本語)</option><option value="ja"${s.ui === 'ja' ? ' selected' : ''}>日本語</option></select>
+      </label>
       <label class="field"><span>1日の目標</span>
         <select id="daily">${[30, 50, 80].map(n => `<option value="${n}"${s.daily === n ? ' selected' : ''}>${n}問（約${Math.round(n * 1.2)}分）</option>`).join('')}</select>
       </label>
@@ -307,6 +310,10 @@ export function viewSettings(view) {
   $('#daily').addEventListener('change', e => setDailyGoal(Number(e.target.value)));
   $('#showEn').addEventListener('change', e => set('showEn', e.target.checked));
   $('#furigana').addEventListener('change', e => set('furigana', e.target.checked));
+  $('#uiLang').addEventListener('change', e => {
+    set('ui', e.target.value);
+    location.reload();
+  });
   $('#sound').addEventListener('change', e => set('sound', e.target.checked));
   $('#mincho').addEventListener('change', e => set('mincho', e.target.checked));
   $('#big').addEventListener('change', e => {

@@ -1,7 +1,7 @@
 // Keep the app shell on one release until its replacement is ready to activate.
 const SCOPE = self.registration.scope;
 const PREFIX = 'n1daily:' + SCOPE + ':';
-const VERSION = PREFIX + 'v17';
+const VERSION = PREFIX + 'v18';
 const SHELL = [
   './',
   'index.html',
@@ -18,6 +18,7 @@ const SHELL = [
   'js/util.js',
   'js/speech.js',
   'js/clips.js',
+  'js/i18n.js',
   'js/estimate.js',
   'js/coach.js',
   'js/game.js',

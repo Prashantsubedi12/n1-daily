@@ -43,6 +43,10 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   touch the token handling except to fix a bug; touch the `progress` branch; delete his data;
   remove or break sync (js/sync.js) — without it the generator and you are blind (v13 did this by accident).
   The token lives in its own localStorage key (`n1daily.sync`) and must never go into backups or the progress state.
+- Menus are English by default (js/i18n.js translates what is on screen; 設定 → 表示言語 switches back to 日本語).
+  Any new UI text must get an English entry in js/i18n.js (PHRASES, or PATTERNS for text with numbers). Study content
+  (questions, choices, passages, scripts, explanations) stays Japanese and must stay inside the CONTENT selectors.
+  Explanations show furigana from `expR` (tools/furigana.mjs); keep 設定 → 解説にふりがな on by default.
 - Never replace the recorded 聴解 audio (js/clips.js, audio/, tools/audio.mjs) with device TTS. The phone's voice is only
   the fallback for a missing clip; he found it too robotic to practise with (2026-11-27).
 - You may also edit ROUTINE.md (the generator's content strategy) when the data says the mix is wrong —
@@ -119,3 +123,6 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
 - 2026-11-29 v16 (by hand): 聴解 plays recorded Microsoft neural voices (Nanami/Keita via edge-tts, 1 file per line in
   audio/, cached per device in its own Cache Storage bucket, 設定 has a download-all button for offline). Device TTS is
   the fallback. ROUTINE.md step 5 records new lines nightly.
+- 2026-11-29 v17 (by hand): furigana on every explanation (`expR`, kuromoji at build time, toggle in 設定).
+- 2026-11-29 v18 (by hand): English menus by default (js/i18n.js), questions/explanations stay Japanese; smoke runs
+  its first step in English and the rest in 日本語.

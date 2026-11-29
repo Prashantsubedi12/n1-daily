@@ -3,6 +3,12 @@
   "entries": [
     {
       "date": "2026-11-29",
+      "version": "v18",
+      "title": "Menus in English",
+      "detail": "Home, menus, buttons and settings are now in English, so the screen is calmer. Questions, choices, passages, listening and explanations stay in Japanese, like the real test. To switch back: 設定 → 表示言語 / Menu language → 日本語."
+    },
+    {
+      "date": "2026-11-29",
       "version": "v17",
       "title": "解説にふりがな",
       "detail": "解説の漢字すべてに、ふりがなを付けました。間違えた問題の解説も読めるようになります。いらないときは設定の「解説にふりがな」をオフにしてください。読みが間違っていたら ⚑ 問題を報告 で教えてください。"

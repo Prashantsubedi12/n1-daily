@@ -10,6 +10,7 @@ import * as sync from './sync.js';
 import { MIN_ANSWERS, MIN_TYPES, MIN_PASSAGES } from './estimate.js';
 import * as tts from './speech.js';
 import { mascot, greeting, ring, sparkle, confetti } from './coach.js';
+import { startI18n } from './i18n.js';
 
 const view = $('#view');
 let waitingWorker;
@@ -450,6 +451,7 @@ function renderPersistenceStatus() {
 async function boot() {
   document.addEventListener('n1daily:persistence-error', renderPersistenceStatus);
   load();
+  startI18n();
   renderPersistenceStatus();
   const st = getState();
   document.body.classList.toggle('big', !!st.settings.big);

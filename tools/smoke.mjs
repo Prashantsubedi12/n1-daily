@@ -173,6 +173,30 @@ async function exitRound() {
 }
 
 const flow = [
+  step('English menus by default; questions and explanations stay Japanese', async () => {
+    await page.goto(base + '#/', { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.menu-item');
+    await page.waitForFunction(() => document.querySelector('#tabbar a')?.textContent.trim() === 'Home');
+    assert.deepEqual(await page.$$eval('#tabbar a', links => links.map(a => a.textContent.trim())),
+      ['Home', 'New', 'Practice', 'Review', 'Stats']);
+    assert.match(await page.$eval('.sync-line', el => el.textContent), /Sync off/);
+    await tap('[data-menu="lang"]');
+    await page.waitForSelector('.choice:not([disabled])');
+    const q = await page.$eval('.qtext', el => el.textContent);
+    if (!/[\u3040-\u30ff\u3400-\u9fff]/.test(q)) throw new Error('question text was translated');
+    await pickAnswer();
+    await page.waitForSelector('.fb .exp');
+    const fb = await page.$eval('.fb', el => ({ head: el.querySelector('.fb-say b')?.textContent || '', exp: el.querySelector('.exp').textContent }));
+    if (!/Correct|Wrong/.test(fb.head)) throw new Error(`feedback head not in English: ${fb.head}`);
+    if (!/[\u3040-\u30ff\u3400-\u9fff]/.test(fb.exp)) throw new Error('explanation lost its Japanese');
+    await tap('[data-act="exit"]');
+    await page.waitForSelector('.menu');
+    // The rest of the flow checks Japanese labels: switch the menus to 日本語 (the page reloads).
+    await go('#/settings');
+    await page.waitForSelector('#uiLang');
+    await Promise.all([page.waitForNavigation({ waitUntil: 'domcontentloaded' }), page.select('#uiLang', 'ja')]);
+    await page.waitForFunction(() => document.querySelector('#tabbar a')?.textContent.trim() === 'ホーム');
+  }),
   step('home shows the coach, reading mission and all study shortcuts on mobile', async () => {
     await page.goto(base + '#/', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('.menu-item');
