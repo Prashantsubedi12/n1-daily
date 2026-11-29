@@ -226,6 +226,9 @@ const flow = [
     await startMenu('lang');
     await pickAnswer();
     await page.waitForSelector('.fb .momo');
+    // Explanations carry furigana over their kanji (設定 → 解説にふりがな, on by default).
+    const exp = await page.$eval('.fb .exp', el => ({ ruby: el.querySelectorAll('ruby rt').length, kanji: /[一-龯]/.test(el.textContent) }));
+    if (exp.kanji && !exp.ruby) throw new Error('explanation shows kanji without furigana');
     await page.waitForSelector('[data-act="report"]');
     await tap('[data-act="report"]');
     await page.waitForSelector('[data-reason]');

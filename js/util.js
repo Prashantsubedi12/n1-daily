@@ -9,6 +9,16 @@ export function esc(s = '') {
 //   __text__  underline (the word being asked about)
 //   **text**  bold
 //   ＿★＿     the starred blank in 文の組み立て,  ＿＿  a plain blank
+// {漢字|かんじ} (written by tools/furigana.mjs) → <ruby>. Run on already-escaped HTML.
+export function ruby(html = '') {
+  return html.replace(/\{([^|{}]+)\|([^{}]*)\}/g, '<ruby>$1<rt>$2</rt></ruby>');
+}
+
+// An explanation, with furigana when the question has it and the learner wants it.
+export function expHTML(q, furigana = true) {
+  return furigana && q.expR ? ruby(fmt(q.expR)) : fmt(q.exp || '');
+}
+
 export function fmt(s = '') {
   return esc(s)
     .replace(/＿★＿/g, '<span class="blank star">★</span>')

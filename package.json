@@ -11,6 +11,7 @@
     "smoke": "node tools/smoke.mjs"
   },
   "devDependencies": {
+    "kuromoji": "^0.1.2",
     "puppeteer-core": "^24.43.1"
   }
 }

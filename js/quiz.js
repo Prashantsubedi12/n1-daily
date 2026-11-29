@@ -3,7 +3,7 @@
 import { DB } from './data.js';
 import { getState, save, recordAttempt, setLucky, addFeedback, todayStr } from './store.js';
 import { secOf, typeLabel } from './engine.js';
-import { $, $$, esc, fmt, paras, mmss, shuffle, plain, toast, icon } from './util.js';
+import { $, $$, esc, fmt, paras, mmss, shuffle, plain, toast, icon, expHTML } from './util.js';
 import * as tts from './speech.js';
 import { mascot, reaction, summaryLine, ring, sparkle, confetti } from './coach.js';
 import { progress, todayQuests, newBadges, sound } from './game.js';
@@ -498,7 +498,7 @@ function renderFeedback(q, root, fresh = false, gain = 0) {
       </div>
       ${orderNote}
       ${q.type === 'reading' ? readingEvidence(q, chosen) : ''}
-      ${q.exp ? `<div class="exp">${fmt(q.exp)}</div>` : ''}
+      ${q.exp ? `<div class="exp">${expHTML(q, getState().settings.furigana)}</div>` : ''}
       ${q.en && showEn() ? `<div class="en">${esc(q.en)}</div>` : ''}
       ${q.type === 'listening' && !S.transcript ? scriptHTML(q) : ''}
       <div class="report-q" id="reportQ">${reported ? '<span class="small muted">この端末に記録しました。</span>' : `<button class="linkish" data-act="report">${icon('flag', 14)} 問題を報告</button>`}</div>

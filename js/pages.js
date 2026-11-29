@@ -7,7 +7,7 @@ import {
 import { MAX_BACKUP_BYTES } from './backup.js';
 import * as sync from './sync.js';
 import { TYPES, SUBS, SECTIONS, aggregate, rate, weakTags, wrongList, dueList, typeLabel, readingSpeed, secOf } from './engine.js';
-import { $, $$, esc, fmt, plain, pct, mmss, ago } from './util.js';
+import { $, $$, esc, fmt, plain, pct, mmss, ago, expHTML } from './util.js';
 import { questList } from './quiz.js';
 import * as tts from './speech.js';
 import { progress, badges, XP, todayQuests } from './game.js';
@@ -111,7 +111,7 @@ export function viewReview(view, runRound) {
           </summary>
           <div class="nb-body">
             ${q.q ? `<p>${fmt(q.q)}</p>` : ''}
-            ${q.exp ? `<p class="exp">${fmt(q.exp)}</p>` : ''}
+            ${q.exp ? `<p class="exp">${expHTML(q, getState().settings.furigana)}</p>` : ''}
             ${q.en && getState().settings.showEn ? `<p class="en">${esc(q.en)}</p>` : ''}
             <p class="small muted">解答 ${st.n}回・正解 ${st.c}回</p>
           </div>
@@ -255,6 +255,7 @@ export function viewSettings(view) {
         <select id="daily">${[30, 50, 80].map(n => `<option value="${n}"${s.daily === n ? ' selected' : ''}>${n}問（約${Math.round(n * 1.2)}分）</option>`).join('')}</select>
       </label>
       <label class="switch"><input type="checkbox" id="showEn"${s.showEn ? ' checked' : ''}><span>解説に英語の補足を表示</span></label>
+      <label class="switch"><input type="checkbox" id="furigana"${s.furigana ? ' checked' : ''}><span>解説にふりがな</span></label>
       <label class="switch"><input type="checkbox" id="mincho"${s.mincho ? ' checked' : ''}><span>問題文を明朝体に（本番と同じ）</span></label>
       <label class="switch"><input type="checkbox" id="big"${s.big ? ' checked' : ''}><span>文字を大きく</span></label>
       <label class="switch"><input type="checkbox" id="sound"${s.sound ? ' checked' : ''}><span>効果音</span></label>
@@ -305,6 +306,7 @@ export function viewSettings(view) {
   };
   $('#daily').addEventListener('change', e => setDailyGoal(Number(e.target.value)));
   $('#showEn').addEventListener('change', e => set('showEn', e.target.checked));
+  $('#furigana').addEventListener('change', e => set('furigana', e.target.checked));
   $('#sound').addEventListener('change', e => set('sound', e.target.checked));
   $('#mincho').addEventListener('change', e => set('mincho', e.target.checked));
   $('#big').addEventListener('change', e => {

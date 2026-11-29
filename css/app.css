@@ -324,6 +324,8 @@ details.help > summary.card-label { color: var(--sub); margin: 0; min-height: 44
 .fb-ok .fb-head > span { color: var(--ok); }
 .fb-ng .fb-head > span { color: var(--ng); }
 .exp { margin-top: 6px; font-size: 0.93em; }
+.exp ruby rt { font-size: 0.58em; color: var(--sub); font-weight: 400; letter-spacing: 0; }
+.exp:has(ruby), .fb .exp:has(ruby) { line-height: 2.1; }
 .en { font-size: 0.85em; color: var(--sub); font-style: italic; }
 .script { margin-top: 8px; font-size: 0.9em; }
 .script summary { cursor: pointer; color: var(--pri); font-weight: 600; }

@@ -77,6 +77,8 @@ function settings(value, defaults) {
   return copyFields({ ...defaults }, read(value, record), {
     daily: goal,
     showEn: x => typeof x === 'boolean',
+    furigana: x => typeof x === 'boolean',
+    ui: x => x === 'en' || x === 'ja',
     mincho: x => typeof x === 'boolean',
     big: x => typeof x === 'boolean',
     examMode: x => typeof x === 'boolean',

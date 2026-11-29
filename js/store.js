@@ -12,7 +12,7 @@ const INTERVALS = [1, 2, 4, 7, 15, 30];
 
 export const EXAM_DATE = '2026-12-06';
 // Shown in 設定 so we can tell which code a phone is running. Bump together with VERSION in sw.js.
-export const APP_VERSION = 'v16';
+export const APP_VERSION = 'v17';
 
 function defaults() {
   return {
@@ -22,6 +22,8 @@ function defaults() {
     settings: {
       daily: 50,
       showEn: true,
+      furigana: true, // ruby readings over kanji in explanations
+      ui: 'en',       // menus and labels: 'en' (English with key Japanese terms) or 'ja'
       mincho: false,
       big: false,
       examMode: false,
