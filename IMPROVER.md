@@ -132,3 +132,10 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
 - 2026-11-30 v20 (by hand): full English explanations (`enx`, shown under 解説 when showEn is on). tools/enx.mjs orders
   questions mistakes-first from origin/progress; nightly writes enx for every new question + 40 older ones. Seeded with
   his 26 wrong/slow questions + rd-001 + the whole 2026-11-30 set (65).
+- 2026-11-30 v21 (agent): gate active (3 finished rounds, 31 answers on 11-30). Bug in the data: all 3 聴解 answers
+  (tag round 〜ならまだしも/侮る) had pl:0, ~1s, assisted — tapped without ever playing the audio, so listening had 0 real
+  practice all-time. Fix: listening choices are disabled until ▶ starts (`listenLocked` in js/quiz.js; script fallback or
+  no-audio device unlocks), lnote says ▶で聞いてから答えよう, smoke checks the lock and answerOne presses ▶ first. Only one
+  change: data is one study day. First local smoke run timed out on the recorded-voice step (180s), then passed 3× in a row
+  and the baseline passed — treated as a cold-start flake; watch it. Live smoke OK. Watch next: real 聴解 answers with pl≥1,
+  and the trap 〜とばかりに→んばかりに (×2); 読解 speed ×1.11 of target on 短文.
