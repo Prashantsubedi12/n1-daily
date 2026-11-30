@@ -186,6 +186,7 @@ export function renderQuiz(root) {
   const n = S.items.length;
   const firstOfPassage = !!p && !S.passageTimes[p.id];
   const hiddenChoices = q.type === 'listening' && !q.printed && !S.transcript;
+  const locked = listenLocked(q);
   const longChoices = q.type === 'usage' || q.choices.some(c => c.length > 14);
   const order = q.type === 'order' && (q.q.match(/＿★＿|＿＿/g) || []).length === q.choices.length;
   if (!S.order.length) {
@@ -213,12 +214,12 @@ export function renderQuiz(root) {
     ${q.type === 'listening' ? listenHTML(q) : ''}
     ${q.q ? `<div class="qtext" id="qtext" tabindex="-1">${order ? orderText(q.q) : fmt(q.q)}</div>` : ''}
     ${order ? '<p class="small muted order-hint">タップで並べる・もう一度タップで戻す。★が答え。</p>' : ''}
-    <div class="choices${order ? ' tiles' : longChoices ? ' long' : ''}${hiddenChoices ? ' audio' : ''}">
+    <div class="choices${order ? ' tiles' : longChoices ? ' long' : ''}${hiddenChoices ? ' audio' : ''}${locked ? ' locked' : ''}">
       ${S.order
         .map((orig, i) =>
           order
             ? `<button class="tile" data-i="${orig}">${fmt(q.choices[orig])}</button>`
-            : `<button class="choice" data-i="${orig}"><span class="num">${i + 1}</span><span class="ct">${hiddenChoices ? '' : fmt(q.choices[orig])}</span></button>`,
+            : `<button class="choice" data-i="${orig}"${locked ? ' disabled' : ''}><span class="num">${i + 1}</span><span class="ct">${hiddenChoices ? '' : fmt(q.choices[orig])}</span></button>`,
         )
         .join('')}
     </div>
@@ -360,6 +361,12 @@ function scriptHTML(q, open = false) {
   return `<details class="script"${open ? ' open' : ''}><summary>スクリプト</summary>${lines}</details>`;
 }
 
+// 聴解: choices stay locked until the audio has started once, so a question can't be answered without listening.
+// Unlocked by the script fallback, or when this device can't play audio at all.
+function listenLocked(q) {
+  return q.type === 'listening' && !S.answer && !S.transcript && S.plays === 0 && tts.supported && S.audioStatus !== 'failed';
+}
+
 function playAudio(q, root) {
   const session = S;
   const pos = S.pos;
@@ -393,7 +400,7 @@ function updateAudio(root) {
   const busy = state === 'starting' || state === 'playing';
   const used = exam && !S.answer && state === 'complete';
   const texts = {
-    idle: exam ? '本番モード：再生は1回だけ' : '何度でも再生できます',
+    idle: S.plays === 0 && !S.answer ? '▶で聞いてから答えよう' : exam ? '本番モード：再生は1回だけ' : '何度でも再生できます',
     starting: '音声を準備中…',
     playing: '再生中…',
     complete: used ? '再生終了（本番モード）' : 'もう一度聞くには ▶',
@@ -407,12 +414,18 @@ function updateAudio(root) {
     play.disabled = busy || used;
   }
   $('[data-act="transcript"]', root).hidden = !!S.answer || !['failed', 'interrupted'].includes(state);
+  const q = DB.q[S.items[S.pos]?.id];
+  if (q && !S.answer) {
+    const locked = listenLocked(q);
+    $('.choices', root)?.classList.toggle('locked', locked);
+    $$('.choice', root).forEach(b => { b.disabled = locked; });
+  }
 }
 
 function answer(chosen, root) {
   const item = S.items[S.pos];
   const q = DB.q[item.id];
-  if (S.answer || !Number.isInteger(chosen) || chosen < 0 || chosen >= q.choices.length) return;
+  if (S.answer || !Number.isInteger(chosen) || chosen < 0 || chosen >= q.choices.length || listenLocked(q)) return;
   stopClock();
   tts.stop();
   const assisted = q.type === 'listening' && (S.transcript || S.plays !== 1 || S.audioStatus !== 'complete');

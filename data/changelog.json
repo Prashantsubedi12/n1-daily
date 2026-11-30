@@ -3,6 +3,12 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "version": "v21",
+      "title": "聴解は▶で聞いてから答える",
+      "detail": "11月30日の聴解3問は、音声を一度も再生しないまま約1秒で答えていて、聴く練習になっていませんでした。これからは ▶ を押すまで選択肢が押せません。音声が流れない端末では、今までどおりスクリプト練習で答えられます。"
+    },
+    {
+      "date": "2026-11-30",
       "version": "v20",
       "title": "Full English explanations, your mistakes first",
       "detail": "Under the Japanese 解説 there is now a full English explanation: why the answer is right, why the tempting choices are wrong, and a tip to remember it. It starts with the 26 questions you got wrong or were slow on, plus today's whole set. Every new set has them, and each night about 40 older questions get one, your mistakes first. Turn off in 設定 → 解説に英語の補足を表示."

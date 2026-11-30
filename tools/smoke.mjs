@@ -169,13 +169,18 @@ async function pickAnswer() {
 
 // Answers the current question, opens the explanation, moves on. Returns false when the round is over.
 async function answerOne() {
+  // 聴解 choices stay locked until ▶ was pressed (or the audio failed).
+  if (await page.$('.choices.locked')) {
+    await tap('[data-act="play"]');
+    await page.waitForSelector('.choice:not([disabled])', { timeout: 20000 });
+  }
   const has = await page.$('.choice:not([disabled]), .tile:not([disabled])');
   if (!has) return false;
   await pickAnswer();
   await page.waitForSelector('.fb');
   await checkEnx();
   await tap('[data-act="next"]');
-  await page.waitForFunction(() => document.querySelector('.choice:not([disabled]), .tile:not([disabled])') || document.querySelector('.summary'));
+  await page.waitForFunction(() => document.querySelector('.choice:not([disabled]), .tile:not([disabled]), .choices.locked') || document.querySelector('.summary'));
   return true;
 }
 
@@ -320,6 +325,9 @@ const flow = [
   }),
   step('聴解: listening round renders and answers', async () => {
     await startMenu('listen');
+    // Before ▶ is pressed the choices are locked, so a listening question can't be answered unheard.
+    await page.waitForSelector('.choices.locked .choice[disabled]');
+    if (await page.$('.choice:not([disabled])')) throw new Error('listening choices were answerable before the audio played');
     // Neither recordings nor a device voice can play: the transcript fallback must appear.
     await page.evaluate(() => {
       speechSynthesis.getVoices = () => [];

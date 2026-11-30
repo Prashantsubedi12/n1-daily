@@ -86,7 +86,7 @@ const PHRASES = {
   ホームへ: 'Home', 'この問題はまだ読み込めません。接続を確認して再読み込みしてください。': "This question can't load yet. Check your connection and reload.",
   'スクリプト練習。聴解の実力目安には含まれません。': "Script practice. Doesn't count toward your listening estimate.",
   スクリプトで練習する: 'Practise with the script', スクリプト: 'Script', 音声を再生: 'Play audio',
-  '本番モード：再生は1回だけ': 'Exam mode: plays once', 何度でも再生できます: 'Play as often as you like', '音声を準備中…': 'Preparing audio…',
+  '本番モード：再生は1回だけ': 'Exam mode: plays once', 何度でも再生できます: 'Play as often as you like', '▶で聞いてから答えよう': 'Press ▶ and listen before you answer', '音声を準備中…': 'Preparing audio…',
   '再生中…': 'Playing…', '再生終了（本番モード）': 'Finished (exam mode)', 'もう一度聞くには ▶': 'Press ▶ to listen again',
   '再生が中断されました。もう一度再生できます。': 'Playback stopped. You can play it again.',
   '日本語の音声を再生できませんでした。再試行するか、スクリプト練習を選べます。': "Couldn't play the audio. Try again, or practise with the script.",

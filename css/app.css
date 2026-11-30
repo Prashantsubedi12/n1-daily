@@ -288,6 +288,7 @@ details.help > summary.card-label { color: var(--sub); margin: 0; min-height: 44
   cursor: pointer; line-height: 1.6; transition: border-color 0.15s, background 0.15s;
 }
 .choices.audio .choice { justify-content: center; font-size: 1.1em; }
+.choices.locked .choice { opacity: 0.45; cursor: not-allowed; }
 .choice .num {
   flex: none; width: 24px; height: 24px; border-radius: 50%;
   display: grid; place-items: center; font-size: 0.75em; font-weight: 700;
