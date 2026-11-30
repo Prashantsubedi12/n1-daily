@@ -147,6 +147,7 @@ for (const f of files) {
     if (new Set(q.choices).size !== q.choices.length) err(w, 'duplicate choices');
     if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.choices.length) err(w, `answer index ${q.answer} out of range`);
     if (!str(q.exp)) err(w, 'missing explanation (exp)');
+    if (q.enx !== undefined && !str(q.enx)) err(w, 'enx (English explanation) must be a nonempty string');
 
     if (q.type === 'listening') {
       if (!Array.isArray(q.script) || !q.script.length) err(w, 'listening needs script');

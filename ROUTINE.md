@@ -1,7 +1,7 @@
 # Daily generator — instructions for the scheduled Claude run (~23:10 JST, writes the next day's set)
 
 Goal: get Prashant from 81 → 100+/180 on JLPT N1, **2026-12-06**. Weakest section: 読解.
-Day 1 = 2026-10-29. Explanations: Japanese + one short English line (`en`).
+Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`) + a full English explanation (`enx`).
 
 1. `git pull` and `git fetch origin progress`
 2. `node tools/analyze.mjs` → read the whole report: estimated score per section, accuracy by type, weak tags, recent mistakes with the wrong choice picked, reading speed, traps (same wrong option twice), forgotten items, slow-but-correct items, and reported questions.
@@ -26,6 +26,9 @@ Day 1 = 2026-10-29. Explanations: Japanese + one short English line (`en`).
    - 文の組み立て (`type: "order"`): set `order` to the correct sequence of zero-based choice indices, with `answer` = the index in the ★ slot.
    - Reading: check every answer against the passage; put the exact sentence that proves it in `exp` when it helps.
    - Exactly one correct answer per question; distractors plausible but definitely wrong.
+   - Every new question gets `enx`: 2–4 plain English sentences (40–700 chars) that say why the answer is right,
+     why the tempting wrong choices are wrong, and one memory hook or the clue in the text. Japanese words may appear
+     with their reading, but the sentence is English. He reads Japanese slowly (N2), so this is how he learns from mistakes.
    - Past tests are copyrighted: use the research file for *which points* to test, never to reproduce a real item.
      Write every sentence, passage and script yourself.
 4. Add the date to `data/index.json` → `daily`.
@@ -36,5 +39,9 @@ Day 1 = 2026-10-29. Explanations: Japanese + one short English line (`en`).
    recorded; if `.venv` is missing, first run `python3 -m venv .venv && .venv/bin/pip install edge-tts`). It must end with
    every clip recorded (exit 0). If edge-tts fails, still publish the set — those questions fall back to the phone's voice —
    but say so in the commit message. Commit the new `audio/*.mp3` files and `audio/index.json` together with the set.
+   Then English explanations for older questions, his mistakes first: `node tools/enx.mjs --next 40` prints the next 40
+   (wrong answers newest first, then slow/まぐれ, then newest sets). Write `[{"id","enx"}]` to a scratch file and run
+   `node tools/enx.mjs --apply <file>`; it refuses glosses, markup or mostly-Japanese text. If the run is short on
+   budget, do at least the ones he answered wrong.
 6. Commit `daily: YYYY-MM-DD` and push straight to `main` (GitHub Pages serves it within minutes). No branches or PRs —
    a set that sits in a PR never reaches his phone (this happened on 2026-11-06).

@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-11-30",
+      "version": "v20",
+      "title": "Full English explanations, your mistakes first",
+      "detail": "Under the Japanese 解説 there is now a full English explanation: why the answer is right, why the tempting choices are wrong, and a tip to remember it. It starts with the 26 questions you got wrong or were slow on, plus today's whole set. Every new set has them, and each night about 40 older questions get one, your mistakes first. Turn off in 設定 → 解説に英語の補足を表示."
+    },
+    {
       "date": "2026-11-29",
       "version": "v19",
       "title": "44 questions on points real N1 tests asked",

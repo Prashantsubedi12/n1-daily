@@ -500,6 +500,7 @@ function renderFeedback(q, root, fresh = false, gain = 0) {
       ${q.type === 'reading' ? readingEvidence(q, chosen) : ''}
       ${q.exp ? `<div class="exp">${expHTML(q, getState().settings.furigana)}</div>` : ''}
       ${q.en && showEn() ? `<div class="en">${esc(q.en)}</div>` : ''}
+      ${q.enx && showEn() ? `<div class="enx" lang="en">${esc(q.enx)}</div>` : ''}
       ${q.type === 'listening' && !S.transcript ? scriptHTML(q) : ''}
       <div class="report-q" id="reportQ">${reported ? '<span class="small muted">この端末に記録しました。</span>' : `<button class="linkish" data-act="report">${icon('flag', 14)} 問題を報告</button>`}</div>
     </div>`;

@@ -129,3 +129,6 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
 - 2026-11-29 v19 (by hand): past-test research. `data/research/n1-past-patterns.json` (names, counts, topics only — no
   real items), `tools/coverage.mjs` (section balance vs the real test + past-test grammar points with fewest questions),
   `data/bank/past-points.json` (44 original questions on tier A/B points). ROUTINE.md uses coverage on review days.
+- 2026-11-30 v20 (by hand): full English explanations (`enx`, shown under 解説 when showEn is on). tools/enx.mjs orders
+  questions mistakes-first from origin/progress; nightly writes enx for every new question + 40 older ones. Seeded with
+  his 26 wrong/slow questions + rd-001 + the whole 2026-11-30 set (65).

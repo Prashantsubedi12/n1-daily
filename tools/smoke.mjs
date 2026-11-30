@@ -95,6 +95,24 @@ const go = async hash => {
 };
 const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('n1daily.v1') || '{}'));
 
+// English explanations (enx) by question id, to check they show under 解説 whenever a question has one.
+const ENX = {};
+{
+  const index = JSON.parse(await readFile(join(ROOT, 'data', 'index.json'), 'utf8'));
+  for (const f of [...index.bank, ...index.daily.map(d => `daily/${d}.json`)]) {
+    const doc = JSON.parse(await readFile(join(ROOT, 'data', f), 'utf8').catch(() => '{}'));
+    for (const q of doc.questions || []) if (q.enx) ENX[q.id] = q.enx;
+  }
+}
+let enxSeen = 0;
+async function checkEnx() {
+  const id = (await state()).log?.at(-1)?.id;
+  if (!ENX[id]) return;
+  const shown = await page.$eval('.fb', el => el.querySelector('.enx')?.textContent || '');
+  if (shown !== ENX[id]) throw new Error(`English explanation missing or wrong for ${id}`);
+  enxSeen++;
+}
+
 async function checkPalette(scheme, expected) {
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: scheme }]);
   const palette = await page.evaluate(keys => {
@@ -155,6 +173,7 @@ async function answerOne() {
   if (!has) return false;
   await pickAnswer();
   await page.waitForSelector('.fb');
+  await checkEnx();
   await tap('[data-act="next"]');
   await page.waitForFunction(() => document.querySelector('.choice:not([disabled]), .tile:not([disabled])') || document.querySelector('.summary'));
   return true;
@@ -475,4 +494,5 @@ if (problems.length) {
   console.log(`\nSMOKE FAILED (${base})\n- ` + [...new Set(problems)].join('\n- '));
   process.exit(1);
 }
+console.log(`\nEnglish explanations checked on ${enxSeen} question(s)`);
 console.log(`\nSMOKE OK (${base})`);

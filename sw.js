@@ -1,7 +1,7 @@
 // Keep the app shell on one release until its replacement is ready to activate.
 const SCOPE = self.registration.scope;
 const PREFIX = 'n1daily:' + SCOPE + ':';
-const VERSION = PREFIX + 'v19';
+const VERSION = PREFIX + 'v20';
 const SHELL = [
   './',
   'index.html',

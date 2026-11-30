@@ -113,6 +113,7 @@ export function viewReview(view, runRound) {
             ${q.q ? `<p>${fmt(q.q)}</p>` : ''}
             ${q.exp ? `<p class="exp">${expHTML(q, getState().settings.furigana)}</p>` : ''}
             ${q.en && getState().settings.showEn ? `<p class="en">${esc(q.en)}</p>` : ''}
+            ${q.enx && getState().settings.showEn ? `<p class="enx" lang="en">${esc(q.enx)}</p>` : ''}
             <p class="small muted">解答 ${st.n}回・正解 ${st.c}回</p>
           </div>
         </details></li>`;
