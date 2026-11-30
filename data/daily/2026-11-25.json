@@ -631,7 +631,7 @@
           "3": "2人とも一般料金で計算している。"
         }
       },
-      "exp": "父（70歳）はプール一般500円の半額で250円、娘（高校生）は250円。250円＋250円＝500円。12月29日は17時まで開館している。", "expR": "{父|ちち}（70{歳|さい}）はプール{一般|いっぱん}500{円|えん}の{半額|はんがく}で250{円|えん}、{娘|むすめ}（{高校生|こうこうせい}）は250{円|えん}。250{円|えん}＋250{円|えん}＝500{円|えん}。12{月|つき}29{日|にち}は17{時|じ}まで{開館|かいかん}している。",
+      "exp": "父（70歳）はプール一般500円の半額で250円、娘（高校生）は250円。250円＋250円＝500円。12月29日は17時まで開館している。", "expR": "{父|ちち}（70{歳|さい}）はプール{一般|いっぱん}500{円|えん}の{半額|はんがく}で250{円|えん}、{娘|むすめ}（{高校生|こうこうせい}）は250{円|えん}。250{円|えん}＋250{円|えん}＝500{円|えん}。12{月|つき}29{日|にち}は17{時|じ}まで{開館|かいかん}している。", "enx": "The father is 70, so he pays half the adult pool price: 500 yen becomes 250 yen. The daughter is a high-school student, so she pays the student price of 250 yen. 250 + 250 = 500 yen. December 29 is a short-hours day but still open, so the visit is possible. Read the small ※ notes: discounts hide there.",
       "en": "Father 250 (half of 500) + daughter 250 = 500 yen.",
       "level": "N1",
       "id": "d1125-30"
@@ -657,7 +657,7 @@
           "3": "初めての人は講習を受ける必要がある。回数券があっても同じ。"
         }
       },
-      "exp": "30日は「9:00〜17:00」で、初めての人は講習（10:00か15:00）を受ける必要がある。21時まで開いているのは12月28日までなので、2は誤り。", "expR": "30{日|にち}は「9:00〜17:00」で、{初|はじ}めての{人|ひと}は{講習|こうしゅう}（10:00か15:00）を{受|う}ける{必要|ひつよう}がある。21{時|じ}まで{開|ひら}いているのは12{月|つき}28{日|にち}までなので、2は{誤|あやま}り。",
+      "exp": "30日は「9:00〜17:00」で、初めての人は講習（10:00か15:00）を受ける必要がある。21時まで開いているのは12月28日までなので、2は誤り。", "expR": "30{日|にち}は「9:00〜17:00」で、{初|はじ}めての{人|ひと}は{講習|こうしゅう}（10:00か15:00）を{受|う}ける{必要|ひつよう}がある。21{時|じ}まで{開|ひら}いているのは12{月|つき}28{日|にち}までなので、2は{誤|あやま}り。", "enx": "On December 30 the gym is open only 9:00 to 17:00, and first-time users of the training room must take the free 30-minute lesson at 10:00 or 15:00. So he must finish the lesson and his workout before 17:00. The 21:00 closing applies only until December 28, the lesson is free, and a coupon book doesn't skip the lesson.",
       "en": "On Dec 30 it closes at 17:00, so he must do the session and finish before then.",
       "level": "N1",
       "id": "d1125-31"

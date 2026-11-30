@@ -1,0 +1,916 @@
+{
+  "date": "2026-12-01",
+  "day": 34,
+  "report": "Day 34 🗓️ 試験まであと5日（12/6）。昨日は31問で77%👏 漢字の読みは85%まで上がった！ミスは「〜とばかりに」で2回とも「んばかりに」を選んだ（同じワナ×2⚠️）、「翻す」を「くつがえす」と読んだ、聴解の即時応答で「〜ならまだしも」「侮る」を逆の意味に取った、の3つ。\n今日は前半10問で弱点（とばかりに⇔んばかりに・をいいことに・ならまだしも・覆す・侮る・欺く）、続いて実際のN1に出たのにまだ練習していない文法10問（〜か否か・〜が欠かせない・相手が相手だけに・〜かと思えば・〜きりがない・〜くらいなら・〜からなる・かつ など）🎯\n読解は短文2つ（聞き返す勇気／健康診断のお知らせ）＋中文（物を直して使う）＋情報検索（市民講座）📖 聴解6問、要旨問題2つ🎧 読む速さは1分92字で、目標時間より1割オーバー⏱️\nコツ💡：「とばかりに」の前には“心の中のセリフ”が来る（待ってました・今がチャンス・どうだ見たか）。「んばかりに」の前は動詞のない形（泣かん・言わん・あふれん）＝「今にも〜しそう」。セリフが見えたら「と」！",
+  "focus": [
+    "弱点（文法）：〜とばかりに ⇔ 〜んばかりに・〜をいいことに・〜ならまだしも",
+    "弱点（語彙）：覆す（くつがえす）・真っ当・侮る・欺く",
+    "過去問で出た文法：〜か否か・〜が欠かせない・NがNだけに・〜かと思えば・〜きりがない・〜くらいなら・〜からなる・かつ・〜ぐらいのものだ・〜こそ〜が",
+    "読解：短文×2＋中文＋情報検索",
+    "聴解：即時応答2・ポイント理解1・課題理解1・概要理解2"
+  ],
+  "passages": [
+    {
+      "id": "rd-s59",
+      "kind": "short",
+      "title": "聞き返す勇気",
+      "target": 150,
+      "text": "会議で相手の話がよくわからなかったとき、その場で聞き返すのは案外難しい。話の流れを止めてしまうのではないか、理解が遅いと思われるのではないか。そう考えて、わかったふりをしてうなずいてしまう人は多いだろう。しかし、わからないまま進んだ話は、たいてい後で大きな手間になって返ってくる。それに、一人が聞き返したことで、実は同じところでつまずいていた人たちが救われることも少なくない。__その場の小さな気まずさは、後で全員が払うはずだった代償に比べれば、ずっと安い__のである。"
+    },
+    {
+      "id": "rd-s60",
+      "kind": "short",
+      "title": "健康診断のお知らせ",
+      "target": 150,
+      "text": "件名：12月の健康診断について\n\n社員各位\n\n人事課の山本です。\n今年度の健康診断を、12月8日（火）から10日（木）まで、本社3階の大会議室で行います。\n受診する日時は、部署ごとに割り当てた表を添付しましたので、ご確認ください。都合が悪い場合は、12月4日（金）までに人事課へメールでご連絡ください。別の日時に変更します。\nなお、当日は朝食をとらずにお越しください。水は飲んでもかまいません。\nまた、今年度すでにご自身で病院の健康診断を受けた方は、受診しなくてもかまいませんが、結果のコピーを12月18日（金）までに人事課へ提出してください。"
+    },
+    {
+      "id": "rd-m35",
+      "kind": "mid",
+      "title": "物を直して使う",
+      "target": 390,
+      "text": "子どもの頃、祖父の家の物置には、修理途中の道具がいつも並んでいた。柄の折れた鍬、刃の欠けた包丁、底の抜けた鍋。祖父は暇を見つけてはそれらを手に取り、少しずつ直していた。新しいものを買ったほうが早いのに、と私が言うと、祖父は笑って「直したものは、買ったものより手になじむ」と答えた。当時の私には、__①その意味がよくわからなかった__。\n大人になった今、私たちの周りには、壊れたら買い替えるのが当たり前のものがあふれている。修理を頼むと新品とほとんど変わらない料金がかかることもあるし、そもそも直せないように作られている製品も多い。買い替えが合理的な選択であることは、私も否定しない。\nところが先日、愛用していた革の鞄の持ち手がちぎれてしまった。同じものはもう売っていない。迷った末に、近所の小さな修理店に持っていった。店主は鞄をあちこち眺めてから、「いい使い方をされていますね」と言い、二週間後、新しい持ち手をつけて返してくれた。戻ってきた鞄を手に取ったとき、私は以前よりもその鞄を大切に感じている自分に気づいた。\n直すためには、それがどう作られ、どこが傷みやすいのかを知らなければならない。直してもらう側も、待つ時間の中で、その物と過ごした日々を思い返す。__②物を直すとは、その物との関係を結び直すことでもある__のだろう。祖父の言った「手になじむ」とは、きっとそういうことだったのだと、今になって思う。"
+    },
+    {
+      "id": "rd-f11",
+      "kind": "info",
+      "title": "みどり市 冬の市民講座",
+      "target": 330,
+      "text": "みどり市　冬の市民講座（1月）参加者募集\n\n【A】はじめてのスマートフォン\n　1月9日（土）10:00〜12:00／中央公民館／60歳以上の市民／無料\n【B】家庭でできる防災料理\n　1月16日（土）13:00〜15:00／東公民館／市内在住・在勤の方／500円（材料費）\n【C】親子で楽しむ木工教室\n　1月17日（日）10:00〜12:00／中央公民館／小学生とその保護者／1組800円\n【D】写真で残す冬の町\n　1月23日（土）9:00〜12:00／市役所前集合／市内在住・在勤の方（カメラかスマートフォンを持参）／無料\n【E】ゆったりヨガ\n　1月24日（日）18:30〜20:00／西体育館／市内在住・在勤の方／300円\n\n【申し込み方法】\n・市のホームページの申し込みフォーム、または電話（市民課）で、12月18日（金）までにお申し込みください。\n・各講座とも定員20名（Cは10組）。申し込みが定員を超えた場合は抽選とし、結果は12月23日（水）までにお知らせします。\n・Bの講座は、当日エプロンとふきんをお持ちください。\n・雨天の場合、Dの講座は1月30日（土）に延期します。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1201-01",
+      "type": "kanji",
+      "level": "N1",
+      "tags": [
+        "覆す"
+      ],
+      "q": "たった一枚の写真が、裁判の結果を__覆す__ことになった。",
+      "choices": [
+        "ひるがえす",
+        "くつがえす",
+        "うらがえす",
+        "おおいかえす"
+      ],
+      "answer": 1,
+      "exp": "覆す＝くつがえす（決まったことを根本からひっくり返す）。「ひるがえす」は「翻す」の読みで、考えや態度を変えるときに使う。",
+      "expR": "{覆|くつがえ}す＝くつがえす（{決|き}まったことを{根本|こんぽん}からひっくり{返|かえ}す）。「ひるがえす」は「{翻|ひるがえ}す」の{読|よ}みで、{考|かんが}えや{態度|たいど}を{変|か}えるときに{使|つか}う。",
+      "enx": "覆す is くつがえす: to overturn something that was settled, like a verdict, a common belief or a game (判決を覆す). Yesterday you read 翻す as くつがえす, so here the trap is the reverse: ひるがえす belongs to 翻す (to change your mind or attitude). Hook: 覆 has 西 on top like a lid flipped over.",
+      "en": "A single photo ended up overturning the verdict."
+    },
+    {
+      "id": "d1201-02",
+      "type": "kanji",
+      "level": "N1",
+      "tags": [
+        "真っ当"
+      ],
+      "q": "少し厳しい言い方だったが、彼の言っていることは__真っ当__な意見だと思う。",
+      "choices": [
+        "しんとう",
+        "まっとう",
+        "しんどう",
+        "まとう"
+      ],
+      "answer": 1,
+      "exp": "真っ当＝まっとう（筋が通っていて、まともなこと）。「真っ」はいつも「まっ」と読む（真っ向・真っ先・真っ赤）。「しんとう」は音読みにした間違い。",
+      "expR": "{真|ま}っ{当|とう}＝まっとう（{筋|すじ}が{通|とお}っていて、まともなこと）。「{真|ま}っ」はいつも「まっ」と{読|よ}む（{真|ま}っ{向|こう}・{真|ま}っ{先|さき}・{真|ま}っ{赤|か}）。「しんとう」は{音読|おんよ}みにした{間違|まちが}い。",
+      "enx": "真っ当 is read まっとう and means proper, reasonable, decent (真っ当な意見, 真っ当な仕事). Whenever 真 is followed by っ it is まっ: 真っ向 (まっこう), 真っ先, 真っ赤. You read 真っ向 as しんこう before, so しんとう is the same trap: the on-reading しん never takes a small っ.",
+      "en": "It was a bit harsh, but what he says is a perfectly reasonable opinion."
+    },
+    {
+      "id": "d1201-03",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "〜とばかりに"
+      ],
+      "q": "部長が「誰か意見は？」と聞くと、彼は今がチャンス（　　）勢いよく手を挙げた。",
+      "choices": [
+        "んばかりに",
+        "とばかりに",
+        "ばかりか",
+        "ものの"
+      ],
+      "answer": 1,
+      "exp": "「今がチャンス」は心の中のセリフなので「とばかりに」（いかにも〜と言うような様子で）。「んばかりに」は「泣かんばかりに」のように動詞のない形につくので、名詞の後には来ない。",
+      "expR": "「{今|いま}がチャンス」は{心|こころ}の{中|なか}のセリフなので「とばかりに」（いかにも〜と{言|い}うような{様子|ようす}で）。「んばかりに」は「{泣|な}かんばかりに」のように{動詞|どうし}のない{形|かたち}につくので、{名詞|めいし}の{後|あと}には{来|こ}ない。",
+      "enx": "Before とばかりに comes an unspoken line, as if the person were saying it: 今がチャンス (now's my chance!). んばかりに can't follow a noun at all; it attaches to the ない-stem of a verb (泣かんばかり, 言わんばかり) and means 'almost doing'. This is your trap (×2), so check: is there a quoted thought? Then it's と.",
+      "en": "When the manager asked for opinions, he shot his hand up as if to say 'now's my chance'."
+    },
+    {
+      "id": "d1201-04",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "〜んばかりに"
+      ],
+      "q": "合格の知らせを聞いた母は、泣き出さ（　　）喜んでくれた。",
+      "choices": [
+        "とばかりに",
+        "んばかりに",
+        "ずじまいで",
+        "せられて"
+      ],
+      "answer": 1,
+      "exp": "「泣き出さ」は動詞のない形なので「んばかりに」（今にも〜しそうなほど）。「とばかりに」はセリフや文の後につくので、「泣き出さ」の後には来ない。",
+      "expR": "「{泣|な}き{出|で}さ」は{動詞|どうし}のない{形|かたち}なので「んばかりに」（{今|いま}にも〜しそうなほど）。「とばかりに」はセリフや{文|ぶん}の{後|あと}につくので、「{泣|な}き{出|で}さ」の{後|あと}には{来|こ}ない。",
+      "enx": "Here the blank follows 泣き出さ, the ない-stem of a verb, so only んばかりに fits: 泣き出さんばかりに = so happy she almost burst into tears. とばかりに needs a full phrase or quoted thought before it, never a bare ない-stem. ずじまい means 'never ended up doing', which contradicts the joy.",
+      "en": "When she heard I'd passed, my mother was so happy she nearly cried."
+    },
+    {
+      "id": "d1201-05",
+      "type": "order",
+      "level": "N1",
+      "tags": [
+        "〜とばかりに"
+      ],
+      "q": "試合に勝った弟は、「 ＿＿ ＿＿ ＿★＿ ＿＿ 胸を張った。",
+      "choices": [
+        "とばかりに",
+        "見たか」",
+        "得意げに",
+        "どうだ"
+      ],
+      "order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "answer": 0,
+      "exp": "正しい順：どうだ／見たか」／とばかりに／得意げに。★（3番目）は「とばかりに」。「 」のセリフの直後に「とばかりに」が来る。",
+      "expR": "{正|ただ}しい{順|じゅん}：どうだ／{見|み}たか」／とばかりに／{得意|とくい}げに。★（3{番目|ばんめ}）は「とばかりに」。「 」のセリフの{直後|ちょくご}に「とばかりに」が{来|く}る。",
+      "enx": "The opening bracket 「 must be followed by the quoted line どうだ見たか」, and とばかりに comes right after the closing bracket, because とばかりに always follows a line someone seems to be saying. 得意げに (proudly) then modifies 胸を張った. So the ★ (3rd) slot is とばかりに.",
+      "en": "Having won the match, my little brother puffed out his chest as if to say 'How about that?'"
+    },
+    {
+      "id": "d1201-06",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "〜をいいことに"
+      ],
+      "q": "上司が出張中なの（　　）、彼は毎日のように昼休みを長めに取っている。",
+      "choices": [
+        "をもとに",
+        "をいいことに",
+        "をよそに",
+        "を限りに"
+      ],
+      "answer": 1,
+      "exp": "「AをいいことにB」＝Aの状況を都合よく利用して、よくないことBをする。「をもとに」は資料や事実を基準にするときに使い、「出張中なのをもとに」は不自然。",
+      "expR": "「AをいいことにB」＝Aの{状況|じょうきょう}を{都合|つごう}よく{利用|りよう}して、よくないことBをする。「をもとに」は{資料|しりょう}や{事実|じじつ}を{基準|きじゅん}にするときに{使|つか}い、「{出張|しゅっちょう}{中|ちゅう}なのをもとに」は{不自然|ふしぜん}。",
+      "enx": "AをいいことにB means taking advantage of situation A to do something you shouldn't (B): the boss is away, so he takes long lunches. Last time you chose をもとに, which means 'based on' (data, a story) and never describes taking advantage. をよそに means ignoring, を限りに means 'as the last time'.",
+      "en": "Taking advantage of his boss being away on business, he takes long lunch breaks almost every day."
+    },
+    {
+      "id": "d1201-07",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "〜ならまだしも"
+      ],
+      "q": "小学生（　　）、大人がこんな簡単な計算を間違えるなんて恥ずかしい。",
+      "choices": [
+        "ならまだしも",
+        "ならではの",
+        "とあれば",
+        "ともなると"
+      ],
+      "answer": 0,
+      "exp": "「AならまだしもB」＝Aならまだ許せるが、Bは許せない。「ならではの」は「その人だけが持つ」という意味で、後ろに名詞が必要。",
+      "expR": "「AならまだしもB」＝Aならまだ{許|ゆる}せるが、Bは{許|ゆる}せない。「ならではの」は「その{人|ひと}だけが{持|も}つ」という{意味|いみ}で、{後|うし}ろに{名詞|めいし}が{必要|ひつよう}。",
+      "enx": "AならまだしもB = A would still be acceptable, but B is not: a child making this mistake is understandable, an adult is embarrassing. ならではの means 'unique to' and must be followed by a noun. とあれば (if it's for…) and ともなると (once you become…) don't create the 'A is OK, B is not' contrast.",
+      "en": "If it were a schoolchild, fine, but an adult getting such a simple sum wrong is embarrassing."
+    },
+    {
+      "id": "d1201-08",
+      "type": "context",
+      "level": "N1",
+      "tags": [
+        "侮る"
+      ],
+      "q": "地方の小さな会社だが、その技術力には（　　）ものがある。",
+      "choices": [
+        "侮れない",
+        "欺けない",
+        "見逃さない",
+        "怠れない"
+      ],
+      "answer": 0,
+      "exp": "「侮れない」＝軽く見ることができない（実力がある）。「〜ものがある」と結びついて「侮れないものがある」という決まった言い方。「欺けない」は「だませない」で意味が合わない。",
+      "expR": "「{侮|あなど}れない」＝{軽|かる}く{見|み}ることができない（{実力|じつりょく}がある）。「〜ものがある」と{結|むす}びついて「{侮|あなど}れないものがある」という{決|き}まった{言|い}い{方|かた}。「{欺|あざむ}けない」は「だませない」で{意味|いみ}が{合|あ}わない。",
+      "enx": "侮る (あなどる) means to look down on or underestimate, so 侮れない = you can't underestimate it, it's seriously good. 侮れないものがある is a set phrase for praising hidden strength. 欺けない means 'can't be fooled', 見逃さない 'doesn't miss', and 怠れない 'can't neglect', none of which describe the company's skill.",
+      "en": "It's a small regional company, but its technical skill is not to be underestimated."
+    },
+    {
+      "id": "d1201-09",
+      "type": "paraphrase",
+      "level": "N1",
+      "tags": [
+        "欺く"
+      ],
+      "q": "その男は、親切そうな顔で多くの客を__欺いて__いた。",
+      "choices": [
+        "だまして",
+        "見下して",
+        "責めて",
+        "試して"
+      ],
+      "answer": 0,
+      "exp": "欺く＝うそを本当だと思わせる、だます。「見下す」は「侮る」に近い意味で、だますこととは違う。",
+      "expR": "{欺|あざむ}く＝うそを{本当|ほんとう}だと{思|おも}わせる、だます。「{見下|みくだ}す」は「{侮|あなど}る」に{近|ちか}い{意味|いみ}で、だますこととは{違|ちが}う。",
+      "enx": "欺く (あざむく) means to deceive, to make someone believe a lie, so it equals だます. The tempting choice is 見下して (look down on), which is close to 侮る, not 欺く. Keep the pair apart: 欺く = trick someone, 侮る = underestimate someone.",
+      "en": "The man had been deceiving many customers with a friendly face."
+    },
+    {
+      "id": "d1201-10",
+      "type": "usage",
+      "level": "N1",
+      "tags": [
+        "侮る"
+      ],
+      "q": "侮る",
+      "choices": [
+        "先生の温かい言葉に、思わず侮ってしまった。",
+        "約束の時間に侮ってしまい、友人を三十分も待たせた。",
+        "相手が子どもだからといって、侮ってはいけない。",
+        "疲れていたので、その日は早めに侮ることにした。"
+      ],
+      "answer": 2,
+      "exp": "侮る＝相手の力を軽く見る。3が正しい。1は「感動して」、2は「遅れて」、4は「休む」を使う。",
+      "expR": "{侮|あなど}る＝{相手|あいて}の{力|ちから}を{軽|かる}く{見|み}る。3が{正|ただ}しい。1は「{感動|かんどう}して」、2は「{遅|おく}れて」、4は「{休|やす}む」を{使|つか}う。",
+      "enx": "侮る means to underestimate someone or treat them as weak: 子どもだからといって侮ってはいけない (don't underestimate them just because they're kids). Sentence 1 needs 感動する, sentence 2 needs 遅れる, and sentence 4 needs 休む. Only 3 has a person being looked down on.",
+      "en": "You mustn't underestimate them just because they're children."
+    },
+    {
+      "id": "d1201-11",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "～かいなか"
+      ],
+      "q": "契約を更新する（　　）は、来月の会議で正式に決定される。",
+      "choices": [
+        "かのように",
+        "からには",
+        "か否か",
+        "かと思いきや"
+      ],
+      "answer": 2,
+      "exp": "「〜か否か」＝〜かどうか。後ろに「は」がついて名詞のように使える。「からには」「かと思いきや」は後ろに「は決定される」が続かない。",
+      "expR": "「〜か{否|いな}か」＝〜かどうか。{後|うし}ろに「は」がついて{名詞|めいし}のように{使|つか}える。「からには」「かと{思|おも}いきや」は{後|うし}ろに「は{決定|けってい}される」が{続|つづ}かない。",
+      "enx": "か否か (かいなか) is the formal version of かどうか, 'whether or not': 更新するか否かは = whether or not to renew. It works like a noun, so it can take は. からには (since…) and かと思いきや (contrary to what I thought) need a following clause, and かのように (as if) doesn't fit a decision.",
+      "en": "Whether or not the contract will be renewed will be officially decided at next month's meeting."
+    },
+    {
+      "id": "d1201-12",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "～が欠かせない"
+      ],
+      "q": "雪の多いこの地域では、冬の暮らしに雪かき用のスコップが（　　）。",
+      "choices": [
+        "欠かせない",
+        "欠かしかねない",
+        "欠くまでもない",
+        "欠けがたい"
+      ],
+      "answer": 0,
+      "exp": "「Aが欠かせない」＝Aがないと困る、絶対に必要だ。ほかの3つは形として不自然か、意味が合わない。",
+      "expR": "「Aが{欠|か}かせない」＝Aがないと{困|こま}る、{絶対|ぜったい}に{必要|ひつよう}だ。ほかの3つは{形|かたち}として{不自然|ふしぜん}か、{意味|いみ}が{合|あ}わない。",
+      "enx": "〜が欠かせない means 'is indispensable': in a snowy area you can't live without a snow shovel. 欠かしかねない would mean 'might fail to include', 欠くまでもない is not a real pattern, and 欠けがたい is unnatural. Hook: 欠かす = to go without, so 欠かせない = can't go without.",
+      "en": "In this snowy area, a snow shovel is indispensable for winter life."
+    },
+    {
+      "id": "d1201-13",
+      "type": "order",
+      "level": "N1",
+      "tags": [
+        "NがNだけに"
+      ],
+      "q": "今回の取引先は業界最大手だ。相手が ＿＿ ＿＿ ＿★＿ ＿＿ にはいかない。",
+      "choices": [
+        "失敗する",
+        "わけ",
+        "相手",
+        "だけに"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "answer": 0,
+      "exp": "正しい順：相手／だけに／失敗する／わけ。★（3番目）は「失敗する」。「相手が相手だけに」＝相手が特別な相手なので、「〜わけにはいかない」と組み合わせる。",
+      "expR": "{正|ただ}しい{順|じゅん}：{相手|あいて}／だけに／{失敗|しっぱい}する／わけ。★（3{番目|ばんめ}）は「{失敗|しっぱい}する」。「{相手|あいて}が{相手|あいて}だけに」＝{相手|あいて}が{特別|とくべつ}な{相手|あいて}なので、「〜わけにはいかない」と{組|く}み{合|あ}わせる。",
+      "enx": "NがNだけに repeats the same noun to mean 'because it's that particular N (special, important)': 相手が相手だけに = given who the client is. Then comes 失敗するわけにはいかない (we absolutely can't fail). So the order is 相手 / だけに / 失敗する / わけ, and the ★ slot is 失敗する.",
+      "en": "This client is the biggest in the industry. Given who they are, we simply can't afford to fail."
+    },
+    {
+      "id": "d1201-14",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "かとおもえば"
+      ],
+      "q": "さっきまで大声で泣いていた（　　）、もう笑っている。子どもの気分は本当に変わりやすい。",
+      "choices": [
+        "ものなら",
+        "かと思えば",
+        "にもまして",
+        "とあって"
+      ],
+      "answer": 1,
+      "exp": "「AかとおもえばB」＝Aだと思ったら、すぐに正反対のBになった。泣いていた→笑っているという急な変化を表す。「ものなら」は仮定、「とあって」は理由を表す。",
+      "expR": "「AかとおもえばB」＝Aだと{思|おも}ったら、すぐに{正反対|せいはんたい}のBになった。{泣|な}いていた→{笑|わら}っているという{急|きゅう}な{変化|へんか}を{表|あらわ}す。「ものなら」は{仮定|かてい}、「とあって」は{理由|りゆう}を{表|あらわ}す。",
+      "enx": "AかとおもえばB describes a sudden switch to the opposite: one moment crying, the next laughing. It is often used for children or weather. ものなら is a hypothetical (if I could…), にもまして means 'even more than', and とあって gives a reason, so none show a quick reversal.",
+      "en": "He was wailing just a moment ago, and now he's laughing. Kids' moods change so fast."
+    },
+    {
+      "id": "d1201-15",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "～きりがない"
+      ],
+      "q": "細かいところまで気にし出したら（　　）。ある程度のところで決めてしまおう。",
+      "choices": [
+        "わけがない",
+        "きりがない",
+        "はずがない",
+        "ことがない"
+      ],
+      "answer": 1,
+      "exp": "「〜たらきりがない」＝〜し始めると終わりがない。「わけがない」「はずがない」は「絶対に〜ない」という推量で、「気にし出したら」とつながらない。",
+      "expR": "「〜たらきりがない」＝〜し{始|はじ}めると{終|お}わりがない。「わけがない」「はずがない」は「{絶対|ぜったい}に〜ない」という{推量|すいりょう}で、「{気|き}にし{出|だ}したら」とつながらない。",
+      "enx": "〜たらきりがない means 'once you start…, there's no end to it'. 切り (きり) is a stopping point, so きりがない = no place to stop. わけがない and はずがない both mean 'there's no way that…' and need a statement before them, and ことがない means 'have never'. Only きりがない completes the たら clause.",
+      "en": "If we start worrying about every little detail, there'll be no end to it. Let's decide at some point."
+    },
+    {
+      "id": "d1201-16",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "Vくらいなら"
+      ],
+      "q": "あんな人に頭を下げる（　　）、会社を辞めたほうがましだ。",
+      "choices": [
+        "ばかりか",
+        "だけあって",
+        "くらいなら",
+        "ものだから"
+      ],
+      "answer": 2,
+      "exp": "「AくらいならB（ほうがましだ）」＝Aは絶対にいやなので、それよりはBのほうがいい。後ろの「ほうがましだ」が手がかり。",
+      "expR": "「AくらいならB（ほうがましだ）」＝Aは{絶対|ぜったい}にいやなので、それよりはBのほうがいい。{後|うし}ろの「ほうがましだ」が{手|て}がかり。",
+      "enx": "AくらいならBほうがましだ = rather than do A (which I hate), B would be better. The clue is ほうがましだ at the end, which always pairs with くらいなら. ばかりか (not only), だけあって (as expected of) and ものだから (because) don't create the 'I'd rather' comparison.",
+      "en": "I'd rather quit the company than bow my head to someone like that."
+    },
+    {
+      "id": "d1201-17",
+      "type": "order",
+      "level": "N1",
+      "tags": [
+        "Nからなる"
+      ],
+      "q": "新しい調査委員会は、 ＿＿ ＿＿ ＿★＿ ＿＿ 組織で、来月から活動を始める。",
+      "choices": [
+        "五人",
+        "からなる",
+        "外部の",
+        "専門家"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "answer": 0,
+      "exp": "正しい順：外部の／専門家／五人／からなる。★（3番目）は「五人」。「Nからなる」＝Nで構成されている。「専門家五人からなる組織」となる。",
+      "expR": "{正|ただ}しい{順|じゅん}：{外部|がいぶ}の／{専門|せんもん}{家|か}／{五|ご}{人|にん}／からなる。★（3{番目|ばんめ}）は「{五|ご}{人|にん}」。「Nからなる」＝Nで{構成|こうせい}されている。「{専門|せんもん}{家|か}{五|ご}{人|にん}からなる{組織|そしき}」となる。",
+      "enx": "Nからなる means 'made up of N' and comes right before the noun it describes (組織). The members are 外部の専門家五人 (five outside experts): 外部の must modify 専門家, and the number 五人 follows directly. So the order is 外部の / 専門家 / 五人 / からなる, with 五人 in the ★ slot.",
+      "en": "The new investigative committee, made up of five outside experts, starts work next month."
+    },
+    {
+      "id": "d1201-18",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "かつ"
+      ],
+      "q": "本人の同意があり、（　　）保護者の許可も得た場合に限り、参加を認める。",
+      "choices": [
+        "もしくは",
+        "かつ",
+        "ないし",
+        "ゆえに"
+      ],
+      "answer": 1,
+      "exp": "「AかつB」＝AとBの両方。「許可も」の「も」と「に限り」から、両方の条件が必要だとわかる。「もしくは」「ないし」はどちらか一方でいい場合に使う。",
+      "expR": "「AかつB」＝AとBの{両方|りょうほう}。「{許可|きょか}も」の「も」と「に{限|かぎ}り」から、{両方|りょうほう}の{条件|じょうけん}が{必要|ひつよう}だとわかる。「もしくは」「ないし」はどちらか{一方|いっぽう}でいい{場合|ばあい}に{使|つか}う。",
+      "enx": "かつ is a formal 'and also': both conditions must be met. The も in 許可も and 場合に限り (only when) show that consent AND permission are both required. もしくは and ないし mean 'or', which would allow just one, and ゆえに means 'therefore'.",
+      "en": "Participation is allowed only when the person has agreed and also has a guardian's permission."
+    },
+    {
+      "id": "d1201-19",
+      "type": "grammar",
+      "level": "N1",
+      "tags": [
+        "～のは～ぐらいのものだ"
+      ],
+      "q": "部員は三十人いるが、毎日欠かさず練習に来ているのは、彼（　　）。",
+      "choices": [
+        "までもない",
+        "どころではない",
+        "ぐらいのものだ",
+        "ことだろうか"
+      ],
+      "answer": 2,
+      "exp": "「〜のはAぐらいのものだ」＝〜するのはAだけだ（ほかにはいない）。前の「三十人いるが」と合わせて、彼一人だけという意味になる。",
+      "expR": "「〜のはAぐらいのものだ」＝〜するのはAだけだ（ほかにはいない）。{前|まえ}の「{三|さん}{十|じゅう}{人|にん}いるが」と{合|あ}わせて、{彼|かれ}{一人|ひとり}だけという{意味|いみ}になる。",
+      "enx": "〜のはAぐらいのものだ means 'the only one who does … is A': out of thirty members, he is about the only one who comes every day. までもない (no need to) and どころではない (no time for) don't fit after a person, and ことだろうか is not a natural ending here.",
+      "en": "There are thirty members, but he's about the only one who comes to practice every single day."
+    },
+    {
+      "id": "d1201-20",
+      "type": "order",
+      "level": "N1",
+      "tags": [
+        "～こそ～が"
+      ],
+      "q": "この店は、 ＿＿ ＿＿ ＿★＿ ＿＿ 、味は確かだ。",
+      "choices": [
+        "が",
+        "値段",
+        "高い",
+        "こそ"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "answer": 2,
+      "exp": "正しい順：値段／こそ／高い／が。★（3番目）は「高い」。「AこそBが、C」＝Aについては確かにBだが、Cという良い点がある。",
+      "expR": "{正|ただ}しい{順|じゅん}：{値段|ねだん}／こそ／{高|たか}い／が。★（3{番目|ばんめ}）は「{高|たか}い」。「AこそBが、C」＝Aについては{確|たし}かにBだが、Cという{良|よ}い{点|てん}がある。",
+      "enx": "AこそBが、C admits one weak point and then gives a strong one: 値段こそ高いが、味は確かだ = the price is certainly high, but the taste is reliable. こそ attaches to the noun (値段こそ), then the adjective, then が before the comma. So the ★ slot is 高い.",
+      "en": "This restaurant is admittedly pricey, but the food is reliably good."
+    },
+    {
+      "id": "d1201-21",
+      "type": "usage",
+      "level": "N1",
+      "tags": [
+        "心許ない"
+      ],
+      "q": "心許ない",
+      "choices": [
+        "彼は心許ない性格で、初めて会った人ともすぐに仲良くなる。",
+        "まだ中学生の娘を一人で海外へ行かせるのは、少し心許ない。",
+        "長年の夢がかなって、心許ないほどうれしい。",
+        "この店のスープは心許ない味がして、とてもおいしい。"
+      ],
+      "answer": 1,
+      "exp": "心許ない＝頼りなくて不安だ。2が正しい。1は「人懐っこい」、3は「信じられない」、4は「やさしい」などを使う。",
+      "expR": "{心許|こころもと}ない＝{頼|たよ}りなくて{不安|ふあん}だ。2が{正|ただ}しい。1は「{人懐|ひとなつ}っこい」、3は「{信|しん}じられない」、4は「やさしい」などを{使|つか}う。",
+      "enx": "心許ない (こころもとない) means uneasy because something seems unreliable: sending a young teen abroad alone feels a bit worrying. Sentence 1 needs 人懐っこい (friendly), sentence 3 needs something like 信じられない, and sentence 4 describes a good taste, which doesn't match the negative feeling.",
+      "en": "Letting my daughter, still in junior high, go abroad alone makes me a little uneasy."
+    },
+    {
+      "id": "d1201-22",
+      "type": "reading",
+      "sub": "short",
+      "level": "N1",
+      "passage": "rd-s59",
+      "tags": [
+        "下線部の意味"
+      ],
+      "q": "下線部はどういうことか。",
+      "choices": [
+        "聞き返すと会議が長くなるので、質問はできるだけ短くしたほうがいい。",
+        "わからないまま進めて後で困るより、その場で聞き返すほうが損が少ない。",
+        "わかったふりをすれば、その場の気まずい雰囲気を避けることができる。",
+        "聞き返した人は、後で周りの人から感謝されることが多い。"
+      ],
+      "answer": 1,
+      "evidence": {
+        "quote": "わからないまま進んだ話は、たいてい後で大きな手間になって返ってくる。",
+        "distractors": {
+          "0": "質問の長さについては何も述べていない。",
+          "2": "筆者はわかったふりをすることを勧めておらず、逆の立場である。",
+          "3": "同じところでつまずいていた人が「救われる」とはあるが、感謝されるとは書いていない。"
+        }
+      },
+      "exp": "「わからないまま進んだ話は、たいてい後で大きな手間になって返ってくる」から、その場で聞き返す気まずさ（小さな損）のほうが、後の手間（大きな損）より安いという意味。",
+      "expR": "「わからないまま{進|すす}んだ{話|はなし}は、たいてい{後|あと}で{大|おお}きな{手間|てま}になって{返|かえ}ってくる」から、その{場|ば}で{聞|き}き{返|かえ}す{気|き}まずさ（{小|ちい}さな{損|そん}）のほうが、{後|あと}の{手間|てま}（{大|おお}きな{損|そん}）より{安|やす}いという{意味|いみ}。",
+      "enx": "The underlined sentence compares two costs: the small awkwardness of asking now versus the big trouble everyone pays later if nobody asks. The earlier line about things coming back as extra work later is the clue. Option 4 is tempting, but the text says others are helped (救われる), not that they thank you.",
+      "en": "Asking right away costs less than getting stuck later."
+    },
+    {
+      "id": "d1201-23",
+      "type": "reading",
+      "sub": "short",
+      "level": "N1",
+      "passage": "rd-s60",
+      "tags": [
+        "しなければならないこと"
+      ],
+      "q": "先月、自分で病院の健康診断を受けた社員は、どうしなければならないか。",
+      "choices": [
+        "12月4日までに、人事課にメールで連絡する。",
+        "割り当てられた日時に、朝食をとらずに大会議室へ行く。",
+        "12月18日までに、診断結果のコピーを人事課に提出する。",
+        "12月8日から10日の間に、もう一度健康診断を受ける。"
+      ],
+      "answer": 2,
+      "evidence": {
+        "quote": "今年度すでにご自身で病院の健康診断を受けた方は、受診しなくてもかまいませんが、結果のコピーを12月18日（金）までに人事課へ提出してください。",
+        "distractors": {
+          "0": "メールで連絡するのは、割り当ての日時の都合が悪い人である。",
+          "1": "すでに受けた人は受診しなくてもかまわない。",
+          "3": "もう一度受ける必要はない。"
+        }
+      },
+      "exp": "最後の段落に「すでにご自身で…受けた方は、受診しなくてもかまいませんが、結果のコピーを12月18日（金）までに…提出」とある。12月4日のメールは日時を変えたい人のための連絡。",
+      "expR": "{最後|さいご}の{段落|だんらく}に「すでにご{自身|じしん}で…{受|う}けた{方|かた}は、{受診|じゅしん}しなくてもかまいませんが、{結果|けっか}のコピーを12{月|がつ}18{日|にち}（{金|きん}）までに…{提出|ていしゅつ}」とある。12{月|がつ}4{日|にち}のメールは{日時|にちじ}を{変|か}えたい{人|ひと}のための{連絡|れんらく}。",
+      "enx": "Find the paragraph about people who already had a check-up on their own: they don't need to attend, but must submit a copy of the results by December 18. The December 4 email is only for people who can't make their assigned time, and skipping breakfast applies to those who attend. In notices, the answer is usually in a なお or また line near the end.",
+      "en": "Submit a copy of the results to HR by December 18."
+    },
+    {
+      "id": "d1201-24",
+      "type": "reading",
+      "sub": "mid",
+      "level": "N1",
+      "passage": "rd-m35",
+      "tags": [
+        "理由"
+      ],
+      "q": "①その意味がよくわからなかったとあるが、なぜか。",
+      "choices": [
+        "祖父がなぜ壊れた道具を物置に並べているのか、知らなかったから",
+        "新しいものを買ったほうが早いと考えていたから",
+        "祖父の直した道具を、実際に使ったことがなかったから",
+        "祖父が笑ってばかりで、理由を説明してくれなかったから"
+      ],
+      "answer": 1,
+      "evidence": {
+        "quote": "新しいものを買ったほうが早いのに、と私が言うと",
+        "distractors": {
+          "0": "祖父が道具を直していることは知っていた。",
+          "2": "道具を使ったかどうかは書かれていない。",
+          "3": "祖父は「手になじむ」と理由を答えている。"
+        }
+      },
+      "exp": "子どもの筆者は「新しいものを買ったほうが早いのに」と思っていたので、直す価値を理解できなかった。祖父は笑いながらも理由を答えているので4は違う。",
+      "expR": "{子|こ}どもの{筆者|ひっしゃ}は「{新|あたら}しいものを{買|か}ったほうが{早|はや}いのに」と{思|おも}っていたので、{直|なお}す{価値|かち}を{理解|りかい}できなかった。{祖父|そふ}は{笑|わら}いながらも{理由|りゆう}を{答|こた}えているので4は{違|ちが}う。",
+      "enx": "As a child, the writer told the grandfather it would be faster to just buy new things. With that mindset, the grandfather's reply that repaired things fit the hand better made no sense to him. Option 4 is wrong because the grandfather did give a reason, and option 3 is never mentioned.",
+      "en": "Because he thought buying new would be quicker."
+    },
+    {
+      "id": "d1201-25",
+      "type": "reading",
+      "sub": "mid",
+      "level": "N1",
+      "passage": "rd-m35",
+      "tags": [
+        "筆者の考え"
+      ],
+      "q": "筆者は、壊れた物を買い替えることについてどう考えているか。",
+      "choices": [
+        "物を大切にしない行為なので、できるだけ避けるべきだ。",
+        "合理的な選択であることは認めている。",
+        "修理代が高いので、仕方なく選んでいるにすぎない。",
+        "直せない製品を作る会社に責任がある。"
+      ],
+      "answer": 1,
+      "evidence": {
+        "quote": "買い替えが合理的な選択であることは、私も否定しない。",
+        "distractors": {
+          "0": "買い替えを避けるべきだとは述べていない。",
+          "2": "修理代が高いことは事実として挙げているだけで、「仕方なく」とは言っていない。",
+          "3": "会社の責任については述べていない。"
+        }
+      },
+      "exp": "第2段落の最後に「買い替えが合理的な選択であることは、私も否定しない」とある。筆者は修理の良さを語るが、買い替えを否定してはいない。",
+      "expR": "{第|だい}2{段落|だんらく}の{最後|さいご}に「{買|か}い{替|か}えが{合理|ごうり}{的|てき}な{選択|せんたく}であることは、{私|わたし}も{否定|ひてい}しない」とある。{筆者|ひっしゃ}は{修理|しゅうり}の{良|よ}さを{語|かた}るが、{買|か}い{替|か}えを{否定|ひてい}してはいない。",
+      "enx": "The writer praises repairing, so option 1 is the tempting trap, but the second paragraph ends with 'I don't deny that replacing is a rational choice'. 否定しない (don't deny) = accepts it. Watch for this pattern: N1 writers often admit the other side before giving their own view.",
+      "en": "He admits that replacing things is a rational choice."
+    },
+    {
+      "id": "d1201-26",
+      "type": "reading",
+      "sub": "mid",
+      "level": "N1",
+      "passage": "rd-m35",
+      "tags": [
+        "下線部の意味"
+      ],
+      "q": "②物を直すとは、その物との関係を結び直すことでもあるとは、どういうことか。",
+      "choices": [
+        "直した物は新品より丈夫になるので、長く使えるということ",
+        "直す過程で物について知り、思い出をたどることで、その物への愛着が深まるということ",
+        "修理店の人と知り合いになることで、人とのつながりが広がるということ",
+        "壊れた物を直せば新しい物を買わずにすみ、お金の節約になるということ"
+      ],
+      "answer": 1,
+      "evidence": {
+        "quote": "直してもらう側も、待つ時間の中で、その物と過ごした日々を思い返す。",
+        "distractors": {
+          "0": "丈夫になるとは書かれていない。",
+          "2": "関係を結び直す相手は「その物」であり、人ではない。",
+          "3": "お金の節約については述べていない。"
+        }
+      },
+      "exp": "直前の「どう作られ、どこが傷みやすいのかを知らなければならない」「その物と過ごした日々を思い返す」と、鞄を「以前よりも大切に感じている」から、物への愛着が深まるという意味。",
+      "expR": "{直前|ちょくぜん}の「どう{作|つく}られ、どこが{傷|いた}みやすいのかを{知|し}らなければならない」「その{物|もの}と{過|す}ごした{日々|ひび}を{思|おも}い{返|かえ}す」と、{鞄|かばん}を「{以前|いぜん}よりも{大切|たいせつ}に{感|かん}じている」から、{物|もの}への{愛着|あいちゃく}が{深|ふか}まるという{意味|いみ}。",
+      "enx": "The two sentences just before the underline explain it: to fix something you learn how it is made, and while waiting you remember the days you spent with it. The bag episode shows the result: he valued the bag more than before. Option 3 is a trap because 関係 here is with the object, not with people.",
+      "en": "Fixing something deepens your attachment to it."
+    },
+    {
+      "id": "d1201-27",
+      "type": "reading",
+      "sub": "info",
+      "level": "N1",
+      "passage": "rd-f11",
+      "tags": [
+        "条件に合うもの"
+      ],
+      "q": "リンさん（30歳）は隣の市に住んでいて、みどり市内の会社に勤めている。土曜日の午後か日曜日に参加できる講座を探している。リンさんが参加できる講座はどれか。",
+      "choices": [
+        "BとE",
+        "Bだけ",
+        "DとE",
+        "B、D、E"
+      ],
+      "answer": 0,
+      "evidence": {
+        "quote": "1月16日（土）13:00〜15:00／東公民館／市内在住・在勤の方",
+        "distractors": {
+          "1": "Eも日曜日で、市内在勤の人が参加できる。",
+          "2": "Dは土曜日の午前（9:00〜12:00）なので条件に合わない。",
+          "3": "Dは午前なので入らない。"
+        }
+      },
+      "exp": "Aは60歳以上、Cは小学生と保護者なので×。Dは土曜の午前なので×。B（土曜13時〜）とE（日曜18時半〜）は市内在勤の人も参加できる。",
+      "expR": "Aは60{歳|さい}{以上|いじょう}、Cは{小学生|しょうがくせい}と{保護|ほご}{者|しゃ}なので×。Dは{土曜|どよう}の{午前|ごぜん}なので×。B（{土曜|どよう}13{時|じ}〜）とE（{日曜|にちよう}18{時半|じはん}〜）は{市内|しない}{在勤|ざいきん}の{人|ひと}も{参加|さんか}できる。",
+      "enx": "Check each condition in turn. Lin works in the city, so 在勤 courses are open to him; A is for over-60s and C needs a child. Then timing: D is Saturday morning, so it is out, while B is Saturday afternoon and E is Sunday evening. Answer: B and E. Cross out choices one condition at a time instead of reading everything twice.",
+      "en": "B and E."
+    },
+    {
+      "id": "d1201-28",
+      "type": "reading",
+      "sub": "info",
+      "level": "N1",
+      "passage": "rd-f11",
+      "tags": [
+        "注意すること"
+      ],
+      "q": "この案内の内容に合うものはどれか。",
+      "choices": [
+        "申し込んだ人は、全員が希望の講座に参加できる。",
+        "Cの講座は、小学生だけで参加することができる。",
+        "Dの講座は、雨が降った場合、別の日に行われる。",
+        "申し込みは、12月23日まで電話で受け付けている。"
+      ],
+      "answer": 2,
+      "evidence": {
+        "quote": "雨天の場合、Dの講座は1月30日（土）に延期します。",
+        "distractors": {
+          "0": "定員を超えた場合は抽選になる。",
+          "1": "対象は「小学生とその保護者」で、親子での参加である。",
+          "3": "申し込みの締め切りは12月18日で、23日は抽選結果の連絡の期限である。"
+        }
+      },
+      "exp": "最後の「雨天の場合、Dの講座は1月30日（土）に延期します」に合う。12月23日は抽選結果を知らせる期限で、申し込みの締め切りは12月18日。",
+      "expR": "{最後|さいご}の「{雨天|うてん}の{場合|ばあい}、Dの{講座|こうざ}は1{月|がつ}30{日|にち}（{土|ど}）に{延期|えんき}します」に{合|あ}う。12{月|がつ}23{日|にち}は{抽選|ちゅうせん}{結果|けっか}を{知|し}らせる{期限|きげん}で、{申|もう}し{込|こ}みの{締|し}め{切|き}りは12{月|がつ}18{日|にち}。",
+      "enx": "The last line says course D moves to January 30 if it rains, so option 3 is correct. Option 4 mixes up two dates: applications close on December 18, and December 23 is when lottery results are sent. Option 1 ignores the lottery, and C is a parent-and-child course, not for children alone.",
+      "en": "Course D is postponed if it rains."
+    },
+    {
+      "id": "d1201-29",
+      "type": "listening",
+      "sub": "response",
+      "level": "N1",
+      "tags": [
+        "〜ならまだしも"
+      ],
+      "script": [
+        {
+          "s": "F",
+          "t": "週に一度ならまだしも、毎日残業じゃ体がもたないよ。"
+        }
+      ],
+      "choices": [
+        "そうだね。少し仕事を減らしてもらったら？",
+        "週に一度なら、もっと残業できるってことだね。",
+        "毎日残業できるなんて、うらやましいな。"
+      ],
+      "answer": 0,
+      "exp": "「週に一度ならまだしも」＝週に一度ならまだがまんできるが、毎日はつらい、という不満。1が自然。2は「週に一度」だけを聞いて意味を取り違えている。",
+      "expR": "「{週|しゅう}に{一|いち}{度|ど}ならまだしも」＝{週|しゅう}に{一|いち}{度|ど}ならまだがまんできるが、{毎日|まいにち}はつらい、という{不満|ふまん}。1が{自然|しぜん}。2は「{週|しゅう}に{一|いち}{度|ど}」だけを{聞|き}いて{意味|いみ}を{取|と}り{違|ちが}えている。",
+      "enx": "〜ならまだしも sets up a complaint: once a week would be bearable, but overtime every day is too much. The natural reply sympathizes and suggests cutting back. Reply 2 grabs the 'once a week' part and misses the complaint, the same kind of mistake you made last week. Listen for the second half: 毎日…体がもたない.",
+      "en": "Yeah — why not ask them to reduce your workload?"
+    },
+    {
+      "id": "d1201-30",
+      "type": "listening",
+      "sub": "response",
+      "level": "N1",
+      "tags": [
+        "侮る"
+      ],
+      "script": [
+        {
+          "s": "M",
+          "t": "次の相手、去年は最下位だったけど、今年は侮れないよ。"
+        }
+      ],
+      "choices": [
+        "最下位のチームなら、楽に勝てそうだね。",
+        "へえ、そんなに強くなったの？",
+        "うん、もう誰も応援していないみたいだね。"
+      ],
+      "answer": 1,
+      "exp": "「侮れない」＝軽く見てはいけない、強いかもしれない。2が自然。1は「最下位」だけを聞いて、弱いと逆に取っている。",
+      "expR": "「{侮|あなど}れない」＝{軽|かる}く{見|み}てはいけない、{強|つよ}いかもしれない。2が{自然|しぜん}。1は「{最下位|さいかい}」だけを{聞|き}いて、{弱|よわ}いと{逆|ぎゃく}に{取|と}っている。",
+      "enx": "侮れない means 'you can't take them lightly', so the speaker is warning that the team has become strong. The natural reply is surprise: oh, have they gotten that good? Reply 1 is the trap: it hears 最下位 (last place) and concludes they're easy, the exact opposite of 侮れない.",
+      "en": "Oh, have they gotten that strong?"
+    },
+    {
+      "id": "d1201-31",
+      "type": "listening",
+      "sub": "point",
+      "level": "N1",
+      "tags": [
+        "不満な点"
+      ],
+      "printed": true,
+      "intro": "会社で、男の人と女の人が、新しい会議室の予約システムについて話しています。女の人は、新しいシステムの何がいちばん不満だと言っていますか。",
+      "script": [
+        {
+          "s": "M",
+          "t": "来月から、会議室の予約が新しいシステムに変わるんだって。"
+        },
+        {
+          "s": "F",
+          "t": "うん、説明会に出たよ。画面は見やすいし、スマホから予約できるのも便利だと思う。"
+        },
+        {
+          "s": "M",
+          "t": "じゃあ、いいことばかりだね。"
+        },
+        {
+          "s": "F",
+          "t": "それがね、予約を取り消すときに、上司の承認がいるようになるの。急に会議がなくなることって、よくあるでしょう。そのたびに部長にお願いしなきゃいけないなんて、正直面倒だよ。"
+        },
+        {
+          "s": "M",
+          "t": "なるほど。予約できるのは、何日先まで？"
+        },
+        {
+          "s": "F",
+          "t": "それは前と同じ、一か月先まで。そこは別にいいんだけど。"
+        }
+      ],
+      "ask": "女の人は、新しいシステムの何がいちばん不満だと言っていますか。",
+      "choices": [
+        "画面が見にくいこと",
+        "スマホから予約できないこと",
+        "予約を取り消すのに上司の承認が必要なこと",
+        "一か月先までしか予約できないこと"
+      ],
+      "answer": 2,
+      "exp": "画面とスマホはほめていて、予約期間も「別にいい」と言っている。「それがね」の後の「取り消すときに、上司の承認がいる…正直面倒」が不満。",
+      "expR": "{画面|がめん}とスマホはほめていて、{予約|よやく}{期間|きかん}も「{別|べつ}にいい」と{言|い}っている。「それがね」の{後|あと}の「{取|と}り{消|け}すときに、{上司|じょうし}の{承認|しょうにん}がいる…{正直|しょうじき}{面倒|めんどう}」が{不満|ふまん}。",
+      "enx": "She first praises the screen and the smartphone booking, and later says the one-month limit is fine. The real complaint comes after それがね (the thing is…): cancelling now needs the boss's approval, which she finds a hassle. In point questions, the answer usually follows a turning word like それがね, ただ or でも.",
+      "en": "Cancelling a booking needs the boss's approval."
+    },
+    {
+      "id": "d1201-32",
+      "type": "listening",
+      "sub": "task",
+      "level": "N1",
+      "tags": [
+        "このあとすること"
+      ],
+      "printed": true,
+      "intro": "歯医者の受付の人と男の人が電話で話しています。男の人は、このあとまず何をしますか。",
+      "script": [
+        {
+          "s": "M",
+          "t": "もしもし、明日の午後三時に予約している田中ですが、仕事の都合で行けなくなってしまって。"
+        },
+        {
+          "s": "F",
+          "t": "かしこまりました。では、別の日にお取りしますね。来週の月曜日の午前中はいかがですか。"
+        },
+        {
+          "s": "M",
+          "t": "月曜は朝から会議なんです。夕方なら大丈夫なんですが。"
+        },
+        {
+          "s": "F",
+          "t": "夕方ですと、水曜日の六時が空いております。"
+        },
+        {
+          "s": "M",
+          "t": "じゃあ、それでお願いします。"
+        },
+        {
+          "s": "F",
+          "t": "はい。それから田中様、前回お渡しした問診票を、まだお戻しいただいていないようなんですが。"
+        },
+        {
+          "s": "M",
+          "t": "あ、家にあります。"
+        },
+        {
+          "s": "F",
+          "t": "では、次回お持ちいただく前に、裏の質問にも全部ご記入ください。書いていないと、治療の前にこちらで伺うことになって、お時間がかかりますので。"
+        },
+        {
+          "s": "M",
+          "t": "わかりました。今晩書いておきます。"
+        }
+      ],
+      "ask": "男の人は、このあとまず何をしますか。",
+      "choices": [
+        "月曜日の午前中に歯医者へ行く",
+        "水曜日の予約を取るために、もう一度電話する",
+        "家にある問診票に、裏の質問まで記入する",
+        "受付で新しい問診票をもらう"
+      ],
+      "answer": 2,
+      "exp": "予約は電話の中で水曜日の六時に決まったので、もう電話する必要はない。最後に「今晩書いておきます」と言っているので、まず家の問診票を裏まで書く。",
+      "expR": "{予約|よやく}は{電話|でんわ}の{中|なか}で{水曜日|すいようび}の{六|ろく}{時|じ}に{決|き}まったので、もう{電話|でんわ}する{必要|ひつよう}はない。{最後|さいご}に「{今晩|こんばん}{書|か}いておきます」と{言|い}っているので、まず{家|いえ}の{問診|もんしん}{票|ひょう}を{裏|うら}まで{書|か}く。",
+      "enx": "The new appointment (Wednesday at six) is already settled during the call, so option 2 is unnecessary, and Monday morning was rejected. The receptionist asks him to fill in the back of the questionnaire he has at home, and he says he'll do it tonight. That is the first thing he does next.",
+      "en": "Fill in the questionnaire at home, including the back."
+    },
+    {
+      "id": "d1201-33",
+      "type": "listening",
+      "sub": "summary",
+      "level": "N1",
+      "tags": [
+        "要旨"
+      ],
+      "printed": true,
+      "intro": "ラジオで、作家が話しています。",
+      "script": [
+        {
+          "s": "M",
+          "t": "日記が続かない、という相談をよく受けます。お話を聞いてみると、多くの方が、その日の出来事をきちんと全部書こうとしているんですね。それでは疲れてしまって当然です。私がお勧めしているのは、一行だけ、その日に心が動いたことを書くことです。夕焼けがきれいだった、同僚の一言にむっとした、それで十分なんです。不思議なもので、一行と決めると、一日の中で何に心が動いたのかを探すようになります。つまり、日記は記録のためというより、自分の気持ちに気づくための道具になるんです。"
+        }
+      ],
+      "ask": "作家が最も言いたいことは何ですか。",
+      "choices": [
+        "日記には、その日の出来事をできるだけ詳しく書くべきだ",
+        "日記は短くてもよく、自分の気持ちに気づくきっかけになる",
+        "日記は、夕方に書くのがいちばん続けやすい",
+        "日記が続かない人は、ほかの人に相談したほうがいい"
+      ],
+      "answer": 1,
+      "exp": "「一行だけ…心が動いたことを書く」「日記は…自分の気持ちに気づくための道具になる」が中心。「夕焼け」は書く内容の例にすぎない。",
+      "expR": "「{一行|いっこう}だけ…{心|こころ}が{動|うご}いたことを{書|か}く」「{日記|にっき}は…{自分|じぶん}の{気持|きも}ちに{気|き}づくための{道具|どうぐ}になる」が{中心|ちゅうしん}。「{夕焼|ゆうや}け」は{書|か}く{内容|ないよう}の{例|れい}にすぎない。",
+      "enx": "The writer says trying to record everything is tiring, recommends writing just one line about what moved you, and ends with つまり: a diary becomes a tool for noticing your own feelings. つまり usually introduces the main point in summary questions. 夕焼け is only an example, so option 3 is a detail trap.",
+      "en": "A diary can be short; it helps you notice your feelings."
+    },
+    {
+      "id": "d1201-34",
+      "type": "listening",
+      "sub": "summary",
+      "level": "N1",
+      "tags": [
+        "要旨"
+      ],
+      "printed": true,
+      "intro": "テレビで、アナウンサーが話しています。",
+      "script": [
+        {
+          "s": "F",
+          "t": "駅前の商店街では、ここ十年ほどで閉店する店が相次ぎ、シャッターの閉まった通りが目立つようになっていました。そこで商店街の組合が始めたのが、空いた店舗を、店を開きたい若い人に一年間安い家賃で貸し出す取り組みです。これまでにパン屋や古本屋など八つの店が開き、若い店主たちが一緒にイベントを企画するようにもなりました。昔からの店の主人たちも、「若い人が来てくれて、通りに活気が戻った」と喜んでいます。空き店舗を新しい力を呼び込む場所に変えたことで、商店街は少しずつにぎわいを取り戻しつつあります。"
+        }
+      ],
+      "ask": "アナウンサーは、何について伝えていますか。",
+      "choices": [
+        "商店街で新しいイベントが始まった理由",
+        "若い人が店を開くときに困っていること",
+        "空き店舗を活用して、商店街に活気を取り戻した取り組み",
+        "昔からある店が次々に閉店している問題"
+      ],
+      "answer": 2,
+      "exp": "閉店が相次いだ商店街で、空き店舗を若い人に安く貸し出し、にぎわいを取り戻しつつある、という取り組みの紹介。閉店の問題は最初の背景説明にすぎない。",
+      "expR": "{閉店|へいてん}が{相次|あいつ}いだ{商店|しょうてん}{街|がい}で、{空|あ}き{店舗|てんぽ}を{若|わか}い{人|ひと}に{安|やす}く{貸|か}し{出|だ}し、にぎわいを{取|と}り{戻|もど}しつつある、という{取|と}り{組|く}みの{紹介|しょうかい}。{閉店|へいてん}の{問題|もんだい}は{最初|さいしょ}の{背景|はいけい}{説明|せつめい}にすぎない。",
+      "enx": "The report opens with the problem (many shops closed), but that is only background. The core is the association's project of renting empty shops cheaply to young people, which brought life back to the street. Option 4 is just the opening, and the events in option 1 are a side result. Summary answers cover the whole talk, not one part.",
+      "en": "A project that used empty shops to revive the shopping street."
+    }
+  ]
+}

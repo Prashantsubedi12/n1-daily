@@ -306,7 +306,7 @@
         "ばかりで"
       ],
       "answer": 0,
-      "exp": "「待ってましたとばかりに」＝今にも「待ってました」と言いそうな様子で。「〜んばかり」は動詞のない形に付く（泣かんばかり）ので、「待ってました」には付かない。", "expR": "「{待|ま}ってましたとばかりに」＝{今|いま}にも「{待|ま}ってました」と{言|い}いそうな{様子|ようす}で。「〜んばかり」は{動詞|どうし}のない{形|かたち}に{付|つ}く（{泣|な}かんばかり）ので、「{待|ま}ってました」には{付|つ}かない。",
+      "exp": "「待ってましたとばかりに」＝今にも「待ってました」と言いそうな様子で。「〜んばかり」は動詞のない形に付く（泣かんばかり）ので、「待ってました」には付かない。", "expR": "「{待|ま}ってましたとばかりに」＝{今|いま}にも「{待|ま}ってました」と{言|い}いそうな{様子|ようす}で。「〜んばかり」は{動詞|どうし}のない{形|かたち}に{付|つ}く（{泣|な}かんばかり）ので、「{待|ま}ってました」には{付|つ}かない。", "enx": "待ってましたとばかりに means 'as if to say \"finally!\"': とばかりに follows a line the person seems to be saying. You chose んばかりに, but that only attaches to the ない-stem of a verb (泣かんばかり, 言わんばかり) and means 'almost doing'. A quoted thought like 待ってました can only take と. Rule: quote → とばかりに.",
       "en": "When the shutter opened, customers rushed in all at once as if they'd been waiting for it.",
       "level": "N1",
       "id": "d1128-15"
@@ -474,7 +474,7 @@
         "を契機に"
       ],
       "answer": 0,
-      "exp": "〜をいいことに＝ある状況を都合よく利用して、よくないことをする。「をよそに」は他人の心配や反対を無視するときに使い、「留守」には合わない。", "expR": "〜をいいことに＝ある{状況|じょうきょう}を{都合|つごう}よく{利用|りよう}して、よくないことをする。「をよそに」は{他人|たにん}の{心配|しんぱい}や{反対|はんたい}を{無視|むし}するときに{使|つか}い、「{留守|るす}」には{合|あ}わない。",
+      "exp": "〜をいいことに＝ある状況を都合よく利用して、よくないことをする。「をよそに」は他人の心配や反対を無視するときに使い、「留守」には合わない。", "expR": "〜をいいことに＝ある{状況|じょうきょう}を{都合|つごう}よく{利用|りよう}して、よくないことをする。「をよそに」は{他人|たにん}の{心配|しんぱい}や{反対|はんたい}を{無視|むし}するときに{使|つか}い、「{留守|るす}」には{合|あ}わない。", "enx": "AをいいことにB means using situation A as a convenient excuse to do something bad: the parents are away, so the son stays out late. You chose をもとに, which means 'based on' (a novel based on a true story) and never means taking advantage. をよそに is ignoring others' worry, and を契機に means 'as a turning point'.",
       "en": "Taking advantage of his parents being away, the high-schooler was out with friends until midnight.",
       "level": "N1",
       "id": "d1128-24"

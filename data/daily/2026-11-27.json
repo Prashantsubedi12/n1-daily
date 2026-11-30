@@ -485,7 +485,7 @@
         "ともなく"
       ],
       "answer": 0,
-      "exp": "〜とばかりに＝今にも〜と言いそうな様子で（待ってましたとばかりに）。「んばかり」は動詞ない形に付く（泣かんばかり）ので、「待ってましたんばかり」とは言わない。", "expR": "〜とばかりに＝{今|いま}にも〜と{言|い}いそうな{様子|ようす}で（{待|ま}ってましたとばかりに）。「んばかり」は{動詞|どうし}ない{形|かたち}に{付|つ}く（{泣|な}かんばかり）ので、「{待|ま}ってましたんばかり」とは{言|い}わない。",
+      "exp": "〜とばかりに＝今にも〜と言いそうな様子で（待ってましたとばかりに）。「んばかり」は動詞ない形に付く（泣かんばかり）ので、「待ってましたんばかり」とは言わない。", "expR": "〜とばかりに＝{今|いま}にも〜と{言|い}いそうな{様子|ようす}で（{待|ま}ってましたとばかりに）。「んばかり」は{動詞|どうし}ない{形|かたち}に{付|つ}く（{泣|な}かんばかり）ので、「{待|ま}ってましたんばかり」とは{言|い}わない。", "enx": "Same pattern as the other とばかりに question: 待ってました is something the customers seem to shout, and a quoted line takes とばかりに. んばかりに needs a verb ない-stem before it (泣かんばかりに = nearly crying), so 待ってましたんばかり is impossible. ものを expresses regret and ともなく means 'without meaning to'.",
       "en": "When the store opened, customers rushed in as if to say \"finally!\"",
       "level": "N1",
       "id": "d1127-15"
@@ -905,7 +905,7 @@
         "毎回ならまだしも、一回だけなら困るね。"
       ],
       "answer": 0,
-      "exp": "「また」とあるので、何度も変更されている。「一回ならまだ許せるが、毎回では困る」と不満を言う1が自然。2は後ろが不満になっておらず、3は「一回」と「毎回」が逆。", "expR": "「また」とあるので、{何|なん}{度|ど}も{変更|へんこう}されている。「{一|いち}{回|かい}ならまだ{許|ゆる}せるが、{毎回|まいかい}では{困|こま}る」と{不満|ふまん}を{言|い}う1が{自然|しぜん}。2は{後|うし}ろが{不満|ふまん}になっておらず、3は「{一|いち}{回|かい}」と「{毎回|まいかい}」が{逆|ぎゃく}。",
+      "exp": "「また」とあるので、何度も変更されている。「一回ならまだ許せるが、毎回では困る」と不満を言う1が自然。2は後ろが不満になっておらず、3は「一回」と「毎回」が逆。", "expR": "「また」とあるので、{何|なん}{度|ど}も{変更|へんこう}されている。「{一|いち}{回|かい}ならまだ{許|ゆる}せるが、{毎回|まいかい}では{困|こま}る」と{不満|ふまん}を{言|い}う1が{自然|しぜん}。2は{後|うし}ろが{不満|ふまん}になっておらず、3は「{一|いち}{回|かい}」と「{毎回|まいかい}」が{逆|ぎゃく}。", "enx": "また tells you the documents have been changed many times. 一回ならまだしも means 'once would be OK, but…', so the second half must be a complaint: every time, there's no way to prepare. You chose reply 2, whose second half is positive (good that it changed), which breaks the ならまだしも pattern. Reply 3 swaps once and every time.",
       "en": "Once would be fine, but if it's every time, there's no way to prepare.",
       "level": "N1",
       "id": "d1127-33"
@@ -928,7 +928,7 @@
         "そうだね、去年も楽勝で負けたからね。"
       ],
       "answer": 0,
-      "exp": "相手を軽く見ている発言に「侮っている（軽く見ている）と痛い目にあう」と注意する1が自然。2は自分たちが軽く見られる話になっていて合わない。", "expR": "{相手|あいて}を{軽|かる}く{見|み}ている{発言|はつげん}に「{侮|あなど}っている（{軽|かる}く{見|み}ている）と{痛|いた}い{目|め}にあう」と{注意|ちゅうい}する1が{自然|しぜん}。2は{自分|じぶん}たちが{軽|かる}く{見|み}られる{話|はなし}になっていて{合|あ}わない。",
+      "exp": "相手を軽く見ている発言に「侮っている（軽く見ている）と痛い目にあう」と注意する1が自然。2は自分たちが軽く見られる話になっていて合わない。", "expR": "{相手|あいて}を{軽|かる}く{見|み}ている{発言|はつげん}に「{侮|あなど}っている（{軽|かる}く{見|み}ている）と{痛|いた}い{目|め}にあう」と{注意|ちゅうい}する1が{自然|しぜん}。2は{自分|じぶん}たちが{軽|かる}く{見|み}られる{話|はなし}になっていて{合|あ}わない。", "enx": "The speaker is underestimating the opponent (last place last year, so an easy win). The natural reply warns them: if you underestimate them (侮っていると) you'll get burned, they've gotten stronger. You chose reply 2, which flips the direction: 侮られない means 'not be underestimated by others', which is about us, not the opponent. Watch the passive られ.",
       "en": "No — if you underestimate them you'll get burned. I hear they've gotten stronger.",
       "level": "N1",
       "id": "d1127-34"

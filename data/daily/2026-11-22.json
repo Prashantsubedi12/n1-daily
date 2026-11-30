@@ -627,7 +627,7 @@
         "思いがけない本に出会うために、ネットの書店を使うのはやめるべきだ。"
       ],
       "answer": 2,
-      "exp": "最後に「効率よく探すことと、迷いながら探すこと。その両方を手放さずにいたい」とある。2は一方だけを重視しており、筆者の考えとずれる。", "expR": "{最後|さいご}に「{効率|こうりつ}よく{探|さが}すことと、{迷|まよ}いながら{探|さが}すこと。その{両方|りょうほう}を{手放|てばな}さずにいたい」とある。2は{一方|いっぽう}だけを{重視|じゅうし}しており、{筆者|ひっしゃ}の{考|かんが}えとずれる。",
+      "exp": "最後に「効率よく探すことと、迷いながら探すこと。その両方を手放さずにいたい」とある。2は一方だけを重視しており、筆者の考えとずれる。", "expR": "{最後|さいご}に「{効率|こうりつ}よく{探|さが}すことと、{迷|まよ}いながら{探|さが}すこと。その{両方|りょうほう}を{手放|てばな}さずにいたい」とある。2は{一方|いっぽう}だけを{重視|じゅうし}しており、{筆者|ひっしゃ}の{考|かんが}えとずれる。", "enx": "The last line says the author wants to keep both: searching efficiently online and wandering in a bookstore. Option 2 picks only the bookstore side, which is the tempting trap because the author praises chance encounters. Options 1 and 4 attack online shops, which the author never does. Words like 両方 at the end usually carry the answer.",
       "en": "Keep both efficient searching and chance discoveries."
     },
     {
@@ -655,7 +655,7 @@
         "ベランダに物を置いている人は、点検の当日に片付ければよい。"
       ],
       "answer": 1,
-      "exp": "6〜10階は12月4日の10:00〜12:00が断水なので、7階の人はその時間に水が使えない。作業後は水がにごることがあり、ベランダは12月2日までに片付ける必要がある。", "expR": "6〜10{階|かい}は12{月|つき}4{日|にち}の10:00〜12:00が{断水|だんすい}なので、7{階|かい}の{人|ひと}はその{時間|じかん}に{水|みず}が{使|つか}えない。{作業|さぎょう}{後|ご}は{水|みず}がにごることがあり、ベランダは12{月|つき}2{日|にち}までに{片付|かたづ}ける{必要|ひつよう}がある。",
+      "exp": "6〜10階は12月4日の10:00〜12:00が断水なので、7階の人はその時間に水が使えない。作業後は水がにごることがあり、ベランダは12月2日までに片付ける必要がある。", "expR": "6〜10{階|かい}は12{月|つき}4{日|にち}の10:00〜12:00が{断水|だんすい}なので、7{階|かい}の{人|ひと}はその{時間|じかん}に{水|みず}が{使|つか}えない。{作業|さぎょう}{後|ご}は{水|みず}がにごることがあり、ベランダは12{月|つき}2{日|にち}までに{片付|かたづ}ける{必要|ひつよう}がある。", "enx": "Floors 6 to 10 have no water on December 4 from 10:00 to 12:00, so a 7th-floor resident can't use water that morning. Workers do not enter rooms, the water may be cloudy right after the work, and balconies must be cleared by December 2, not on the day. For notices, match each choice against one specific line.",
       "en": "7th floor: no water on the morning of Dec 4."
     },
     {
