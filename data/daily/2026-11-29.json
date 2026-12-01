@@ -629,7 +629,7 @@
           "3": "Aだけの内容。"
         }
       },
-      "exp": "Aは「働きすぎて体を壊しては元も子もない…労働時間をある程度把握」、Bは「休む時間が削られる…労働時間の管理」と、どちらも働きすぎに触れている。", "expR": "Aは「{働|はたら}きすぎて{体|からだ}を{壊|こわ}しては{元|もと}も{子|こ}もない…{労働|ろうどう}{時間|じかん}をある{程度|ていど}{把握|はあく}」、Bは「{休|やす}む{時間|じかん}が{削|けず}られる…{労働|ろうどう}{時間|じかん}の{管理|かんり}」と、どちらも{働|はたら}きすぎに{触|ふ}れている。",
+      "exp": "Aは「働きすぎて体を壊しては元も子もない…労働時間をある程度把握」、Bは「休む時間が削られる…労働時間の管理」と、どちらも働きすぎに触れている。", "expR": "Aは「{働|はたら}きすぎて{体|からだ}を{壊|こわ}しては{元|もと}も{子|こ}もない…{労働|ろうどう}{時間|じかん}をある{程度|ていど}{把握|はあく}」、Bは「{休|やす}む{時間|じかん}が{削|けず}られる…{労働|ろうどう}{時間|じかん}の{管理|かんり}」と、どちらも{働|はたら}きすぎに{触|ふ}れている。", "enx": "Text A warns that overworking and damaging your health defeats the purpose, so the company should track working hours. Text B says rest time gets cut and hours must be managed. Both mention the risk of overwork. Knowledge helping your main job and easing income worries appear only in A, and the worry about confidential information appears only in B.",
       "en": "Both mention the risk of overwork.",
       "level": "N1",
       "id": "d1129-29"
@@ -657,7 +657,7 @@
           "3": "Bはルールを整えるのが先決だと言っている。"
         }
       },
-      "exp": "Aは「社員の可能性を一つの会社の中に閉じ込めておく時代は終わった」と前向き。Bは「手放しで勧める気にはなれない」「ルールを整えることが先決」と慎重。", "expR": "Aは「{社員|しゃいん}の{可能|かのう}{性|せい}を{一|ひと}つの{会社|かいしゃ}の{中|なか}に{閉|と}じ{込|こ}めておく{時代|じだい}は{終|お}わった」と{前向|まえむ}き。Bは「{手放|てばな}しで{勧|すす}める{気|き}にはなれない」「ルールを{整|ととの}えることが{先決|せんけつ}」と{慎重|しんちょう}。",
+      "exp": "Aは「社員の可能性を一つの会社の中に閉じ込めておく時代は終わった」と前向き。Bは「手放しで勧める気にはなれない」「ルールを整えることが先決」と慎重。", "expR": "Aは「{社員|しゃいん}の{可能|かのう}{性|せい}を{一|ひと}つの{会社|かいしゃ}の{中|なか}に{閉|と}じ{込|こ}めておく{時代|じだい}は{終|お}わった」と{前向|まえむ}き。Bは「{手放|てばな}しで{勧|すす}める{気|き}にはなれない」「ルールを{整|ととの}えることが{先決|せんけつ}」と{慎重|しんちょう}。", "enx": "A is positive: it says the era of locking employees' potential inside one company is over. B is cautious: it can't recommend side jobs without reservation (手放しで勧める気にはなれない) and says rules come first (先決). Option 2 swaps the two positions, a common trap in integrated questions.",
       "en": "A is positive; B is cautious and wants rules first.",
       "level": "N1",
       "id": "d1129-30"
@@ -680,7 +680,7 @@
         "部長は仕事が早いにもほどがあるね。助かるよ。"
       ],
       "answer": 1,
-      "exp": "「勝手にもほどがある」＝あまりにも勝手だと非難する言い方で、2が自然。3は「にもほどがある」を「助かる」というほめ言葉と一緒に使っていて矛盾する。", "expR": "「{勝手|かって}にもほどがある」＝あまりにも{勝手|かって}だと{非難|ひなん}する{言|い}い{方|かた}で、2が{自然|しぜん}。3は「にもほどがある」を「{助|たす}かる」というほめ{言葉|ことば}と{一緒|いっしょ}に{使|つか}っていて{矛盾|むじゅん}する。",
+      "exp": "「勝手にもほどがある」＝あまりにも勝手だと非難する言い方で、2が自然。3は「にもほどがある」を「助かる」というほめ言葉と一緒に使っていて矛盾する。", "expR": "「{勝手|かって}にもほどがある」＝あまりにも{勝手|かって}だと{非難|ひなん}する{言|い}い{方|かた}で、2が{自然|しぜん}。3は「にもほどがある」を「{助|たす}かる」というほめ{言葉|ことば}と{一緒|いっしょ}に{使|つか}っていて{矛盾|むじゅん}する。", "enx": "〜にもほどがある criticizes something as going too far: 勝手にもほどがある = this is way too selfish. The speaker is complaining that the manager changed the materials late at night again, so a sympathetic complaint fits. Reply 3 pairs the pattern with 助かる (that helps), which contradicts its critical tone.",
       "en": "Again? That's way too selfish of him.",
       "level": "N1",
       "id": "d1129-31"
@@ -703,7 +703,7 @@
         "わかりました。では、月曜まで猶予をあげましょう。"
       ],
       "answer": 2,
-      "exp": "締め切りを延ばしてほしいという頼みに、「月曜まで猶予をあげましょう」と応じる3が自然。1と2は「猶予」を提出物のように使っていて意味が通らない。", "expR": "{締|し}め{切|き}りを{延|の}ばしてほしいという{頼|たの}みに、「{月曜|げつよう}まで{猶予|ゆうよ}をあげましょう」と{応|おう}じる3が{自然|しぜん}。1と2は「{猶予|ゆうよ}」を{提出|ていしゅつ}{物|ぶつ}のように{使|つか}っていて{意味|いみ}が{通|とお}らない。",
+      "exp": "締め切りを延ばしてほしいという頼みに、「月曜まで猶予をあげましょう」と応じる3が自然。1と2は「猶予」を提出物のように使っていて意味が通らない。", "expR": "{締|し}め{切|き}りを{延|の}ばしてほしいという{頼|たの}みに、「{月曜|げつよう}まで{猶予|ゆうよ}をあげましょう」と{応|おう}じる3が{自然|しぜん}。1と2は「{猶予|ゆうよ}」を{提出|ていしゅつ}{物|ぶつ}のように{使|つか}っていて{意味|いみ}が{通|とお}らない。", "enx": "猶予 (ゆうよ) means a grace period or extension. The student asks for the deadline to be pushed to Monday, so the teacher granting a grace period until Monday is the natural reply. Replies 1 and 2 treat 猶予 as if it were a document you submit, which makes no sense.",
       "en": "All right, I'll give you until Monday.",
       "level": "N1",
       "id": "d1129-32"
@@ -750,7 +750,7 @@
         "今のアパートでは犬が飼えないから"
       ],
       "answer": 3,
-      "exp": "今のアパートは便利で家賃も悪くなく、隣の人ともトラブルはない。「犬を飼いたくて…ペット禁止」が理由。駅から遠くなるのは次の部屋の話。", "expR": "{今|いま}のアパートは{便利|べんり}で{家賃|やちん}も{悪|わる}くなく、{隣|となり}の{人|ひと}ともトラブルはない。「{犬|いぬ}を{飼|か}いたくて…ペット{禁止|きんし}」が{理由|りゆう}。{駅|えき}から{遠|とお}くなるのは{次|つぎ}の{部屋|へや}の{話|はなし}。",
+      "exp": "今のアパートは便利で家賃も悪くなく、隣の人ともトラブルはない。「犬を飼いたくて…ペット禁止」が理由。駅から遠くなるのは次の部屋の話。", "expR": "{今|いま}のアパートは{便利|べんり}で{家賃|やちん}も{悪|わる}くなく、{隣|となり}の{人|ひと}ともトラブルはない。「{犬|いぬ}を{飼|か}いたくて…ペット{禁止|きんし}」が{理由|りゆう}。{駅|えき}から{遠|とお}くなるのは{次|つぎ}の{部屋|へや}の{話|はなし}。", "enx": "He says the current flat is convenient, the rent is fine, and the neighbour is nice, which rules out options 1 to 3. The real reason comes after 実は: he wants a dog next year and the flat bans pets. Being far from the station describes the next place, not the reason for leaving.",
       "en": "Because pets aren't allowed in his current apartment.",
       "level": "N1",
       "id": "d1129-33"
@@ -793,7 +793,7 @@
         "ネットの例文をよく覚えること"
       ],
       "answer": 2,
-      "exp": "敬語は「少しぐらい間違えても」大丈夫、服装は「スーツで十分」。「それより大切なのは…自分の言葉で話せること」と言っている。", "expR": "{敬語|けいご}は「{少|すこ}しぐらい{間違|まちが}えても」{大丈夫|だいじょうぶ}、{服装|ふくそう}は「スーツで{十分|じゅうぶん}」。「それより{大切|たいせつ}なのは…{自分|じぶん}の{言葉|ことば}で{話|はな}せること」と{言|い}っている。",
+      "exp": "敬語は「少しぐらい間違えても」大丈夫、服装は「スーツで十分」。「それより大切なのは…自分の言葉で話せること」と言っている。", "expR": "{敬語|けいご}は「{少|すこ}しぐらい{間違|まちが}えても」{大丈夫|だいじょうぶ}、{服装|ふくそう}は「スーツで{十分|じゅうぶん}」。「それより{大切|たいせつ}なのは…{自分|じぶん}の{言葉|ことば}で{話|はな}せること」と{言|い}っている。", "enx": "She says small honorific mistakes rarely get you rejected and a suit is enough. Then comes それより大切なのは (more important than that): explaining in your own words why you want to work there. Memorizing online sample answers is exactly what she warns against. In point questions, the answer often follows それより or 大切なのは.",
       "en": "Explaining in your own words why you want to work there.",
       "level": "N1",
       "id": "d1129-34"
@@ -840,7 +840,7 @@
         "届出書を書いて窓口に出す"
       ],
       "answer": 1,
-      "exp": "転出証明書はもう持っている。係の人は「まずこちらの番号札を取って」と言い、届出書は待っている間に書く。健康保険は転入届の後。", "expR": "{転出|てんしゅつ}{証明|しょうめい}{書|しょ}はもう{持|も}っている。{係|かかり}の{人|ひと}は「まずこちらの{番号|ばんごう}{札|さつ}を{取|と}って」と{言|い}い、{届出|とどけで}{書|しょ}は{待|ま}っている{間|ま}に{書|か}く。{健康|けんこう}{保険|ほけん}は{転入|てんにゅう}{届|とどけ}の{後|のち}。",
+      "exp": "転出証明書はもう持っている。係の人は「まずこちらの番号札を取って」と言い、届出書は待っている間に書く。健康保険は転入届の後。", "expR": "{転出|てんしゅつ}{証明|しょうめい}{書|しょ}はもう{持|も}っている。{係|かかり}の{人|ひと}は「まずこちらの{番号|ばんごう}{札|さつ}を{取|と}って」と{言|い}い、{届出|とどけで}{書|しょ}は{待|ま}っている{間|ま}に{書|か}く。{健康|けんこう}{保険|ほけん}は{転入|てんにゅう}{届|とどけ}の{後|のち}。", "enx": "He already has the moving-out certificate, so option 1 is done. The clerk says まず (first) take a number ticket and wait, and fill in the form while waiting. Health insurance comes after the moving-in notice. The word まず in the clerk's instruction is the clue.",
       "en": "First, take a number ticket.",
       "level": "N1",
       "id": "d1129-35"
@@ -883,7 +883,7 @@
         "会議室を予約する"
       ],
       "answer": 2,
-      "exp": "「印刷の前に、3ページ目のグラフを最新の数字に直して」と言われている。印刷は25部でその後。会議室は女の人が予約済み。", "expR": "「{印刷|いんさつ}の{前|まえ}に、3ページ{目|め}のグラフを{最新|さいしん}の{数字|すうじ}に{直|なお}して」と{言|い}われている。{印刷|いんさつ}は25{部|ぶ}でその{後|ご}。{会議|かいぎ}{室|しつ}は{女|おんな}の{人|ひと}が{予約|よやく}{済|ず}み。",
+      "exp": "「印刷の前に、3ページ目のグラフを最新の数字に直して」と言われている。印刷は25部でその後。会議室は女の人が予約済み。", "expR": "「{印刷|いんさつ}の{前|まえ}に、3ページ{目|め}のグラフを{最新|さいしん}の{数字|すうじ}に{直|なお}して」と{言|い}われている。{印刷|いんさつ}は25{部|ぶ}でその{後|ご}。{会議|かいぎ}{室|しつ}は{女|おんな}の{人|ひと}が{予約|よやく}{済|ず}み。", "enx": "The number of copies changed from 20 to 25, but the boss says 印刷の前に (before printing) fix the graph on page 3 with the new sales data. So correcting the graph comes first, and printing 25 copies comes after. The meeting room is already booked by the boss.",
       "en": "First, update the graph with the latest figures.",
       "level": "N1",
       "id": "d1129-36"
