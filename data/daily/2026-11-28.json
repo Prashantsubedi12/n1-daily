@@ -814,7 +814,7 @@
         "値段"
       ],
       "answer": 2,
-      "exp": "カメラと電池はほめている。値段は「わかってたこと」と気にしていない。「重いのよ…それだけが残念」が不満。", "expR": "カメラと{電池|でんち}はほめている。{値段|ねだん}は「わかってたこと」と{気|き}にしていない。「{重|おも}いのよ…それだけが{残念|ざんねん}」が{不満|ふまん}。",
+      "exp": "カメラと電池はほめている。値段は「わかってたこと」と気にしていない。「重いのよ…それだけが残念」が不満。", "expR": "カメラと{電池|でんち}はほめている。{値段|ねだん}は「わかってたこと」と{気|き}にしていない。「{重|おも}いのよ…それだけが{残念|ざんねん}」が{不満|ふまん}。", "enx": "She praises the camera and says the battery lasts longer than before. Her complaint comes with ただね (but): the phone is 50 grams heavier and tires her hand, and she says that is the only regret (それだけが残念). The price she already knew about before buying, so it is not a complaint.",
       "en": "The weight — it's 50 grams heavier.",
       "level": "N1",
       "id": "d1128-35"
@@ -869,7 +869,7 @@
         "先生に原稿を見せる"
       ],
       "answer": 2,
-      "exp": "申込書は「今日の5時が締め切り」で「それが先」。スライドと原稿は明日見せればいい。", "expR": "{申込|もうしこみ}{書|しょ}は「{今日|きょう}の5{時|じ}が{締|し}め{切|き}り」で「それが{先|さき}」。スライドと{原稿|げんこう}は{明日|あした}{見|み}せればいい。",
+      "exp": "申込書は「今日の5時が締め切り」で「それが先」。スライドと原稿は明日見せればいい。", "expR": "{申込|もうしこみ}{書|しょ}は「{今日|きょう}の5{時|じ}が{締|し}め{切|き}り」で「それが{先|さき}」。スライドと{原稿|げんこう}は{明日|あした}{見|み}せればいい。", "enx": "The application form is due today at 5 o'clock, and the teacher says それが先 (that comes first). The slides and the draft can both be shown tomorrow, so options 2 and 4 come later. A same-day deadline always beats tasks that can wait until tomorrow.",
       "en": "First, get the application form at the office and submit it.",
       "level": "N1",
       "id": "d1128-36"
@@ -916,7 +916,7 @@
         "レジに入る"
       ],
       "answer": 1,
-      "exp": "飲み物は山田くんが済ませた。電話は店長が折り返す。レジは補充の後。まずお菓子の棚の補充をする。", "expR": "{飲|の}み{物|もの}は{山田|やまだ}くんが{済|す}ませた。{電話|でんわ}は{店長|てんちょう}が{折|お}り{返|かえ}す。レジは{補充|ほじゅう}の{後|のち}。まずお{菓子|かし}の{棚|たな}の{補充|ほじゅう}をする。",
+      "exp": "飲み物は山田くんが済ませた。電話は店長が折り返す。レジは補充の後。まずお菓子の棚の補充をする。", "expR": "{飲|の}み{物|もの}は{山田|やまだ}くんが{済|す}ませた。{電話|でんわ}は{店長|てんちょう}が{折|お}り{返|かえ}す。レジは{補充|ほじゅう}の{後|のち}。まずお{菓子|かし}の{棚|たな}の{補充|ほじゅう}をする。", "enx": "The drinks were already restocked by Yamada in the morning, and the manager will call the customer back himself. The register comes after the restocking (補充が終わったら). So her first job is to restock the snack shelves. Cross out each task someone else takes over.",
       "en": "First, restock the snack shelves.",
       "level": "N1",
       "id": "d1128-37"
