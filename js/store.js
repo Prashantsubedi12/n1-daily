@@ -12,7 +12,7 @@ const INTERVALS = [1, 2, 4, 7, 15, 30];
 
 export const EXAM_DATE = '2026-12-06';
 // Shown in 設定 so we can tell which code a phone is running. Bump together with VERSION in sw.js.
-export const APP_VERSION = 'v22';
+export const APP_VERSION = 'v23';
 
 function defaults() {
   return {
@@ -26,9 +26,10 @@ function defaults() {
       ui: 'en',       // menus and labels: 'en' (English with key Japanese terms) or 'ja'
       mincho: false,
       big: false,
-      examMode: false,
+      examMode: true, // 本番モード: audio plays once, like the real test
       sound: true,
-      rate: 1.0,
+      rate: 1.15,     // recordings are clear and slow; 1.15 is close to real N1 speed
+      honban: 1,      // v23 one-time switch to exam settings has run
       voiceF: '',
       voiceM: '',
     },
@@ -80,6 +81,11 @@ export function load() {
     const migrated = progressState(saved, base);
     const activeQuiz = Number.isInteger(saved.activeQuiz?.version) ? saved.activeQuiz : null;
     state = { ...migrated, activeQuiz };
+    // v23: he asked for real-test conditions. Once only: untouched speed 1.0 → 1.15, 本番モード on.
+    if (state.settings.honban !== 1) {
+      const st = state.settings;
+      state.settings = { ...st, rate: st.rate === 1 ? 1.15 : st.rate, examMode: true, honban: 1 };
+    }
     prunePlans();
     if (JSON.stringify(state) !== raw) save();
   } catch {

@@ -86,6 +86,7 @@ function settings(value, defaults) {
     rate: x => typeof x === 'number' && x >= 0.7 && x <= 1.3,
     voiceF: x => typeof x === 'string' && x.length <= 256,
     voiceM: x => typeof x === 'string' && x.length <= 256,
+    honban: x => x === 1,
   });
 }
 

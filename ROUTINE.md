@@ -26,6 +26,21 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
    - 文の組み立て (`type: "order"`): set `order` to the correct sequence of zero-based choice indices, with `answer` = the index in the ★ slot.
    - Reading: check every answer against the passage; put the exact sentence that proves it in `exp` when it helps.
    - Exactly one correct answer per question; distractors plausible but definitely wrong.
+   - **本番レベル (from 2026-12-03, his request: "too easy, make it like the real test").** Every question must be at
+     real N1 difficulty or slightly above. Check each one against this before saving:
+     - 読解: the answer is never a sentence copied from the passage. Ask for 筆者の主張, the reason behind an
+       underlined part, or what これ/そのような points to — things that need the whole paragraph. Every distractor
+       reuses the passage's own words but twists them (half true, overgeneralised, cause/effect reversed, the opinion
+       the author argues against). Passages are abstract 評論/エッセイ (society, language, science, art, work), with
+       a turn (しかし/とはいえ) and the author's real point in the last paragraph. Length: 短文 220–250字, 中文 550–600字,
+       長文 1000–1200字. 統合理解: two texts that partly agree and partly disagree.
+     - 聴解: natural fast conversation, not textbook. 4–8 turns for point/task (response stays one line), with fillers
+       (えーと、あのさ、まあ), one speaker changing their mind or correcting the other, and wrong-but-mentioned
+       details (a time, price or reason first said and then changed). The answer is the final decision, never the first
+       thing said. point/task have 4 choices. summary: a 6–9 sentence monologue, the question asks the speaker's main
+       point, and every choice is something the speaker mentioned.
+     - 言語知識: N1-only vocabulary and grammar (no N2 points), distractors that are all grammatical-looking N1 forms
+       with close meanings, so the learner must know the nuance (e.g. とばかりに vs んばかりに, にかこつけて vs をいいことに).
    - Every new question gets `enx`: 2–4 plain English sentences (40–700 chars) that say why the answer is right,
      why the tempting wrong choices are wrong, and one memory hook or the clue in the text. Japanese words may appear
      with their reading, but the sentence is English. He reads Japanese slowly (N2), so this is how he learns from mistakes.
