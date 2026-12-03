@@ -12,6 +12,9 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
   滞る とどこおる/とどまる, 委託 いたく/いだく, 円滑 えんかつ/えんこう, 措置 そち, 抑制 よくせい, 著しい いちじるしい).
   New sentences, never copies. The `enx` must say in one line how to tell the pair apart.
 - 2 questions on the trap 〜とばかりに vs 〜んばかりに (his wrong pick twice), 1 each on the slow items (欺く, 促す, 試行錯誤).
+- Added 2026-12-03 late (his last session before the sets): also use 浮き彫り/しわ寄せ, 醍醐味/趣向, めざましい/たくましい
+  as 文脈規定 pairs, and make 3 of the 8 grammar questions his real grammar misses with his wrong pick as a distractor:
+  〜なくしては/をよそに, 〜をおいて/をもって, 〜たところで/からには. 1 文の組み立て on 〜べくして (forgotten item).
 - To keep the set ~35: grammar 8, 文の組み立て 2, 用法 2, no 文章の文法; reading 1 中文 + 1 短文; listening 6.
 - `report` names the 3 pairs he most needs to separate, nothing else new.
 
