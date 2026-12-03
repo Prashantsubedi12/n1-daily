@@ -318,6 +318,11 @@ function viewLearn() {
   view.innerHTML = `
   <h2 class="page-title">${date === today ? '今日の新出' : '新出カード'} <span class="small muted">${date ? date.slice(5).replace('-', '/') : ''}</span></h2>
   ${!cards.length ? '<p class="muted">新出カードはまだありません。</p>' : ''}
+  ${date && date < today ? `<div class="card review-phase">
+    <p><b>復習期間：試験まで新出カードはありません</b></p>
+    <p class="small muted">新しいカードは最後の新出日で終わりです。下のカードは復習用です。毎日の新しい問題はホームの「今日の練習」にあります。</p>
+    <a class="btn primary wide" href="#/">今日の練習へ</a>
+  </div>` : ''}
   ${grammar.length ? `<h3 class="sec-title">文法 <span class="muted small">${grammar.length}</span></h3>${grammar.map(card).join('')}` : ''}
   ${vocab.length ? `<h3 class="sec-title">語彙 <span class="muted small">${vocab.length}</span></h3>${vocab.map(card).join('')}` : ''}
   ${quizCount ? `<button class="btn primary wide" id="learnQuiz">確認問題（${Math.min(quizCount, 12)}問）</button>` : ''}

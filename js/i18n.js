@@ -47,6 +47,9 @@ const PHRASES = {
   今日の新出: "Today's new items", 新出カード: 'New items', '新出カードはまだありません。': 'No new items yet.',
   文法: 'Grammar', 語彙: 'Vocabulary', 覚えた: 'Got it', 漢字マッチ: 'Kanji match', これまでの新出: 'Earlier new items',
   過去の教材を読み込む: 'Load earlier material', '過去の教材を読み込めませんでした。': "Couldn't load earlier material.",
+  '復習期間：試験まで新出カードはありません': 'Review phase: no new cards until the exam',
+  '新しいカードは最後の新出日で終わりです。下のカードは復習用です。毎日の新しい問題はホームの「今日の練習」にあります。': "New cards ended on the date shown above. The cards below are for review. Fresh questions arrive every day in Today's practice on Home.",
+  今日の練習へ: "Go to today's practice",
   '今日の新出コンプリート🎉': "Today's new items done 🎉", 新出の確認: 'New items check', 読み上げ: 'Read aloud',
   // Practice / review
   分野別練習: 'Practice by section', '解いた数/全問・正答率': 'Answered / total · accuracy', 'N2 復習': 'N2 review',

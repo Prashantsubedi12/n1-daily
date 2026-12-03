@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-12-03",
+      "version": "v22",
+      "title": "新出ページに「復習期間」の案内",
+      "detail": "11月28日から試験までは新出カードがない復習期間なので、新出ページが11/27のまま変わらず、壊れているように見えていました。今は「復習期間」と表示し、今日の練習へのボタンを出します。"
+    },
+    {
       "date": "2026-11-30",
       "version": "v21",
       "title": "聴解は▶で聞いてから答える",
