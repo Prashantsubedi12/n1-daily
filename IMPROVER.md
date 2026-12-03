@@ -148,3 +148,8 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   playback ends with 再生終了 — local smoke failed on baseline v23 too (not a flake); now accepts either. Local + live
   smoke OK. Watch: he served the app from n1-daily.vercel.app (showed v21) — that address may lag main; rounds often
   left without an end (復習 3/4, tag 3/4).
+- 2026-12-03 v25 (agent, scheduled run after v24 the same night). Gate active (4 finished rounds, 40 answers since the v24
+  mark). The late session added confusions v24's rule didn't list: grammar misses 〜なくしては/をよそに, 〜をおいて/をもって,
+  〜たところで/からには, vocab pairs 浮き彫り/しわ寄せ, 醍醐味/趣向, めざましい/たくましい, and forgotten 〜べくして. One change only
+  (exam 12-06, keep the app stable): ROUTINE.md final-sets rule now includes them (3 of 8 grammar on his real misses).
+  No app code changed beyond the version bump. npm test 38/0, validate OK, local + live smoke OK.
