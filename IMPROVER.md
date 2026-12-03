@@ -139,3 +139,12 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   change: data is one study day. First local smoke run timed out on the recorded-voice step (180s), then passed 3× in a row
   and the baseline passed — treated as a cold-start flake; watch it. Live smoke OK. Watch next: real 聴解 answers with pl≥1,
   and the trap 〜とばかりに→んばかりに (×2); 読解 speed ×1.11 of target on 短文.
+- 2026-12-03 v24 (agent, run by hand on his request after he fixed sync on the Vercel address — it had no token, so
+  nothing reached progress between 12-01 and 12-03 23:20). Gate active (9 finished rounds, 66 answers since 11-30).
+  Data: 言語知識 65% (文脈規定 38%, 漢字読み 73% with near-miss readings) vs 読解 93%, 聴解 81% — 読解 is no longer the weak
+  section in the app. The 12-04 set (made before the sync landed) had only 1 文脈規定 + 3 漢字読み. Change 1: ROUTINE.md
+  final-sets rule for 12-05/12-06 — 文脈規定 8 + 漢字読み 6 from his real confused pairs, 2 on とばかりに/んばかりに, updated
+  "weakest section" line. Change 2: tools/smoke.mjs 聴解 step waited for もう一度聞く, but v23 made 本番モード default so
+  playback ends with 再生終了 — local smoke failed on baseline v23 too (not a flake); now accepts either. Local + live
+  smoke OK. Watch: he served the app from n1-daily.vercel.app (showed v21) — that address may lag main; rounds often
+  left without an end (復習 3/4, tag 3/4).
