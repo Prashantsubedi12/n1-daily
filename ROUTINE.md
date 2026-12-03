@@ -1,7 +1,19 @@
 # Daily generator — instructions for the scheduled Claude run (~23:10 JST, writes the next day's set)
 
-Goal: get Prashant from 81 → 100+/180 on JLPT N1, **2026-12-06**. Weakest section: 読解.
+Goal: get Prashant from 81 → 100+/180 on JLPT N1, **2026-12-06**. Weakest section in the app now: 言語知識
+(2026-12-03 data: 言語知識 65%, 読解 93%, 聴解 81% over 7 days; 文脈規定 38% is his worst type). 読解 was weakest on past tests,
+so keep it daily, but don't add extra 読解 unless the analyze report shows it falling again.
 Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`) + a full English explanation (`enx`).
+
+**Final sets (2026-12-05 and 2026-12-06), added by the improver on 2026-12-03:** these override the per-type caps below.
+- 文脈規定 **8** and 漢字読み **6**, all targeted. Build them from his actual near-misses in "Recent mistakes": every
+  question uses the word he confused as a distractor next to the right one (e.g. 補填/補足, 追及/追求, 足並み/足取り,
+  目処/兆し, いっそ/なまじ/ろくに, まばら/おろそか, まちまち/ありきたり, 侮れない/欺けない; readings 甚大 じんだい/じんたい,
+  滞る とどこおる/とどまる, 委託 いたく/いだく, 円滑 えんかつ/えんこう, 措置 そち, 抑制 よくせい, 著しい いちじるしい).
+  New sentences, never copies. The `enx` must say in one line how to tell the pair apart.
+- 2 questions on the trap 〜とばかりに vs 〜んばかりに (his wrong pick twice), 1 each on the slow items (欺く, 促す, 試行錯誤).
+- To keep the set ~35: grammar 8, 文の組み立て 2, 用法 2, no 文章の文法; reading 1 中文 + 1 短文; listening 6.
+- `report` names the 3 pairs he most needs to separate, nothing else new.
 
 1. `git pull` and `git fetch origin progress`
 2. `node tools/analyze.mjs` → read the whole report: estimated score per section, accuracy by type, weak tags, recent mistakes with the wrong choice picked, reading speed, traps (same wrong option twice), forgotten items, slow-but-correct items, and reported questions.

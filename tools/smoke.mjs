@@ -319,7 +319,8 @@ const flow = [
     if (r.tts) throw new Error('device TTS was used although recordings exist');
     if (!r.mp3) throw new Error('no recorded clip was fetched');
     // Every line, pause and choice plays through to the end.
-    await page.waitForFunction(() => document.querySelector('#lnote')?.textContent.includes('もう一度聞く'), { timeout: 180000 });
+    // 本番モード (on by default since v23) ends with 再生終了; normal mode ends with もう一度聞く.
+    await page.waitForFunction(() => /もう一度聞く|再生終了/.test(document.querySelector('#lnote')?.textContent || ''), { timeout: 180000 });
     await answerOne();
     await exitRound();
   }),
