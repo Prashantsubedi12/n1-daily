@@ -233,7 +233,7 @@
         "ちょくそく"
       ],
       "answer": 0,
-      "exp": "督促＝とくそく（早くするように促すこと）。「督」は「監督（かんとく）」の「とく」、「促」は「促進（そくしん）」の「そく」。前に選んだ「しゅくそく」「とくさく」はどちらも誤り。", "expR": "{督促|とくそく}＝とくそく（{早|はや}くするように{促|うなが}すこと）。「{督|とく}」は「{監督|かんとく}（かんとく）」の「とく」、「促」は「{促進|そくしん}（そくしん）」の「そく」。{前|まえ}に{選|えら}んだ「しゅくそく」「とくさく」はどちらも{誤|あやま}り。",
+      "exp": "督促＝とくそく（早くするように促すこと）。「督」は「監督（かんとく）」の「とく」、「促」は「促進（そくしん）」の「そく」。前に選んだ「しゅくそく」「とくさく」はどちらも誤り。", "expR": "{督促|とくそく}＝とくそく（{早|はや}くするように{促|うなが}すこと）。「{督|とく}」は「{監督|かんとく}（かんとく）」の「とく」、「促」は「{促進|そくしん}（そくしん）」の「そく」。{前|まえ}に{選|えら}んだ「しゅくそく」「とくさく」はどちらも{誤|あやま}り。", "enx": "督促 is read とくそく, meaning a demand to pay or act quickly, as with an overdue rent reminder. 督 is とく as in 監督 (かんとく), and 促 is そく as in 促進 (そくしん). The wrong choices change one sound each: しゅく, さく, ちょく. Hook: 督促状 = a payment reminder letter.",
       "en": "My rent was late, and the management company called to demand payment.",
       "level": "N1",
       "id": "d1126-01"
@@ -251,7 +251,7 @@
         "つぐなわれて"
       ],
       "answer": 0,
-      "exp": "賄う＝まかなう（必要な費用などを用意してやりくりする）。前に選んだ「やしなう」は「養う」、「うるおう」は「潤う」の読みで、別の字。", "expR": "{賄|まかな}う＝まかなう（{必要|ひつよう}な{費用|ひよう}などを{用意|ようい}してやりくりする）。{前|まえ}に{選|えら}んだ「やしなう」は「{養|やしな}う」、「うるおう」は「{潤|うるお}う」の{読|よ}みで、{別|べつ}の{字|じ}。",
+      "exp": "賄う＝まかなう（必要な費用などを用意してやりくりする）。前に選んだ「やしなう」は「養う」、「うるおう」は「潤う」の読みで、別の字。", "expR": "{賄|まかな}う＝まかなう（{必要|ひつよう}な{費用|ひよう}などを{用意|ようい}してやりくりする）。{前|まえ}に{選|えら}んだ「やしなう」は「{養|やしな}う」、「うるおう」は「{潤|うるお}う」の{読|よ}みで、{別|べつ}の{字|じ}。", "enx": "賄う is read まかなう: to cover costs or supply what is needed, as in 寄付で賄う (fund through donations). You picked やしなう, which is 養う (support a family, raise). うるおう is 潤う (become moist or prosperous) and つぐなう is 償う (make amends). Hook: 賄 has 貝 (money) in it, so it is about paying for things.",
       "en": "The facility's running costs are covered entirely by donations from citizens.",
       "level": "N1",
       "id": "d1126-02"
@@ -269,7 +269,7 @@
         "つくろって"
       ],
       "answer": 0,
-      "exp": "偽る＝いつわる（本当でないことを本当のように言う）。前に選んだ「あざむく」は「欺く」の読みで、意味は近いが別の字。「つくろう」は「繕う」。", "expR": "{偽|いつわ}る＝いつわる（{本当|ほんとう}でないことを{本当|ほんとう}のように{言|い}う）。{前|まえ}に{選|えら}んだ「あざむく」は「{欺|あざむ}く」の{読|よ}みで、{意味|いみ}は{近|ちか}いが{別|べつ}の{字|じ}。「つくろう」は「{繕|つくろ}う」。",
+      "exp": "偽る＝いつわる（本当でないことを本当のように言う）。前に選んだ「あざむく」は「欺く」の読みで、意味は近いが別の字。「つくろう」は「繕う」。", "expR": "{偽|いつわ}る＝いつわる（{本当|ほんとう}でないことを{本当|ほんとう}のように{言|い}う）。{前|まえ}に{選|えら}んだ「あざむく」は「{欺|あざむ}く」の{読|よ}みで、{意味|いみ}は{近|ちか}いが{別|べつ}の{字|じ}。「つくろう」は「{繕|つくろ}う」。", "enx": "偽る is read いつわる: to lie about something, such as one's age. You chose あざむく, the reading of 欺く, which means to deceive a person. The meanings are close, but 偽る takes the fact being falsified (年齢を偽る), while 欺く takes the person deceived (人を欺く). つくろう is 繕う (mend, keep up appearances).",
       "en": "He had applied for the part-time job lying about his age.",
       "level": "N1",
       "id": "d1126-03"
@@ -287,7 +287,7 @@
         "へいかい"
       ],
       "answer": 0,
-      "exp": "弊害＝へいがい（害になる悪い影響）。「弊」は「疲弊（ひへい）」と同じ「へい」。前に選んだ「はいがい」は、形の似た「廃（はい）」と混同した読み。", "expR": "{弊害|へいがい}＝へいがい（{害|がい}になる{悪|わる}い{影響|えいきょう}）。「{弊|へい}」は「{疲弊|ひへい}（ひへい）」と{同|おな}じ「へい」。{前|まえ}に{選|えら}んだ「はいがい」は、{形|かたち}の{似|に}た「{廃|はい}（はい）」と{混同|こんどう}した{読|よ}み。",
+      "exp": "弊害＝へいがい（害になる悪い影響）。「弊」は「疲弊（ひへい）」と同じ「へい」。前に選んだ「はいがい」は、形の似た「廃（はい）」と混同した読み。", "expR": "{弊害|へいがい}＝へいがい（{害|がい}になる{悪|わる}い{影響|えいきょう}）。「{弊|へい}」は「{疲弊|ひへい}（ひへい）」と{同|おな}じ「へい」。{前|まえ}に{選|えら}んだ「はいがい」は、{形|かたち}の{似|に}た「{廃|はい}（はい）」と{混同|こんどう}した{読|よ}み。", "enx": "弊害 is read へいがい, a harmful side effect, like overuse of phones hurting children's sleep. 弊 is へい as in 疲弊 (ひへい). You chose はいがい, confusing 弊 with the similar-looking 廃 (はい). Hook: 弊 also appears in 弊社, the humble word for 'our company'.",
       "en": "The harmful effects of overusing smartphones are showing up even in children's sleep.",
       "level": "N1",
       "id": "d1126-04"
@@ -305,7 +305,7 @@
         "きよらかだった"
       ],
       "answer": 0,
-      "exp": "潔い＝いさぎよい（未練がなく、さっぱりしている）。前に選んだ「こころよい」は「快い」の読み。「いさましい」は「勇ましい」。", "expR": "{潔|いさぎよ}い＝いさぎよい（{未練|みれん}がなく、さっぱりしている）。{前|まえ}に{選|えら}んだ「こころよい」は「{快|こころよ}い」の{読|よ}み。「いさましい」は「{勇|いさ}ましい」。",
+      "exp": "潔い＝いさぎよい（未練がなく、さっぱりしている）。前に選んだ「こころよい」は「快い」の読み。「いさましい」は「勇ましい」。", "expR": "{潔|いさぎよ}い＝いさぎよい（{未練|みれん}がなく、さっぱりしている）。{前|まえ}に{選|えら}んだ「こころよい」は「{快|こころよ}い」の{読|よ}み。「いさましい」は「{勇|いさ}ましい」。", "enx": "潔い is read いさぎよい: graceful and clean-cut, accepting fault without excuses. You picked こころよい, which is 快い (pleasant). いさましい is 勇ましい (brave), close in feeling but a different word. Hook: 潔 is in 清潔 (clean), so 潔い = morally clean, no lingering excuses.",
       "en": "His attitude, admitting his fault without making excuses, was admirably straightforward.",
       "level": "N1",
       "id": "d1126-05"
@@ -323,7 +323,7 @@
         "ばつしょう"
       ],
       "answer": 0,
-      "exp": "抹消＝まっしょう（記録などを消して、なくすこと）。「抹」は「抹茶（まっちゃ）」と同じ「まっ」。前に選んだ「ばっしょう」は、形の似た「抜（ばつ）」と混同した読み。", "expR": "{抹消|まっしょう}＝まっしょう（{記録|きろく}などを{消|け}して、なくすこと）。「抹」は「{抹茶|まっちゃ}（まっちゃ）」と{同|おな}じ「まっ」。{前|まえ}に{選|えら}んだ「ばっしょう」は、{形|かたち}の{似|に}た「抜（ばつ）」と{混同|こんどう}した{読|よ}み。",
+      "exp": "抹消＝まっしょう（記録などを消して、なくすこと）。「抹」は「抹茶（まっちゃ）」と同じ「まっ」。前に選んだ「ばっしょう」は、形の似た「抜（ばつ）」と混同した読み。", "expR": "{抹消|まっしょう}＝まっしょう（{記録|きろく}などを{消|け}して、なくすこと）。「抹」は「{抹茶|まっちゃ}（まっちゃ）」と{同|おな}じ「まっ」。{前|まえ}に{選|えら}んだ「ばっしょう」は、{形|かたち}の{似|に}た「抜（ばつ）」と{混同|こんどう}した{読|よ}み。", "enx": "抹消 is read まっしょう: to erase a record completely. 抹 is まつ, becoming まっ before しょう, as in 抹茶 (まっちゃ). You chose ばっしょう, confusing 抹 with the similar-looking 抜 (ばつ). Hook: think of erasing your data like whisking matcha into nothing.",
       "en": "Once you cancel your membership, all your member information will be deleted.",
       "level": "N1",
       "id": "d1126-06"
@@ -341,7 +341,7 @@
         "どんざ"
       ],
       "answer": 0,
-      "exp": "頓挫＝とんざ（途中で行き詰まること）。「挫」は「挫折（ざせつ）」の「ざ」で、「つ」はつかない。前に選んだ「とんざつ」は誤り。", "expR": "{頓挫|とんざ}＝とんざ（{途中|とちゅう}で{行|い}き{詰|づ}まること）。「挫」は「{挫折|ざせつ}（ざせつ）」の「ざ」で、「つ」はつかない。{前|まえ}に{選|えら}んだ「とんざつ」は{誤|あやま}り。",
+      "exp": "頓挫＝とんざ（途中で行き詰まること）。「挫」は「挫折（ざせつ）」の「ざ」で、「つ」はつかない。前に選んだ「とんざつ」は誤り。", "expR": "{頓挫|とんざ}＝とんざ（{途中|とちゅう}で{行|い}き{詰|づ}まること）。「挫」は「{挫折|ざせつ}（ざせつ）」の「ざ」で、「つ」はつかない。{前|まえ}に{選|えら}んだ「とんざつ」は{誤|あやま}り。", "enx": "頓挫 is read とんざ: a plan breaking down halfway. 挫 is ざ as in 挫折 (ざせつ), with no つ attached. You picked とんざつ, which wrongly adds a syllable. Typical phrase: 計画が頓挫する. Hook: 頓 is the same とん as in 頓着 and 整頓.",
       "en": "The plan to build a new factory stalled because funds could not be raised.",
       "level": "N1",
       "id": "d1126-07"
@@ -359,7 +359,7 @@
         "そばから"
       ],
       "answer": 0,
-      "exp": "〜がてら＝〜をするのを兼ねて（散歩がてら）。前に選んだ「かたわら」は「仕事のかたわら勉強する」のように、長い期間並行して続けることに使い、一回の外出には合わない。", "expR": "〜がてら＝〜をするのを{兼|か}ねて（{散歩|さんぽ}がてら）。{前|まえ}に{選|えら}んだ「かたわら」は「{仕事|しごと}のかたわら{勉強|べんきょう}する」のように、{長|なが}い{期間|きかん}{並行|へいこう}して{続|つづ}けることに{使|つか}い、{一|いち}{回|かい}の{外出|がいしゅつ}には{合|あ}わない。",
+      "exp": "〜がてら＝〜をするのを兼ねて（散歩がてら）。前に選んだ「かたわら」は「仕事のかたわら勉強する」のように、長い期間並行して続けることに使い、一回の外出には合わない。", "expR": "〜がてら＝〜をするのを{兼|か}ねて（{散歩|さんぽ}がてら）。{前|まえ}に{選|えら}んだ「かたわら」は「{仕事|しごと}のかたわら{勉強|べんきょう}する」のように、{長|なが}い{期間|きかん}{並行|へいこう}して{続|つづ}けることに{使|つか}い、{一|いち}{回|かい}の{外出|がいしゅつ}には{合|あ}わない。", "enx": "〜がてら means doing one thing while also using the chance to do another: go to the bookshop as part of a walk. You chose かたわら, which is for two activities carried on in parallel over a long period (仕事のかたわら勉強する), not a single outing. ながらに means 'while remaining' and そばから means 'no sooner than'.",
       "en": "The weather's nice, so I'll take a walk and stop by the bookstore near the station.",
       "level": "N1",
       "id": "d1126-08"
@@ -377,7 +377,7 @@
         "を皮切りに"
       ],
       "answer": 0,
-      "exp": "〜をよそに＝〜を気にかけないで、無視して。前に選んだ「をもって」は「本日をもって」「書面をもって」のように時点や手段を表し、心配を無視する意味はない。", "expR": "〜をよそに＝〜を{気|き}にかけないで、{無視|むし}して。{前|まえ}に{選|えら}んだ「をもって」は「{本日|ほんじつ}をもって」「{書面|しょめん}をもって」のように{時点|じてん}や{手段|しゅだん}を{表|あらわ}し、{心配|しんぱい}を{無視|むし}する{意味|いみ}はない。",
+      "exp": "〜をよそに＝〜を気にかけないで、無視して。前に選んだ「をもって」は「本日をもって」「書面をもって」のように時点や手段を表し、心配を無視する意味はない。", "expR": "〜をよそに＝〜を{気|き}にかけないで、{無視|むし}して。{前|まえ}に{選|えら}んだ「をもって」は「{本日|ほんじつ}をもって」「{書面|しょめん}をもって」のように{時点|じてん}や{手段|しゅだん}を{表|あらわ}し、{心配|しんぱい}を{無視|むし}する{意味|いみ}はない。", "enx": "〜をよそに means ignoring something, especially other people's worry: he climbed the winter mountain despite his family's concern. You chose をもって, which marks a means or an end point (本日をもって閉店). をもとに means 'based on', and を皮切りに means 'starting with'. Hook: よそ = elsewhere, so the worry is pushed aside.",
       "en": "Ignoring his family's worries, he went off alone to climb a mountain in winter.",
       "level": "N1",
       "id": "d1126-09"
@@ -395,7 +395,7 @@
         "に先立って"
       ],
       "answer": 0,
-      "exp": "〜を限りに＝〜を最後に（それで終わりにする）。前に選んだ「を皮切りに」は「〜を始まりとして次々と」で、終了とは逆。「に至って」は「事態がそこまで進んで初めて」の意味。", "expR": "〜を{限|かぎ}りに＝〜を{最後|さいご}に（それで{終|お}わりにする）。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は「〜を{始|はじ}まりとして{次々|つぎつぎ}と」で、{終了|しゅうりょう}とは{逆|ぎゃく}。「に{至|いた}って」は「{事態|じたい}がそこまで{進|すす}んで{初|はじ}めて」の{意味|いみ}。",
+      "exp": "〜を限りに＝〜を最後に（それで終わりにする）。前に選んだ「を皮切りに」は「〜を始まりとして次々と」で、終了とは逆。「に至って」は「事態がそこまで進んで初めて」の意味。", "expR": "〜を{限|かぎ}りに＝〜を{最後|さいご}に（それで{終|お}わりにする）。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は「〜を{始|はじ}まりとして{次々|つぎつぎ}と」で、{終了|しゅうりょう}とは{逆|ぎゃく}。「に{至|いた}って」は「{事態|じたい}がそこまで{進|すす}んで{初|はじ}めて」の{意味|いみ}。", "enx": "〜を限りに means 'with this as the last time': the show ends with this month's broadcast. You chose を皮切りに, which is the opposite, 'starting with this, one after another'. に至って means 'only when things reached that point', and に先立って means 'prior to'. Hook: 限り = limit, the final point.",
       "en": "This long-running program will end with this month's broadcast.",
       "level": "N1",
       "id": "d1126-10"
@@ -413,7 +413,7 @@
         "リスク"
       ],
       "answer": 0,
-      "exp": "キャパシティ＝収容できる量・能力。前に選んだ「ポテンシャル」は「まだ表に出ていない潜在的な力」で、人数の上限には使わない。「ノルマ」は課された仕事の量。", "expR": "キャパシティ＝{収容|しゅうよう}できる{量|りょう}・{能力|のうりょく}。{前|まえ}に{選|えら}んだ「ポテンシャル」は「まだ{表|ひょう}に{出|で}ていない{潜在|せんざい}{的|てき}な{力|ちから}」で、{人数|にんずう}の{上限|じょうげん}には{使|つか}わない。「ノルマ」は{課|か}された{仕事|しごと}の{量|りょう}。",
+      "exp": "キャパシティ＝収容できる量・能力。前に選んだ「ポテンシャル」は「まだ表に出ていない潜在的な力」で、人数の上限には使わない。「ノルマ」は課された仕事の量。", "expR": "キャパシティ＝{収容|しゅうよう}できる{量|りょう}・{能力|のうりょく}。{前|まえ}に{選|えら}んだ「ポテンシャル」は「まだ{表|ひょう}に{出|で}ていない{潜在|せんざい}{的|てき}な{力|ちから}」で、{人数|にんずう}の{上限|じょうげん}には{使|つか}わない。「ノルマ」は{課|か}された{仕事|しごと}の{量|りょう}。", "enx": "キャパシティ (capacity) is how many people a place can hold, here 500. You picked ポテンシャル (potential), which is hidden ability not yet shown, so it doesn't fit a head count. ノルマ is an assigned quota of work, and リスク is risk. Hook: 会場のキャパ is everyday Japanese for venue size.",
       "en": "The venue's capacity is 500, so we can't accept more applications than that.",
       "level": "N1",
       "id": "d1126-11"
@@ -431,7 +431,7 @@
         "あっさり"
       ],
       "answer": 0,
-      "exp": "しぶしぶ＝気が進まないまま、嫌々。前に選んだ「急いで」は速さを表し、気持ちは表さない。「あっさり」は「こだわらずに簡単に」で、反対に近い。", "expR": "しぶしぶ＝{気|き}が{進|すす}まないまま、{嫌々|いやいや}。{前|まえ}に{選|えら}んだ「{急|いそ}いで」は{速|はや}さを{表|あらわ}し、{気持|きも}ちは{表|あらわ}さない。「あっさり」は「こだわらずに{簡単|かんたん}に」で、{反対|はんたい}に{近|ちか}い。",
+      "exp": "しぶしぶ＝気が進まないまま、嫌々。前に選んだ「急いで」は速さを表し、気持ちは表さない。「あっさり」は「こだわらずに簡単に」で、反対に近い。", "expR": "しぶしぶ＝{気|き}が{進|すす}まないまま、{嫌々|いやいや}。{前|まえ}に{選|えら}んだ「{急|いそ}いで」は{速|はや}さを{表|あらわ}し、{気持|きも}ちは{表|あらわ}さない。「あっさり」は「こだわらずに{簡単|かんたん}に」で、{反対|はんたい}に{近|ちか}い。", "enx": "しぶしぶ means reluctantly, doing something you don't really want to, like a father approving a move out. So it equals 嫌々. You chose 急いで (in a hurry), which is about speed, not feeling. あっさり (readily, without fuss) is close to the opposite. Hook: 渋い = bitter, so しぶしぶ is a bitter yes.",
       "en": "My father reluctantly agreed to let me live on my own.",
       "level": "N1",
       "id": "d1126-12"
@@ -449,7 +449,7 @@
         "にかたくない"
       ],
       "answer": 0,
-      "exp": "〜に値する＝〜するだけの価値がある（表彰に値する）。「に堪えない」は「聞くに堪えない」のように、ひどくて我慢できないという意味で、ほめる文には合わない。", "expR": "〜に{値|あたい}する＝〜するだけの{価値|かち}がある（{表彰|ひょうしょう}に{値|あたい}する）。「に{堪|こた}えない」は「{聞|き}くに{堪|こた}えない」のように、ひどくて{我慢|がまん}できないという{意味|いみ}で、ほめる{文|ぶん}には{合|あ}わない。",
+      "exp": "〜に値する＝〜するだけの価値がある（表彰に値する）。「に堪えない」は「聞くに堪えない」のように、ひどくて我慢できないという意味で、ほめる文には合わない。", "expR": "〜に{値|あたい}する＝〜するだけの{価値|かち}がある（{表彰|ひょうしょう}に{値|あたい}する）。「に{堪|こた}えない」は「{聞|き}くに{堪|こた}えない」のように、ひどくて{我慢|がまん}できないという{意味|いみ}で、ほめる{文|ぶん}には{合|あ}わない。", "enx": "〜に値する means 'worthy of': ten years of volunteering deserves an award. に堪えない means something is so bad you can't bear it (聞くに堪えない), the opposite tone. にすぎない means 'merely', which belittles, and にかたくない means 'easy to imagine'. Hook: 値 = value, price.",
       "en": "Her ten years of volunteering in the disaster area deserve an award.",
       "level": "N1",
       "id": "d1126-13"
@@ -467,7 +467,7 @@
         "まで"
       ],
       "answer": 0,
-      "exp": "〜だに＝〜するだけでも（想像するだにぞっとする）。「すら」は名詞に付く（「想像すら」）ので、動詞の辞書形「想像する」には直接付かない。", "expR": "〜だに＝〜するだけでも（{想像|そうぞう}するだにぞっとする）。「すら」は{名詞|めいし}に{付|つ}く（「{想像|そうぞう}すら」）ので、{動詞|どうし}の{辞書|じしょ}{形|がた}「{想像|そうぞう}する」には{直接|ちょくせつ}{付|つ}かない。",
+      "exp": "〜だに＝〜するだけでも（想像するだにぞっとする）。「すら」は名詞に付く（「想像すら」）ので、動詞の辞書形「想像する」には直接付かない。", "expR": "〜だに＝〜するだけでも（{想像|そうぞう}するだにぞっとする）。「すら」は{名詞|めいし}に{付|つ}く（「{想像|そうぞう}すら」）ので、{動詞|どうし}の{辞書|じしょ}{形|がた}「{想像|そうぞう}する」には{直接|ちょくせつ}{付|つ}かない。", "enx": "〜だに means 'even just doing': just imagining the accident gives him chills. It attaches directly to verbs like 想像する and 考える. すら would need a noun, as in 想像すら, so it can't follow 想像する. こそ emphasises, and まで means 'even' but sounds wrong here. Set phrase: 想像するだに恐ろしい.",
       "en": "Just imagining that I could have been caught up in that accident makes me shudder.",
       "level": "N1",
       "id": "d1126-14"
@@ -485,7 +485,7 @@
         "べく"
       ],
       "answer": 0,
-      "exp": "望むべくもない＝望んでも実現できるはずがない。「べからず」は「立ち入るべからず」のように禁止を表し、この文には合わない。", "expR": "{望|のぞ}むべくもない＝{望|のぞ}んでも{実現|じつげん}できるはずがない。「べからず」は「{立|た}ち{入|い}るべからず」のように{禁止|きんし}を{表|あらわ}し、この{文|ぶん}には{合|あ}わない。",
+      "exp": "望むべくもない＝望んでも実現できるはずがない。「べからず」は「立ち入るべからず」のように禁止を表し、この文には合わない。", "expR": "{望|のぞ}むべくもない＝{望|のぞ}んでも{実現|じつげん}できるはずがない。「べからず」は「{立|た}ち{入|い}るべからず」のように{禁止|きんし}を{表|あらわ}し、この{文|ぶん}には{合|あ}わない。", "enx": "望むべくもない means 'there is no way to hope for it': a small clinic can't expect university-hospital equipment. べからず is a prohibition on signs (立ち入るべからず), べくして means 'as was bound to happen', and べく means 'in order to'. Hook: べくもない = 'not even worth wishing for'.",
       "en": "A small-town clinic can't possibly have equipment on par with a university hospital.",
       "level": "N1",
       "id": "d1126-15"
@@ -503,7 +503,7 @@
         "みるからには"
       ],
       "answer": 0,
-      "exp": "〜ないことには＝〜しなければ（後ろに「わからない・できない」）。「みないことはなく」は「しないわけではない」という意味で、後ろの「わからない」とつながらない。", "expR": "〜ないことには＝〜しなければ（{後|うし}ろに「わからない・できない」）。「みないことはなく」は「しないわけではない」という{意味|いみ}で、{後|うし}ろの「わからない」とつながらない。",
+      "exp": "〜ないことには＝〜しなければ（後ろに「わからない・できない」）。「みないことはなく」は「しないわけではない」という意味で、後ろの「わからない」とつながらない。", "expR": "〜ないことには＝〜しなければ（{後|うし}ろに「わからない・できない」）。「みないことはなく」は「しないわけではない」という{意味|いみ}で、{後|うし}ろの「わからない」とつながらない。", "enx": "〜ないことには means 'unless you do ~', and it is always followed by a negative result like わからない or できない: unless you actually meet and talk, you won't know what someone is like. みないことはなく means 'it's not that I don't try', which doesn't connect to わからない. みるからには means 'now that I'm trying'.",
       "en": "You can't tell what someone is like until you actually meet and talk with them.",
       "level": "N1",
       "id": "d1126-16"
@@ -527,7 +527,7 @@
         "に"
       ],
       "answer": 0,
-      "exp": "正しい順：に／かまけて／健康を／おろそかに。★（3番目）は「健康を」。「〜にかまけて…をおろそかにする」＝〜に気を取られて、大事なことをしないでいる。", "expR": "{正|ただ}しい{順|じゅん}：に／かまけて／{健康|けんこう}を／おろそかに。★（3{番目|ばんめ}）は「{健康|けんこう}を」。「〜にかまけて…をおろそかにする」＝〜に{気|き}を{取|と}られて、{大事|だいじ}なことをしないでいる。",
+      "exp": "正しい順：に／かまけて／健康を／おろそかに。★（3番目）は「健康を」。「〜にかまけて…をおろそかにする」＝〜に気を取られて、大事なことをしないでいる。", "expR": "{正|ただ}しい{順|じゅん}：に／かまけて／{健康|けんこう}を／おろそかに。★（3{番目|ばんめ}）は「{健康|けんこう}を」。「〜にかまけて…をおろそかにする」＝〜に{気|き}を{取|と}られて、{大事|だいじ}なことをしないでいる。", "enx": "〜にかまけて means being so absorbed in something that you neglect what matters: 仕事にかまけて健康をおろそかにする. So the order is に / かまけて / 健康を / おろそかに, and the ★ in slot 3 is 健康を. Remember the full chain: A にかまけて B をおろそかにする.",
       "en": "For the past few years I've neglected my health because I was too caught up in work.",
       "level": "N1",
       "id": "d1126-17"
@@ -545,7 +545,7 @@
         "脱却"
       ],
       "answer": 0,
-      "exp": "逸脱＝本来の範囲や決まりから外れること。「離脱」は「戦線離脱」のように集団や組織から抜けることで、話の内容には使わない。「脱却」は悪い状態から抜け出すこと。", "expR": "{逸脱|いつだつ}＝{本来|ほんらい}の{範囲|はんい}や{決|き}まりから{外|はず}れること。「{離脱|りだつ}」は「{戦線|せんせん}{離脱|りだつ}」のように{集団|しゅうだん}や{組織|そしき}から{抜|ぬ}けることで、{話|はなし}の{内容|ないよう}には{使|つか}わない。「{脱却|だっきゃく}」は{悪|わる}い{状態|じょうたい}から{抜|ぬ}け{出|だ}すこと。",
+      "exp": "逸脱＝本来の範囲や決まりから外れること。「離脱」は「戦線離脱」のように集団や組織から抜けることで、話の内容には使わない。「脱却」は悪い状態から抜け出すこと。", "expR": "{逸脱|いつだつ}＝{本来|ほんらい}の{範囲|はんい}や{決|き}まりから{外|はず}れること。「{離脱|りだつ}」は「{戦線|せんせん}{離脱|りだつ}」のように{集団|しゅうだん}や{組織|そしき}から{抜|ぬ}けることで、{話|はなし}の{内容|ないよう}には{使|つか}わない。「{脱却|だっきゃく}」は{悪|わる}い{状態|じょうたい}から{抜|ぬ}け{出|だ}すこと。", "enx": "逸脱 (いつだつ) means straying from the proper scope or rules, like a remark that wanders off the agenda. 離脱 is leaving a group or organisation (EU離脱), 脱退 is withdrawing membership, and 脱却 is escaping from a bad state. Only 逸脱 fits a topic or a rule. Hook: 逸 = go off track.",
       "en": "The remark strayed far from the agenda, so the chair warned the speaker.",
       "level": "N1",
       "id": "d1126-18"

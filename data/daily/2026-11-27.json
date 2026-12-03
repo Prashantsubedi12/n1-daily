@@ -449,7 +449,7 @@
         "がらみ"
       ],
       "answer": 0,
-      "exp": "〜まみれ＝汚いものが一面についている（泥まみれ）。前に選んだ「ぐるみ」は「家族ぐるみ（全体で）」。「ずくめ」は「黒ずくめ・いいことずくめ」で、汚れには使わない。", "expR": "〜まみれ＝{汚|きたな}いものが{一|いち}{面|めん}についている（{泥|どろ}まみれ）。{前|まえ}に{選|えら}んだ「ぐるみ」は「{家族|かぞく}ぐるみ（{全体|ぜんたい}で）」。「ずくめ」は「{黒|くろ}ずくめ・いいことずくめ」で、{汚|よご}れには{使|つか}わない。",
+      "exp": "〜まみれ＝汚いものが一面についている（泥まみれ）。前に選んだ「ぐるみ」は「家族ぐるみ（全体で）」。「ずくめ」は「黒ずくめ・いいことずくめ」で、汚れには使わない。", "expR": "〜まみれ＝{汚|きたな}いものが{一|いち}{面|めん}についている（{泥|どろ}まみれ）。{前|まえ}に{選|えら}んだ「ぐるみ」は「{家族|かぞく}ぐるみ（{全体|ぜんたい}で）」。「ずくめ」は「{黒|くろ}ずくめ・いいことずくめ」で、{汚|よご}れには{使|つか}わない。", "enx": "〜まみれ means 'covered all over in something dirty or unpleasant', like sweat and mud on a rugby uniform. You picked ぐるみ, which means 'including the whole group' (家族ぐるみ, 町ぐるみ). ずくめ means 'full of the same thing' (黒ずくめ, いいことずくめ), and がらみ means 'connected with' (選挙がらみ). Hook: まみれ = 泥まみれ, 汗まみれ, 血まみれ.",
       "en": "After the rugby match, the players' uniforms were covered in sweat and mud.",
       "level": "N1",
       "id": "d1127-13"
@@ -467,7 +467,7 @@
         "ひそか"
       ],
       "answer": 0,
-      "exp": "まばら＝間があいて、少ししかないようす。前に選んだ「おおまか」は「細かくない、大ざっぱ」で、人の少なさには使わない。", "expR": "まばら＝{間|かん}があいて、{少|すこ}ししかないようす。{前|まえ}に{選|えら}んだ「おおまか」は「{細|こま}かくない、{大|おお}ざっぱ」で、{人|ひと}の{少|すく}なさには{使|つか}わない。",
+      "exp": "まばら＝間があいて、少ししかないようす。前に選んだ「おおまか」は「細かくない、大ざっぱ」で、人の少なさには使わない。", "expR": "まばら＝{間|かん}があいて、{少|すこ}ししかないようす。{前|まえ}に{選|えら}んだ「おおまか」は「{細|こま}かくない、{大|おお}ざっぱ」で、{人|ひと}の{少|すく}なさには{使|つか}わない。", "enx": "まばら means sparse, with gaps in between: on a late rainy night only a few people are on the street. You chose おおまか, which means rough or approximate (おおまかな計画) and is about detail, not numbers of people. おろそか means neglectful, and ひそか means secret. Hook: 人影がまばら, 拍手がまばら.",
       "en": "Being late on a rainy night, there were only a few people walking the street by the station.",
       "level": "N1",
       "id": "d1127-14"
@@ -503,7 +503,7 @@
         "をもって"
       ],
       "answer": 0,
-      "exp": "〜をいいことに＝〜を都合よく利用して（よくないことをする）。「にかこつけて」は「出張にかこつけて観光する」のように口実にする場合で、ここには合わない。", "expR": "〜をいいことに＝〜を{都合|つごう}よく{利用|りよう}して（よくないことをする）。「にかこつけて」は「{出張|しゅっちょう}にかこつけて{観光|かんこう}する」のように{口実|こうじつ}にする{場合|ばあい}で、ここには{合|あ}わない。",
+      "exp": "〜をいいことに＝〜を都合よく利用して（よくないことをする）。「にかこつけて」は「出張にかこつけて観光する」のように口実にする場合で、ここには合わない。", "expR": "〜をいいことに＝〜を{都合|つごう}よく{利用|りよう}して（よくないことをする）。「にかこつけて」は「{出張|しゅっちょう}にかこつけて{観光|かんこう}する」のように{口実|こうじつ}にする{場合|ばあい}で、ここには{合|あ}わない。", "enx": "〜をいいことに means taking unfair advantage of a situation: the teacher left, so the students started chatting. にかこつけて means using something as an excuse (出張にかこつけて旅行する), so it needs a pretext you announce. をよそに means 'ignoring (someone's worry)', and をもって marks a means or a deadline. Rule: a lucky situation + bad behaviour = をいいことに.",
       "en": "Taking advantage of the teacher leaving the room, the students started chatting.",
       "level": "N1",
       "id": "d1127-16"
@@ -527,7 +527,7 @@
         "もの"
       ],
       "answer": 1,
-      "exp": "正しい順：起こる／べくして／起こった／もの。★（3番目）は「起こった」。「〜べくして〜た」＝当然そうなるはずで、実際にそうなった。", "expR": "{正|ただ}しい{順|じゅん}：{起|お}こる／べくして／{起|お}こった／もの。★（3{番目|ばんめ}）は「{起|お}こった」。「〜べくして〜た」＝{当然|とうぜん}そうなるはずで、{実際|じっさい}にそうなった。",
+      "exp": "正しい順：起こる／べくして／起こった／もの。★（3番目）は「起こった」。「〜べくして〜た」＝当然そうなるはずで、実際にそうなった。", "expR": "{正|ただ}しい{順|じゅん}：{起|お}こる／べくして／{起|お}こった／もの。★（3{番目|ばんめ}）は「{起|お}こった」。「〜べくして〜た」＝{当然|とうぜん}そうなるはずで、{実際|じっさい}にそうなった。", "enx": "〜べくして〜た means 'it happened because it was bound to happen', and it repeats the same verb: 起こるべくして起こった. So the order is 起こる / べくして / 起こった / もの, and the ★ in slot 3 is 起こった. The もの then joins と言える. Hook: dictionary form + べくして + past form of the same verb.",
       "en": "Given how they neglected safety checks, this accident was bound to happen.",
       "level": "N1",
       "id": "d1127-17"
@@ -545,7 +545,7 @@
         "ともなれば"
       ],
       "answer": 0,
-      "exp": "〜ならまだしも＝〜ならまだ許せるが（実際はもっとひどい）。「にしては」は「新人にしては上手だ」のように、後ろが評価になる。", "expR": "〜ならまだしも＝〜ならまだ{許|ゆる}せるが（{実際|じっさい}はもっとひどい）。「にしては」は「{新人|しんじん}にしては{上手|じょうず}だ」のように、{後|うし}ろが{評価|ひょうか}になる。",
+      "exp": "〜ならまだしも＝〜ならまだ許せるが（実際はもっとひどい）。「にしては」は「新人にしては上手だ」のように、後ろが評価になる。", "expR": "〜ならまだしも＝〜ならまだ{許|ゆる}せるが（{実際|じっさい}はもっとひどい）。「にしては」は「{新人|しんじん}にしては{上手|じょうず}だ」のように、{後|うし}ろが{評価|ひょうか}になる。", "enx": "AならまだしもB means 'A would still be acceptable, but B is not': a newcomer making a basic mistake is forgivable, a ten-year veteran is not. にしては means 'considering that' and leads to a surprising evaluation (新人にしては上手だ). だけあって praises something as expected, and ともなれば means 'once it gets to the level of'. まだしも always carries a complaint about B.",
       "en": "A newcomer would be one thing, but someone with ten years' experience making such a basic mistake!",
       "level": "N1",
       "id": "d1127-18"
@@ -563,7 +563,7 @@
         "とさん"
       ],
       "answer": 0,
-      "exp": "杜撰＝ずさん（いいかげんで手抜きが多いこと）。特別な読み方なので、そのまま覚える。", "expR": "{杜撰|ずさん}＝ずさん（いいかげんで{手抜|てぬ}きが{多|おお}いこと）。{特別|とくべつ}な{読|よ}み{方|かた}なので、そのまま{覚|おぼ}える。",
+      "exp": "杜撰＝ずさん（いいかげんで手抜きが多いこと）。特別な読み方なので、そのまま覚える。", "expR": "{杜撰|ずさん}＝ずさん（いいかげんで{手抜|てぬ}きが{多|おお}いこと）。{特別|とくべつ}な{読|よ}み{方|かた}なので、そのまま{覚|おぼ}える。", "enx": "杜撰 has a special reading, ずさん, meaning sloppy or careless, especially about management or planning. The kanji do not follow their usual readings (杜 is normally と), so the other choices are just guesses from the parts. Just memorise it as a set: 杜撰な管理, 杜撰な計画. Hook: a careless poet in old China wrote poems full of errors, which gave the word.",
       "en": "Sloppy management of the construction work caused the accident.",
       "level": "N1",
       "id": "d1127-19"
@@ -581,7 +581,7 @@
         "ひっぱん"
       ],
       "answer": 0,
-      "exp": "逼迫＝ひっぱく（余裕がなくなり差し迫ること）。「迫」は「圧迫（あっぱく）」と同じ「はく→ぱく」。", "expR": "{逼迫|ひっぱく}＝ひっぱく（{余裕|よゆう}がなくなり{差|さ}し{迫|せま}ること）。「{迫|さこ}」は「{圧迫|あっぱく}（あっぱく）」と{同|おな}じ「はく→ぱく」。",
+      "exp": "逼迫＝ひっぱく（余裕がなくなり差し迫ること）。「迫」は「圧迫（あっぱく）」と同じ「はく→ぱく」。", "expR": "{逼迫|ひっぱく}＝ひっぱく（{余裕|よゆう}がなくなり{差|さ}し{迫|せま}ること）。「{迫|さこ}」は「{圧迫|あっぱく}（あっぱく）」と{同|おな}じ「はく→ぱく」。", "enx": "逼迫 is read ひっぱく: the situation is so tight there is no room left, as with hospitals during a surge. 迫 is はく but becomes ぱく after a small っ, the same as 圧迫 (あっぱく). ひつはく misses that sound change, and the other choices misread 逼. Typical phrases: 医療が逼迫する, 財政が逼迫する.",
       "en": "With the surge in cases, the local healthcare system is under severe strain.",
       "level": "N1",
       "id": "d1127-20"
@@ -599,7 +599,7 @@
         "転嫁"
       ],
       "answer": 0,
-      "exp": "斡旋＝間に入って仕事などを世話すること。「仲裁」は争いを間に入って収めることで、仕事の紹介には使わない。", "expR": "{斡旋|あっせん}＝{間|かん}に{入|はい}って{仕事|しごと}などを{世話|せわ}すること。「{仲裁|ちゅうさい}」は{争|あらそ}いを{間|ま}に{入|はい}って{収|おさ}めることで、{仕事|しごと}の{紹介|しょうかい}には{使|つか}わない。",
+      "exp": "斡旋＝間に入って仕事などを世話すること。「仲裁」は争いを間に入って収めることで、仕事の紹介には使わない。", "expR": "{斡旋|あっせん}＝{間|かん}に{入|はい}って{仕事|しごと}などを{世話|せわ}すること。「{仲裁|ちゅうさい}」は{争|あらそ}いを{間|ま}に{入|はい}って{収|おさ}めることで、{仕事|しごと}の{紹介|しょうかい}には{使|つか}わない。", "enx": "斡旋 (あっせん) means acting as a go-between to arrange work, housing or a deal for someone: the group arranges part-time jobs for students. 仲裁 is stepping in to settle a dispute, 打診 is sounding someone out, and 転嫁 is shifting blame or costs onto others. Hook: 仕事を斡旋する = job placement.",
       "en": "This organization arranges part-time jobs for international students.",
       "level": "N1",
       "id": "d1127-21"
@@ -617,7 +617,7 @@
         "仕事が速い"
       ],
       "answer": 0,
-      "exp": "寡黙＝口数が少ないこと。「寡」は「少ない」という意味。「人当たりがいい」は性格の別の面で、話す量とは関係ない。", "expR": "{寡黙|かもく}＝{口数|くちかず}が{少|すく}ないこと。「寡」は「{少|すく}ない」という{意味|いみ}。「{人当|ひとあ}たりがいい」は{性格|せいかく}の{別|べつ}の{面|めん}で、{話|はな}す{量|りょう}とは{関係|かんけい}ない。",
+      "exp": "寡黙＝口数が少ないこと。「寡」は「少ない」という意味。「人当たりがいい」は性格の別の面で、話す量とは関係ない。", "expR": "{寡黙|かもく}＝{口数|くちかず}が{少|すく}ないこと。「寡」は「{少|すく}ない」という{意味|いみ}。「{人当|ひとあ}たりがいい」は{性格|せいかく}の{別|べつ}の{面|めん}で、{話|はな}す{量|りょう}とは{関係|かんけい}ない。", "enx": "寡黙 (かもく) means a person of few words, so it equals 口数が少ない. 寡 means 'few', as in 寡占 (oligopoly), and 黙 means silent. 人当たりがいい is about being pleasant to deal with, a different trait from how much someone talks. 気が短い means short-tempered.",
       "en": "My new boss is quiet but pays close attention to the team.",
       "level": "N1",
       "id": "d1127-22"
@@ -635,7 +635,7 @@
         "服についた汚れが頓着して、なかなか落ちない。"
       ],
       "answer": 0,
-      "exp": "頓着＝気にかけること（多く「頓着しない」）。1が正しい。2は「到着」、3は「達した・たどり着いた」、4は「付着」を使う。", "expR": "{頓着|とんじゃく}＝{気|き}にかけること（{多|おお}く「{頓着|とんじゃく}しない」）。1が{正|ただ}しい。2は「{到着|とうちゃく}」、3は「{達|たっ}した・たどり{着|つ}いた」、4は「{付着|ふちゃく}」を{使|つか}う。",
+      "exp": "頓着＝気にかけること（多く「頓着しない」）。1が正しい。2は「到着」、3は「達した・たどり着いた」、4は「付着」を使う。", "expR": "{頓着|とんじゃく}＝{気|き}にかけること（{多|おお}く「{頓着|とんじゃく}しない」）。1が{正|ただ}しい。2は「{到着|とうちゃく}」、3は「{達|たっ}した・たどり{着|つ}いた」、4は「{付着|ふちゃく}」を{使|つか}う。", "enx": "頓着 (とんちゃく) means caring about or paying attention to something, and it is mostly used in the negative: 金銭に頓着しない (not care about money). The other sentences confuse it with words that share a sound or kanji shape: 到着 (arrival), 達する (reach a conclusion), and 付着 (stick to). Hook: 無頓着 = careless, indifferent.",
       "en": "He doesn't care about money and doesn't even know how much is in his wallet.",
       "level": "N1",
       "id": "d1127-23"
@@ -663,7 +663,7 @@
           "3": "先輩は「三行で書く」と言っている。"
         }
       },
-      "exp": "最後に「それに任せていては、失敗から何も学べないまま終わってしまう」とある。1は、筆者が「自然なもの」と認めつつも、それに任せてはいけないと言っている気持ち。", "expR": "{最後|さいご}に「それに{任|まか}せていては、{失敗|しっぱい}から{何|なに}も{学|まな}べないまま{終|お}わってしまう」とある。1は、{筆者|ひっしゃ}が「{自然|しぜん}なもの」と{認|みと}めつつも、それに{任|まか}せてはいけないと{言|い}っている{気持|きも}ち。",
+      "exp": "最後に「それに任せていては、失敗から何も学べないまま終わってしまう」とある。1は、筆者が「自然なもの」と認めつつも、それに任せてはいけないと言っている気持ち。", "expR": "{最後|さいご}に「それに{任|まか}せていては、{失敗|しっぱい}から{何|なに}も{学|まな}べないまま{終|お}わってしまう」とある。1は、{筆者|ひっしゃ}が「{自然|しぜん}なもの」と{認|みと}めつつも、それに{任|まか}せてはいけないと{言|い}っている{気持|きも}ち。", "enx": "The writer admits that wanting to forget failures is natural, but says that leaving it to that means learning nothing. So recording failures is the point, option 2. Option 1 is the natural feeling the writer argues against. Option 3 changes the subject to avoiding failure, and option 4 adds a detail requirement the text never makes.",
       "en": "If you don't write failures down, you lose the chance to learn from them.",
       "level": "N1",
       "id": "d1127-24"
@@ -691,7 +691,7 @@
           "3": "使われていない予約は自動的に取り消され、連絡は求められていない。"
         }
       },
-      "exp": "「会議の開始が遅れる場合は、システム上で開始時刻を変更してください」とある。1は「改めて予約していただく必要はありません」と反対。", "expR": "「{会議|かいぎ}の{開始|かいし}が{遅|おく}れる{場合|ばあい}は、システム{上|じょう}で{開始|かいし}{時刻|じこく}を{変更|へんこう}してください」とある。1は「{改|あらた}めて{予約|よやく}していただく{必要|ひつよう}はありません」と{反対|はんたい}。",
+      "exp": "「会議の開始が遅れる場合は、システム上で開始時刻を変更してください」とある。1は「改めて予約していただく必要はありません」と反対。", "expR": "「{会議|かいぎ}の{開始|かいし}が{遅|おく}れる{場合|ばあい}は、システム{上|じょう}で{開始|かいし}{時刻|じこく}を{変更|へんこう}してください」とある。1は「{改|あらた}めて{予約|よやく}していただく{必要|ひつよう}はありません」と{反対|はんたい}。", "enx": "The notice says that if a meeting starts late, you should change the start time in the system, which matches option 2. Option 1 is the opposite of 'you do not need to book again'. Option 3 ignores the switch to the system from December, and option 4 invents a rule about contacting general affairs. In notices, match each choice to one exact sentence.",
       "en": "From December, if a meeting starts late you change the start time in the system.",
       "level": "N1",
       "id": "d1127-25"
@@ -719,7 +719,7 @@
           "3": "自分から話しかけないとは書かれていない。"
         }
       },
-      "exp": "すぐ後に「相手の話の途中で、自分の意見や経験を挟まないように気をつけている」とある。3は「ただ黙っているわけではない。うなずいたり…」と反対。", "expR": "すぐ{後|ご}に「{相手|あいて}の{話|はなし}の{途中|とちゅう}で、{自分|じぶん}の{意見|いけん}や{経験|けいけん}を{挟|はさ}まないように{気|き}をつけている」とある。3は「ただ{黙|だま}っているわけではない。うなずいたり…」と{反対|はんたい}。",
+      "exp": "すぐ後に「相手の話の途中で、自分の意見や経験を挟まないように気をつけている」とある。3は「ただ黙っているわけではない。うなずいたり…」と反対。", "expR": "すぐ{後|ご}に「{相手|あいて}の{話|はなし}の{途中|とちゅう}で、{自分|じぶん}の{意見|いけん}や{経験|けいけん}を{挟|はさ}まないように{気|き}をつけている」とある。3は「ただ{黙|だま}っているわけではない。うなずいたり…」と{反対|はんたい}。", "enx": "The underlined 何もしていないから is explained right after it: the friend is careful not to insert their own opinions or experiences while the other person is talking. So 'doing nothing' means not interrupting, option 2. Option 3 is contradicted by the next lines, which say they do nod and repeat words. Option 1 adds a lack of interest that is never stated.",
       "en": "It means she doesn't interrupt with her own opinions or stories.",
       "level": "N1",
       "id": "d1127-26"
@@ -747,7 +747,7 @@
           "3": "「わかる、私もね」は話の主導権を奪うと述べている。"
         }
       },
-      "exp": "「沈黙は気まずいものだが、話し手はその間に、自分の考えをまとめていることが多い」とある。1は「先回りして言葉を補ってしまうのもよくない」と反対。", "expR": "「{沈黙|ちんもく}は{気|き}まずいものだが、{話|はな}し{手|て}はその{間|かん}に、{自分|じぶん}の{考|かんが}えをまとめていることが{多|おお}い」とある。1は「{先回|さきまわ}りして{言葉|ことば}を{補|おぎな}ってしまうのもよくない」と{反対|はんたい}。",
+      "exp": "「沈黙は気まずいものだが、話し手はその間に、自分の考えをまとめていることが多い」とある。1は「先回りして言葉を補ってしまうのもよくない」と反対。", "expR": "「{沈黙|ちんもく}は{気|き}まずいものだが、{話|はな}し{手|て}はその{間|かん}に、{自分|じぶん}の{考|かんが}えをまとめていることが{多|おお}い」とある。1は「{先回|さきまわ}りして{言葉|ことば}を{補|おぎな}ってしまうのもよくない」と{反対|はんたい}。", "enx": "The friend says silence feels awkward, but the speaker is often organising their thoughts during it, so you should wait quietly, option 3. Option 1 is explicitly called a bad habit (先回りして言葉を補う). Changing the topic or saying わかる are not what the friend recommends. The clue is the sentence that starts with 沈黙は気まずいものだが.",
       "en": "Wait silently while they gather their thoughts.",
       "level": "N1",
       "id": "d1127-27"
@@ -775,7 +775,7 @@
           "3": "自分の話を始めると、主導権を奪うことになると述べている。"
         }
       },
-      "exp": "最後に「本当に必要なのは、話し手が自分のペースで話し終えるまで待つ、その忍耐なのかもしれない」とある。1は「しかし」の前の、一般的なイメージ。", "expR": "{最後|さいご}に「{本当|ほんとう}に{必要|ひつよう}なのは、{話|はな}し{手|て}が{自分|じぶん}のペースで{話|はな}し{終|お}えるまで{待|ま}つ、その{忍耐|にんたい}なのかもしれない」とある。1は「しかし」の{前|まえ}の、{一般|いっぱん}{的|てき}なイメージ。",
+      "exp": "最後に「本当に必要なのは、話し手が自分のペースで話し終えるまで待つ、その忍耐なのかもしれない」とある。1は「しかし」の前の、一般的なイメージ。", "expR": "{最後|さいご}に「{本当|ほんとう}に{必要|ひつよう}なのは、{話|はな}し{手|て}が{自分|じぶん}のペースで{話|はな}し{終|お}えるまで{待|ま}つ、その{忍耐|にんたい}なのかもしれない」とある。1は「しかし」の{前|まえ}の、{一般|いっぱん}{的|てき}なイメージ。", "enx": "The final sentence gives the main point: what really matters is the patience to wait until the speaker finishes at their own pace. Option 1, asking clever questions, is the common image that appears before しかし and is rejected. Options 3 and 4 are opposites of the friend's advice. In 主張 questions, check the last paragraph first.",
       "en": "Good listening means waiting until the speaker finishes at their own pace.",
       "level": "N1",
       "id": "d1127-28"
@@ -803,7 +803,7 @@
           "3": "「アプリで十分だろう」と述べている。"
         }
       },
-      "exp": "第1段落の「もう苦労して外国語を学ぶ必要はない」という考えを、第2段落で一部認めたうえで「しかし」と否定している。", "expR": "{第|だい}1{段落|だんらく}の「もう{苦労|くろう}して{外国|がいこく}{語|ご}を{学|まな}ぶ{必要|ひつよう}はない」という{考|かんが}えを、{第|だい}2{段落|だんらく}で{一部|いちぶ}{認|みと}めたうえで「しかし」と{否定|ひてい}している。",
+      "exp": "第1段落の「もう苦労して外国語を学ぶ必要はない」という考えを、第2段落で一部認めたうえで「しかし」と否定している。", "expR": "{第|だい}1{段落|だんらく}の「もう{苦労|くろう}して{外国|がいこく}{語|ご}を{学|まな}ぶ{必要|ひつよう}はない」という{考|かんが}えを、{第|だい}2{段落|だんらく}で{一部|いちぶ}{認|みと}めたうえで「しかし」と{否定|ひてい}している。", "enx": "その考え points back to the idea in paragraph 1: translation technology has advanced, so there is no need to struggle learning foreign languages. The writer partly accepts it in paragraph 2 and then rejects it with しかし. Option 1 says apps are not practical, which the writer never claims. Option 4 is the opposite of the idea being referred to.",
       "en": "The idea that, thanks to translation tech, there is no need to learn languages.",
       "level": "N1",
       "id": "d1127-29"
@@ -831,7 +831,7 @@
           "3": "筆者が外国語を学んだという話はない。"
         }
       },
-      "exp": "「彼が言葉を探しながら話す姿を見て、私は初めて、彼が何を考えているのかを知りたいと思った」とある。2は「言い間違いだらけ」と合わない。", "expR": "「{彼|かれ}が{言葉|ことば}を{探|さが}しながら{話|はな}す{姿|すがた}を{見|み}て、{私|わたし}は{初|はじ}めて、{彼|かれ}が{何|なに}を{考|かんが}えているのかを{知|し}りたいと{思|おも}った」とある。2は「{言|い}い{間違|まちが}いだらけ」と{合|あ}わない。",
+      "exp": "「彼が言葉を探しながら話す姿を見て、私は初めて、彼が何を考えているのかを知りたいと思った」とある。2は「言い間違いだらけ」と合わない。", "expR": "「{彼|かれ}が{言葉|ことば}を{探|さが}しながら{話|はな}す{姿|すがた}を{見|み}て、{私|わたし}は{初|はじ}めて、{彼|かれ}が{何|なに}を{考|かんが}えているのかを{知|し}りたいと{思|おも}った」とある。2は「{言|い}い{間違|まちが}いだらけ」と{合|あ}わない。", "enx": "The relationship changed when the writer saw the student searching for words while speaking in broken Japanese, and for the first time wanted to know what he was thinking. That is option 3. Option 2 is wrong because his Japanese was full of mistakes, and option 1 credits the app, which is the opposite of the passage's point.",
       "en": "Seeing him try to speak Japanese made the writer want to know him.",
       "level": "N1",
       "id": "d1127-30"
@@ -859,7 +859,7 @@
           "3": "「誰もが外国語を流暢に話せるようになる必要はない」とある。"
         }
       },
-      "exp": "「交わされるのは、意味だけではない…その人らしさが表れる」「相手の言葉で話そうとすること自体が、『あなたのことを知りたい』という意思表示」とある。3は「価値は、むしろ増していく」と反対。", "expR": "「{交|か}わされるのは、{意味|いみ}だけではない…その{人|ひと}らしさが{表|あらわ}れる」「{相手|あいて}の{言葉|ことば}で{話|はな}そうとすること{自体|じたい}が、『あなたのことを{知|し}りたい』という{意思|いし}{表示|ひょうじ}」とある。3は「{価値|かち}は、むしろ{増|ま}していく」と{反対|はんたい}。",
+      "exp": "「交わされるのは、意味だけではない…その人らしさが表れる」「相手の言葉で話そうとすること自体が、『あなたのことを知りたい』という意思表示」とある。3は「価値は、むしろ増していく」と反対。", "expR": "「{交|か}わされるのは、{意味|いみ}だけではない…その{人|ひと}らしさが{表|あらわ}れる」「{相手|あいて}の{言葉|ことば}で{話|はな}そうとすること{自体|じたい}が、『あなたのことを{知|し}りたい』という{意思|いし}{表示|ひょうじ}」とある。3は「{価値|かち}は、むしろ{増|ま}していく」と{反対|はんたい}。", "enx": "The writer says that what is exchanged is not only meaning: trying to speak in someone's language shows their personality and signals 'I want to know you', which deepens the relationship. That is option 2. Option 3 is the opposite, since the writer says the value actually grows as technology improves. Option 1 is about accurate information, which apps already handle.",
       "en": "Speaking the other person's language lets you receive who they are, not just meaning.",
       "level": "N1",
       "id": "d1127-31"
@@ -882,7 +882,7 @@
         "頼んでもしかたがないから、もう頼んでおいたよ。"
       ],
       "answer": 0,
-      "exp": "断られるのを心配している相手に「だめでもともと（失敗しても失うものはない）」と背中を押す1が自然。2は自分の過去の話で、3は前後が矛盾している。", "expR": "{断|ことわ}られるのを{心配|しんぱい}している{相手|あいて}に「だめでもともと（{失敗|しっぱい}しても{失|うしな}うものはない）」と{背中|せなか}を{押|お}す1が{自然|しぜん}。2は{自分|じぶん}の{過去|かこ}の{話|はなし}で、3は{前後|ぜんご}が{矛盾|むじゅん}している。",
+      "exp": "断られるのを心配している相手に「だめでもともと（失敗しても失うものはない）」と背中を押す1が自然。2は自分の過去の話で、3は前後が矛盾している。", "expR": "{断|ことわ}られるのを{心配|しんぱい}している{相手|あいて}に「だめでもともと（{失敗|しっぱい}しても{失|うしな}うものはない）」と{背中|せなか}を{押|お}す1が{自然|しぜん}。2は{自分|じぶん}の{過去|かこ}の{話|はなし}で、3は{前後|ぜんご}が{矛盾|むじゅん}している。", "enx": "The friend is worried she'll be turned down, so the natural reply pushes her: だめでもともと, 'you have nothing to lose by trying'. 〜てもともと means even if it fails, you are no worse off than before. Option 2 talks about the speaker's own past, and option 3 contradicts itself (pointless to ask, yet already asked).",
       "en": "You've got nothing to lose, so why not ask?",
       "level": "N1",
       "id": "d1127-32"
@@ -975,7 +975,7 @@
         "会社が費用を出してくれなくなったから"
       ],
       "answer": 2,
-      "exp": "部屋は「いいんだよ」、費用は「会社が半分出してくれる」と解決している。「大きなプロジェクトの担当になって…荷造りする時間なんて取れそうにない」が理由。", "expR": "{部屋|へや}は「いいんだよ」、{費用|ひよう}は「{会社|かいしゃ}が{半分|はんぶん}{出|だ}してくれる」と{解決|かいけつ}している。「{大|おお}きなプロジェクトの{担当|たんとう}になって…{荷造|にづく}りする{時間|じかん}なんて{取|と}れそうにない」が{理由|りゆう}。",
+      "exp": "部屋は「いいんだよ」、費用は「会社が半分出してくれる」と解決している。「大きなプロジェクトの担当になって…荷造りする時間なんて取れそうにない」が理由。", "expR": "{部屋|へや}は「いいんだよ」、{費用|ひよう}は「{会社|かいしゃ}が{半分|はんぶん}{出|だ}してくれる」と{解決|かいけつ}している。「{大|おお}きなプロジェクトの{担当|たんとう}になって…{荷造|にづく}りする{時間|じかん}なんて{取|と}れそうにない」が{理由|りゆう}。", "enx": "Each possible reason is ruled out: he still likes the room, and the moving cost is solved because the company pays half. The real reason comes after ただ: he has been put in charge of a big project, so he won't have time to pack. That is option 3. Option 2 is the trap, since cost was his first worry but was resolved.",
       "en": "Because he got busy at work and won't have time to pack.",
       "level": "N1",
       "id": "d1127-35"
@@ -1022,7 +1022,7 @@
         "店員の感じがいいこと"
       ],
       "answer": 2,
-      "exp": "コーヒーは「普通」、ケーキは「ちょっと高い」、店員は「普通に感じよかった」。「席と席の間が広くて…あれがいちばんありがたい」と言っている。", "expR": "コーヒーは「{普通|ふつう}」、ケーキは「ちょっと{高|たか}い」、{店員|てんいん}は「{普通|ふつう}に{感|かん}じよかった」。「{席|せき}と{席|せき}の{間|ま}が{広|ひろ}くて…あれがいちばんありがたい」と{言|い}っている。",
+      "exp": "コーヒーは「普通」、ケーキは「ちょっと高い」、店員は「普通に感じよかった」。「席と席の間が広くて…あれがいちばんありがたい」と言っている。", "expR": "コーヒーは「{普通|ふつう}」、ケーキは「ちょっと{高|たか}い」、{店員|てんいん}は「{普通|ふつう}に{感|かん}じよかった」。「{席|せき}と{席|せき}の{間|ま}が{広|ひろ}くて…あれがいちばんありがたい」と{言|い}っている。", "enx": "She rates each feature: the coffee is ordinary, the cake is good but pricey, the staff are normal. What she values most is that the seats are spaced out, so she can work on her laptop without worrying about others. Listen for いちばんありがたい (what I appreciate most). Option 2 is the trap: she says the cake is expensive, not cheap.",
       "en": "The wide space between seats, so she can work without worrying about others.",
       "level": "N1",
       "id": "d1127-36"
@@ -1077,7 +1077,7 @@
         "取引先にメールを送る"
       ],
       "answer": 1,
-      "exp": "部長は午後から出張なので、午前中のうちに資料を見てもらう。数字の確認は「あとでいい」、メールは部長のチェックのあと。会議室は昨日予約済み。", "expR": "{部長|ぶちょう}は{午後|ごご}から{出張|しゅっちょう}なので、{午前|ごぜん}{中|ちゅう}のうちに{資料|しりょう}を{見|み}てもらう。{数字|すうじ}の{確認|かくにん}は「あとでいい」、メールは{部長|ぶちょう}のチェックのあと。{会議|かいぎ}{室|しつ}は{昨日|きのう}{予約|よやく}{済|ず}み。",
+      "exp": "部長は午後から出張なので、午前中のうちに資料を見てもらう。数字の確認は「あとでいい」、メールは部長のチェックのあと。会議室は昨日予約済み。", "expR": "{部長|ぶちょう}は{午後|ごご}から{出張|しゅっちょう}なので、{午前|ごぜん}{中|ちゅう}のうちに{資料|しりょう}を{見|み}てもらう。{数字|すうじ}の{確認|かくにん}は「あとでいい」、メールは{部長|ぶちょう}のチェックのあと。{会議|かいぎ}{室|しつ}は{昨日|きのう}{予約|よやく}{済|ず}み。", "enx": "The room is already booked, the email waits until after the manager checks, and the numbers can be confirmed later. The manager leaves on a business trip in the afternoon, so the man must show him the materials this morning first. That is option 2. Time limits like 午前中なら are strong clues in task questions.",
       "en": "First, have the department head check the materials.",
       "level": "N1",
       "id": "d1127-37"
