@@ -320,7 +320,8 @@ const flow = [
     if (!r.mp3) throw new Error('no recorded clip was fetched');
     // Every line, pause and choice plays through to the end.
     // 本番モード (on by default since v23) ends with 再生終了; normal mode ends with もう一度聞く.
-    await page.waitForFunction(() => /もう一度聞く|再生終了/.test(document.querySelector('#lnote')?.textContent || ''), { timeout: 180000 });
+    // v26 puts exam-length (本番レベル) items first, which can run ~2.5 minutes with the choices.
+    await page.waitForFunction(() => /もう一度聞く|再生終了/.test(document.querySelector('#lnote')?.textContent || ''), { timeout: 300000 });
     await answerOne();
     await exitRound();
   }),
@@ -340,6 +341,17 @@ const flow = [
     await answerOne();
     if (!(await state()).log.at(-1)?.assisted) throw new Error('transcript answer was not marked as assisted');
     await exitRound();
+  }),
+  step('聴解: rounds start with unseen 本番レベル items', async () => {
+    const r = await page.evaluate(async () => {
+      const { buildRound } = await import('./js/engine.js');
+      const { DB } = await import('./js/data.js');
+      const ids = buildRound('listen');
+      const hard = DB.list.filter(q => q.honban);
+      return { n: ids.length, hard: ids.filter(id => hard.some(q => q.id === id)).length, total: hard.length };
+    });
+    if (!r.total) throw new Error('no honban listening items in the bank');
+    if (!r.hard) throw new Error(`listen round of ${r.n} had no honban item`);
   }),
   step('文の組み立て: pieces fill the blanks and ★ is graded', async () => {
     await page.evaluate(() => (location.hash = '#/practice'));

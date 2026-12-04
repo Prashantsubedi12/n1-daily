@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-12-04",
+      "version": "v26",
+      "title": "聴解を本番レベルに：30問の新問題と統合理解",
+      "detail": "本番の形式を調べ直し、本番と同じ長さ・ひっかけの新しい聴解を30問入れました（即時応答は皮肉や遠回しな言い方、統合理解も追加）。概要理解は本番と同じく質問と選択肢が音声だけになり、聴解の練習では新しい難しい問題から先に出ます。"
+    },
+    {
       "date": "2026-12-03",
       "version": "v25",
       "title": "最後の2日に文法のミスも追加",

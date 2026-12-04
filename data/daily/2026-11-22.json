@@ -1029,7 +1029,7 @@
         "要旨"
       ],
       "sub": "summary",
-      "printed": true,
+      "printed": false,
       "intro": "ラジオで、睡眠の専門家が話しています。",
       "script": [
         {

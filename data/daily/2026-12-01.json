@@ -862,7 +862,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "ラジオで、作家が話しています。",
       "script": [
         {
@@ -891,7 +891,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "テレビで、アナウンサーが話しています。",
       "script": [
         {

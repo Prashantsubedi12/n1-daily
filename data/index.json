@@ -9,6 +9,7 @@
     "bank/past-points.json",
     "bank/reading.json",
     "bank/listening.json",
+    "bank/listening-honban.json",
     "bank/n2.json"
   ],
   "daily": [

@@ -964,7 +964,7 @@
         "要旨"
       ],
       "sub": "summary",
-      "printed": true,
+      "printed": false,
       "intro": "テレビで、建築家が話しています。",
       "script": [
         {

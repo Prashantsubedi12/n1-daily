@@ -810,7 +810,7 @@
       "type": "listening",
       "sub": "summary",
       "level": "N1",
-      "printed": true,
+      "printed": false,
       "tags": ["要旨"],
       "intro": "ラジオで、コミュニケーションの専門家が話しています。",
       "script": [

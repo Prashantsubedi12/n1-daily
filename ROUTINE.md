@@ -15,7 +15,7 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
 - Added 2026-12-03 late (his last session before the sets): also use 浮き彫り/しわ寄せ, 醍醐味/趣向, めざましい/たくましい
   as 文脈規定 pairs, and make 3 of the 8 grammar questions his real grammar misses with his wrong pick as a distractor:
   〜なくしては/をよそに, 〜をおいて/をもって, 〜たところで/からには. 1 文の組み立て on 〜べくして (forgotten item).
-- To keep the set ~35: grammar 8, 文の組み立て 2, 用法 2, no 文章の文法; reading 1 中文 + 1 短文; listening 6.
+- To keep the set ~35: grammar 8, 文の組み立て 2, 用法 2, no 文章の文法; reading 1 中文 + 1 短文; listening 6 (mix as in 本番レベル 聴解 below).
 - `report` names the 3 pairs he most needs to separate, nothing else new.
 
 1. `git pull` and `git fetch origin progress`
@@ -49,11 +49,23 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
        the author argues against). Passages are abstract 評論/エッセイ (society, language, science, art, work), with
        a turn (しかし/とはいえ) and the author's real point in the last paragraph. Length: 短文 220–250字, 中文 550–600字,
        長文 1000–1200字. 統合理解: two texts that partly agree and partly disagree.
-     - 聴解: natural fast conversation, not textbook. 4–8 turns for point/task (response stays one line), with fillers
-       (えーと、あのさ、まあ), one speaker changing their mind or correcting the other, and wrong-but-mentioned
-       details (a time, price or reason first said and then changed). The answer is the final decision, never the first
-       thing said. point/task have 4 choices. summary: a 6–9 sentence monologue, the question asks the speaker's main
-       point, and every choice is something the speaker mentioned.
+     - 聴解 (v26, from data/research/n1-listening-patterns.json, his 12-04 request "listening is too easy"). Mark every
+       new listening question `"honban": true`; tools/validate.mjs enforces the lengths below (chars of script text).
+       - response (即時応答): 30–55 chars, and the meaning must be **indirect**: irony, a polite refusal that trails off,
+         a double negative (わからなくはない/ないはずがない), keigo bans, or N1 grammar (〜っこない, 〜ときたら, よりによって,
+         〜までもなく, 〜かねる, 〜ものを). The right reply shares few words with the remark; the two wrong replies reuse its
+         words or answer the literal meaning. Never a reply that is wrong only because it contradicts a stated fact.
+       - task / point: ≥ 380 chars, 9–13 turns, fillers, printed choices. task: 3–4 tasks are mentioned (done, not
+         needed, later, first) and the order changes mid-talk. point: the other speaker guesses 2–3 reasons, each is
+         denied, a result (結果的に) is mixed in, and the real reason comes after 実は/ただ.
+       - summary (概要理解): ≥ 300 chars, monologue, `"printed": false`, intro gives only the situation (never the
+         question), the `ask` is heard after the talk, and every choice is something the speaker said (a concession with
+         もちろん, a view they argue against, a detail).
+       - integrated (統合理解, sub `integrated`): ≥ 450 chars, at least 1 per daily set. Either an announcement of 4 options
+         with times and conditions (N voice) followed by 2 people with different constraints (printed option names, two
+         questions as two items on the same script), or a 3-speaker discussion (F, M, N) with `"printed": false`. The
+         first suggestion is dropped, and the decision comes with a condition.
+       - Daily listening mix: 2 response, 1 task, 1 point, 1 summary, 1 integrated.
      - 言語知識: N1-only vocabulary and grammar (no N2 points), distractors that are all grammatical-looking N1 forms
        with close meanings, so the learner must know the nuance (e.g. とばかりに vs んばかりに, にかこつけて vs をいいことに).
    - Every new question gets `enx`: 2–4 plain English sentences (40–700 chars) that say why the answer is right,

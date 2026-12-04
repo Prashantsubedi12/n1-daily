@@ -753,7 +753,7 @@
       "type": "listening",
       "sub": "summary",
       "level": "N1",
-      "printed": true,
+      "printed": false,
       "tags": ["要旨"],
       "intro": "ラジオで、伝統工芸の職人が話しています。",
       "script": [

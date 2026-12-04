@@ -1,0 +1,1498 @@
+{
+ "kind": "listening",
+ "note": "本番レベル聴解 (v26). Original items written to the real N1 format and difficulty in data/research/n1-listening-patterns.json. honban: true puts them first in 聴解 rounds.",
+ "questions": [
+  {
+   "id": "lh-r01",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "婉曲な断り"
+   ],
+   "script": [
+    {
+     "s": "M",
+     "t": "せっかく来てもらったのに悪いんだけど、部長、今日は朝からずっと立て込んでいてね……。"
+    }
+   ],
+   "choices": [
+    "では、日を改めてまたお伺いします。",
+    "立て込んでいるなら、お手伝いしましょうか。",
+    "朝からいらっしゃったんですね。"
+   ],
+   "answer": 0,
+   "exp": "「立て込んでいて……」は「今日は会えない」という婉曲な断り。日を改めるのが自然。2は「立て込む」を手伝いの話と取り違え、3は誰が朝からいたのかを誤解。", "expR": "「{立|た}て{込|こ}んでいて……」は「{今日|きょう}は{会|あ}えない」という{婉曲|えんきょく}な{断|ことわ}り。{日|ひ}を{改|あらた}めるのが{自然|しぜん}。2は「{立|た}て{込|こ}む」を{手伝|てつだ}いの{話|はなし}と{取|と}り{違|ちが}え、3は{誰|だれ}が{朝|あさ}からいたのかを{誤解|ごかい}。",
+   "en": "'Then I'll come again another day.'",
+   "enx": "立て込んでいて…… trailing off is a polite refusal: the manager is too busy to see you today. The natural reply is to offer to come back another day. Option 2 grabs the word 立て込む and offers help, and option 3 misreads who was there since morning. In 即時応答, a sentence that stops halfway (〜ていてね……) usually means 'so, no'."
+  },
+  {
+   "id": "lh-r02",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "皮肉",
+    "おめでたい"
+   ],
+   "script": [
+    {
+     "s": "F",
+     "t": "田中さんったら、あの企画書で通ると思ってるんだから、ほんとにおめでたいよね。"
+    }
+   ],
+   "choices": [
+    "本当におめでとうございます、ということですね。",
+    "まあ、もう少し練り直したほうがいいかもね。",
+    "通ったなら、みんなでお祝いしなきゃね。"
+   ],
+   "answer": 1,
+   "exp": "「おめでたい」はここでは「考えが甘い」という皮肉。企画書の出来が悪いという意味なので、2が自然。1と3は「めでたい・お祝い」の字面に引っかけている。", "expR": "「おめでたい」はここでは「{考|かんが}えが{甘|あま}い」という{皮肉|ひにく}。{企画|きかく}{書|しょ}の{出来|でき}が{悪|わる}いという{意味|いみ}なので、2が{自然|しぜん}。1と3は「めでたい・お{祝|いわ}い」の{字面|じめん}に{引|ひ}っかけている。",
+   "en": "'Well, maybe he should rework it a bit.'",
+   "enx": "Here おめでたい is irony: it means naive or too optimistic, not 'congratulations'. She thinks the plan is weak, so agreeing it needs more work fits. Options 1 and 3 are traps built on the literal meaning (celebrate). When a speaker says おめでたい about someone's judgement, it is criticism."
+  },
+  {
+   "id": "lh-r03",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "無理な相談",
+    "依頼"
+   ],
+   "script": [
+    {
+     "s": "M",
+     "t": "この資料を明日の会議に間に合わせてくれと言われても、正直、それは無理な相談ですよ。"
+    }
+   ],
+   "choices": [
+    "そこを何とか、半分だけでもお願いできませんか。",
+    "相談でしたら、いつでも乗りますよ。",
+    "間に合ってよかったですね。"
+   ],
+   "answer": 0,
+   "exp": "「無理な相談」＝とてもできない依頼。断られた側が条件を下げて頼み直す1が自然。2は「相談」の字面、3は間に合ったと誤解している。", "expR": "「{無理|むり}な{相談|そうだん}」＝とてもできない{依頼|いらい}。{断|ことわ}られた{側|がわ}が{条件|じょうけん}を{下|さ}げて{頼|たの}み{直|なお}す1が{自然|しぜん}。2は「{相談|そうだん}」の{字面|じめん}、3は{間|ま}に{合|あ}ったと{誤解|ごかい}している。",
+   "en": "'Couldn't you manage at least half of it somehow?'",
+   "enx": "無理な相談 means 'an impossible request', so he is refusing. A natural comeback is to lower the request: could you do at least half? Option 2 treats 相談 as 'consultation', and option 3 assumes it was finished in time. Remember: 無理な相談 is a refusal, never an offer to talk."
+  },
+  {
+   "id": "lh-r04",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "〜はともかく",
+    "〜ときたら"
+   ],
+   "script": [
+    {
+     "s": "F",
+     "t": "駅前のあの店、味はともかくとして、店員の態度ときたら、もう……。"
+    }
+   ],
+   "choices": [
+    "そんなにひどかったの？",
+    "態度もよくて、味もいいなんて最高だね。",
+    "味がよくないなら、もう行かなくていいね。"
+   ],
+   "answer": 0,
+   "exp": "「〜はともかく」で味の評価は保留、「〜ときたら」で店員の態度への強い不満。驚いて聞き返す1が自然。2は逆、3は味の悪さが不満だと取り違えている。", "expR": "「〜はともかく」で{味|あじ}の{評価|ひょうか}は{保留|ほりゅう}、「〜ときたら」で{店員|てんいん}の{態度|たいど}への{強|つよ}い{不満|ふまん}。{驚|おどろ}いて{聞|き}き{返|かえ}す1が{自然|しぜん}。2は{逆|ぎゃく}、3は{味|あじ}の{悪|わる}さが{不満|ふまん}だと{取|と}り{違|ちが}えている。",
+   "en": "'Was it really that bad?'",
+   "enx": "〜はともかく puts the taste aside (no judgement), and 〜ときたら introduces a strong complaint about the staff's attitude. Reacting with 'was it that bad?' fits. Option 3 is the trap: it assumes the complaint is about the taste. ときたら + trailing off = something annoying."
+  },
+  {
+   "id": "lh-r05",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "〜までもない"
+   ],
+   "script": [
+    {
+     "s": "M",
+     "t": "課長に言われるまでもなく、来週の出張の手配なら、もう全部済ませてありますよ。"
+    }
+   ],
+   "choices": [
+    "さすが、仕事が早いですね。",
+    "じゃあ、課長に言われたらすぐ手配してください。",
+    "まだ済んでいないなら、急がないと。"
+   ],
+   "answer": 0,
+   "exp": "「言われるまでもなく」＝言われる前に自分から。手配はもう終わっているので、ほめる1が自然。2と3は手配がまだだと誤解している。", "expR": "「{言|い}われるまでもなく」＝{言|い}われる{前|まえ}に{自分|じぶん}から。{手配|てはい}はもう{終|お}わっているので、ほめる1が{自然|しぜん}。2と3は{手配|てはい}がまだだと{誤解|ごかい}している。",
+   "en": "'Wow, you're quick.'",
+   "enx": "言われるまでもなく means 'without even needing to be told'. He has already finished all the travel arrangements, so praising his speed fits. Options 2 and 3 both assume the work is not done yet. 〜までもなく = it was not even necessary to ..."
+  },
+  {
+   "id": "lh-r06",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "よりによって"
+   ],
+   "script": [
+    {
+     "s": "F",
+     "t": "よりによって、こんな大事な日に寝坊してくるなんて。みんな三十分も待ってたんだよ。"
+    }
+   ],
+   "choices": [
+    "目覚ましが鳴らなかったんだ。本当にごめん。",
+    "大事な日だから、早く起きられたんだね。",
+    "寝坊しなくて、本当によかったね。"
+   ],
+   "answer": 0,
+   "exp": "「よりによって」＝ほかの日もあるのに一番悪い日に、という非難。寝坊した本人として謝る1が自然。2と3は寝坊しなかったと逆に取っている。", "expR": "「よりによって」＝ほかの{日|ひ}もあるのに{一番|いちばん}{悪|わる}い{日|ひ}に、という{非難|ひなん}。{寝坊|ねぼう}した{本人|ほんにん}として{謝|あやま}る1が{自然|しぜん}。2と3は{寝坊|ねぼう}しなかったと{逆|ぎゃく}に{取|と}っている。",
+   "en": "'My alarm didn't go off. I'm really sorry.'",
+   "enx": "よりによって means 'of all days', blaming the listener for oversleeping on the most important day. The listener is the one who was late, so an apology fits. Options 2 and 3 reverse the situation. よりによって always marks the worst possible timing or choice."
+  },
+  {
+   "id": "lh-r07",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "〜なくはない",
+    "部分的な同意"
+   ],
+   "script": [
+    {
+     "s": "M",
+     "t": "先方には、そちらのおっしゃることもわからなくはない、とだけ伝えておきました。"
+    }
+   ],
+   "choices": [
+    "では、こちらの要求をそのまま受け入れてくれるんですね。",
+    "全面的に認めたわけではない、ということですね。",
+    "先方の言うことは全然わからない、ということですか。"
+   ],
+   "answer": 1,
+   "exp": "「わからなくはない」は「少しは理解できる」という控えめな同意で、「とだけ」が付いて約束はしていない。2が自然。1は言いすぎ、3は否定と取り違えている。", "expR": "「わからなくはない」は「{少|すこ}しは{理解|りかい}できる」という{控|ひか}えめな{同意|どうい}で、「とだけ」が{付|つ}いて{約束|やくそく}はしていない。2が{自然|しぜん}。1は{言|い}いすぎ、3は{否定|ひてい}と{取|と}り{違|ちが}えている。",
+   "en": "'So we haven't agreed to everything, right?'",
+   "enx": "わからなくはない is a cautious, partial 'I can see your point', and とだけ伝えた means that was all he said: no promise was made. Option 1 over-reads it as full acceptance, and option 3 reads the double negative as a plain negative. Double negatives in N1 listening usually mean a weak yes."
+  },
+  {
+   "id": "lh-r08",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "口では",
+    "肝心"
+   ],
+   "script": [
+    {
+     "s": "F",
+     "t": "新人の佐藤さん、口では立派なことを言うんだけど、肝心の仕事のほうがねえ……。"
+    }
+   ],
+   "choices": [
+    "うん、もう少し結果を出してほしいよね。",
+    "仕事もできて話も上手なんて、すごいね。",
+    "口数の少ない人なんだね。"
+   ],
+   "answer": 0,
+   "exp": "「口では立派なことを言う」＋「肝心の仕事のほうがねえ……」＝言うことは立派だが仕事ができていない。同意する1が自然。2は逆、3は「口」を無口と誤解。", "expR": "「{口|くち}では{立派|りっぱ}なことを{言|い}う」＋「{肝心|かんじん}の{仕事|しごと}のほうがねえ……」＝{言|い}うことは{立派|りっぱ}だが{仕事|しごと}ができていない。{同意|どうい}する1が{自然|しぜん}。2は{逆|ぎゃく}、3は「{口|くち}」を{無口|むくち}と{誤解|ごかい}。",
+   "en": "'Yeah, I wish he'd get more results.'",
+   "enx": "口では立派なことを言う (talks big) plus 肝心の仕事のほうがねえ…… (but the actual work, well...) means his work doesn't match his words. Agreeing that he should deliver more fits. Option 2 is the opposite, and option 3 misreads 口 as being quiet. A trailing ねえ…… after 肝心の usually hides a criticism."
+  },
+  {
+   "id": "lh-r09",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "一存",
+    "〜かねる"
+   ],
+   "script": [
+    {
+     "s": "M",
+     "t": "その件につきましては、私の一存では決めかねますので、上の者と相談いたしまして……。"
+    }
+   ],
+   "choices": [
+    "では、決定権のある方のお返事をお待ちしています。",
+    "では、今この場で決めていただけますね。",
+    "お一人で決めてくださって、ありがとうございます。"
+   ],
+   "answer": 0,
+   "exp": "「一存では決めかねる」＝自分だけの判断では決められない。上司の返事を待つ1が自然。2は今決められると誤解、3は「一存」を「一人で決めた」と取り違えている。", "expR": "「{一存|いちぞん}では{決|き}めかねる」＝{自分|じぶん}だけの{判断|はんだん}では{決|き}められない。{上司|じょうし}の{返事|へんじ}を{待|ま}つ1が{自然|しぜん}。2は{今|いま}{決|き}められると{誤解|ごかい}、3は「{一存|いちぞん}」を「{一|いち}{人|にん}で{決|き}めた」と{取|と}り{違|ちが}えている。",
+   "en": "'Then I'll wait for an answer from the person in charge.'",
+   "enx": "私の一存では決めかねます means 'I can't decide this on my own authority', and 〜かねる means 'cannot'. He needs to consult his boss, so waiting for their answer fits. Option 2 thinks he can decide now, and option 3 misreads 一存 as 'decided alone'. 〜かねる is a polite 'I can't', not 'I might'."
+  },
+  {
+   "id": "lh-r10",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "〜っこない"
+   ],
+   "script": [
+    {
+     "s": "F",
+     "t": "この雨じゃ、明日の花火大会、やるにしても、人なんて集まりっこないよね。"
+    }
+   ],
+   "choices": [
+    "そうだね。いっそ延期したほうがいいかもね。",
+    "たくさん集まるといいね。",
+    "雨が降れば、きっとすごく混むだろうね。"
+   ],
+   "answer": 0,
+   "exp": "「集まりっこない」＝絶対に集まらない。延期を提案する1が自然。2は期待、3は混雑と、どちらも逆の意味に取っている。", "expR": "「{集|あつ}まりっこない」＝{絶対|ぜったい}に{集|あつ}まらない。{延期|えんき}を{提案|ていあん}する1が{自然|しぜん}。2は{期待|きたい}、3は{混雑|こんざつ}と、どちらも{逆|ぎゃく}の{意味|いみ}に{取|と}っている。",
+   "en": "'Right. Maybe they should just postpone it.'",
+   "enx": "〜っこない is a strong, casual 'there's no way': nobody will come in this rain. Agreeing and suggesting a postponement fits. Options 2 and 3 both imagine a crowd, the opposite. Listen for っこない at the end: it flips the verb into a firm negative."
+  },
+  {
+   "id": "lh-r11",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "ご遠慮いただく",
+    "敬語"
+   ],
+   "script": [
+    {
+     "s": "M",
+     "t": "お客様、大変恐れ入りますが、館内ではお写真の撮影はご遠慮いただいておりまして……。"
+    }
+   ],
+   "choices": [
+    "あ、すみません。すぐにしまいます。",
+    "では、遠慮しないでどんどん撮りますね。",
+    "では、私の写真を撮っていただけますか。"
+   ],
+   "answer": 0,
+   "exp": "「ご遠慮いただいております」＝してはいけない、という丁寧な禁止。謝ってカメラをしまう1が自然。2は「遠慮しない」と逆に、3は撮ってもらう依頼と誤解。", "expR": "「ご{遠慮|えんりょ}いただいております」＝してはいけない、という{丁寧|ていねい}な{禁止|きんし}。{謝|あやま}ってカメラをしまう1が{自然|しぜん}。2は「{遠慮|えんりょ}しない」と{逆|ぎゃく}に、3は{撮|と}ってもらう{依頼|いらい}と{誤解|ごかい}。",
+   "en": "'Oh, sorry. I'll put it away right now.'",
+   "enx": "ご遠慮いただいております is very polite keigo for 'photography is not allowed'. The customer should apologise and stop. Option 2 turns 遠慮 into 'don't hold back', and option 3 asks the staff to take a photo. ご遠慮ください / ご遠慮いただく always means 'please don't'."
+  },
+  {
+   "id": "lh-r12",
+   "type": "listening",
+   "sub": "response",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "〜はずがない",
+    "励まし"
+   ],
+   "script": [
+    {
+     "s": "F",
+     "t": "あれだけ準備してきたんだもの、明日の面接、うまくいかないはずがないって。"
+    }
+   ],
+   "choices": [
+    "そうだね、ありがとう。自信持って行ってくるよ。",
+    "うまくいかなかったのは、準備が足りなかったからだね。",
+    "準備しなかったから、やっぱり心配だよね。"
+   ],
+   "answer": 0,
+   "exp": "「うまくいかないはずがない」＝必ずうまくいく、という励まし。お礼を言う1が自然。2は面接が終わって失敗したと誤解、3は準備していないと逆に取っている。", "expR": "「うまくいかないはずがない」＝{必|かなら}ずうまくいく、という{励|はげ}まし。お{礼|れい}を{言|い}う1が{自然|しぜん}。2は{面接|めんせつ}が{終|お}わって{失敗|しっぱい}したと{誤解|ごかい}、3は{準備|じゅんび}していないと{逆|ぎゃく}に{取|と}っている。",
+   "en": "'Yeah, thanks. I'll go in with confidence.'",
+   "enx": "うまくいかないはずがない is a double negative: 'there is no way it won't go well', so she is encouraging him before tomorrow's interview. Thanking her fits. Option 2 talks as if the interview already failed, and option 3 says he didn't prepare. ないはずがない = surely will."
+  },
+  {
+   "id": "lh-t01",
+   "type": "listening",
+   "sub": "task",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "まずすること",
+    "条件の変更"
+   ],
+   "printed": true,
+   "intro": "大学で、男の学生と女の職員が話しています。男の学生は、このあとまず何をしなければなりませんか。",
+   "script": [
+    {
+     "s": "M",
+     "t": "すみません、留学の奨学金の申し込みについてお聞きしたいんですが。"
+    },
+    {
+     "s": "F",
+     "t": "はい。締め切りは今週の金曜日ですが、書類はそろっていますか。"
+    },
+    {
+     "s": "M",
+     "t": "申請書はもう書いてあります。あと、推薦状を先生にお願いしようと思っているんですけど、先生、今週は学会でいらっしゃらなくて……。"
+    },
+    {
+     "s": "F",
+     "t": "ああ、推薦状は一次選考に通った人だけが、後から出せばいいんですよ。今回は要りません。"
+    },
+    {
+     "s": "M",
+     "t": "そうなんですか。よかった。じゃあ、あとは成績証明書ですね。それは自動発行機ですぐ出せますよね。"
+    },
+    {
+     "s": "F",
+     "t": "それが、発行機が先週から故障していて、今は窓口での申し込みになるんです。申し込んでから受け取りまで三日かかります。"
+    },
+    {
+     "s": "M",
+     "t": "えっ、三日ですか。今日が火曜日だから……ぎりぎりですね。"
+    },
+    {
+     "s": "F",
+     "t": "ええ。それと、申請書には指導教員の印鑑が必要なんですが、それはもらってありますか。"
+    },
+    {
+     "s": "M",
+     "t": "あ、まだです。でも先生は金曜の午後には戻られるので、そのときにいただけば……。"
+    },
+    {
+     "s": "F",
+     "t": "提出は金曜の正午までなので、それだと間に合いませんよ。印鑑は研究室の助手さんが預かっていることが多いので、聞いてみたらどうですか。"
+    },
+    {
+     "s": "M",
+     "t": "なるほど。でも、助手さんは午後しかいらっしゃらないので、それは午後に行きます。証明書のほうは時間がかかるから、先にそっちを済ませておかないと。"
+    }
+   ],
+   "ask": "男の学生は、このあとまず何をしなければなりませんか。",
+   "choices": [
+    "先生に推薦状を頼む",
+    "窓口で成績証明書を申し込む",
+    "研究室の助手に印鑑のことを聞く",
+    "自動発行機で成績証明書を発行する"
+   ],
+   "answer": 1,
+   "exp": "推薦状は今回は不要、発行機は故障中。印鑑は助手が来る午後に聞く。受け取りまで三日かかる成績証明書を「先に済ませておかないと」と言っているので、まず窓口で申し込む。", "expR": "{推薦|すいせん}{状|じょう}は{今回|こんかい}は{不要|ふよう}、{発行|はっこう}{機|き}は{故障|こしょう}{中|ちゅう}。{印鑑|いんかん}は{助手|じょしゅ}が{来|く}る{午後|ごご}に{聞|き}く。{受|う}け{取|と}りまで{三|さん}{日|にち}かかる{成績|せいせき}{証明|しょうめい}{書|しょ}を「{先|さき}に{済|す}ませておかないと」と{言|い}っているので、まず{窓口|まどぐち}で{申|もう}し{込|こ}む。",
+   "en": "Apply for his transcript at the counter.",
+   "enx": "Track each item: the recommendation letter is not needed this time, the machine is broken, and the stamp can wait until the assistant comes in the afternoon. The transcript takes three days and the deadline is Friday noon, so he says 先にそっちを済ませておかないと. Option 3 is the trap: it is a real task, but for later. In 課題理解, listen for 先に / まず / 後で."
+  },
+  {
+   "id": "lh-t02",
+   "type": "listening",
+   "sub": "task",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "まずすること",
+    "優先順位"
+   ],
+   "printed": true,
+   "intro": "会社で、女の人と男の人が新商品の発表会の準備について話しています。女の人は、このあとまず何をしますか。",
+   "script": [
+    {
+     "s": "F",
+     "t": "課長、来週の発表会の件なんですが、会場の予約、確認が取れました。"
+    },
+    {
+     "s": "M",
+     "t": "ああ、ありがとう。招待状はもう出した？"
+    },
+    {
+     "s": "F",
+     "t": "はい、先週のうちに。ただ、取引先の何社かからまだ返事が来ていなくて。今日中に電話で確認しようと思っています。"
+    },
+    {
+     "s": "M",
+     "t": "うん、それも大事なんだけど、さっき営業部から連絡があってね、試作品の到着が一日遅れるそうなんだ。"
+    },
+    {
+     "s": "F",
+     "t": "えっ、そうなんですか。じゃあ、リハーサルの日程を変えないといけませんね。"
+    },
+    {
+     "s": "M",
+     "t": "いや、リハーサルは試作品がなくてもできるから、そのままでいい。問題はパンフレットのほうで、試作品の写真を載せる予定だったよね。"
+    },
+    {
+     "s": "F",
+     "t": "はい。印刷会社には明日データを送ることになっています。"
+    },
+    {
+     "s": "M",
+     "t": "写真が間に合わないなら、印刷会社に締め切りを延ばしてもらえるかどうか、まず聞いてみてくれないか。だめなら、写真なしのデザインに変えるしかないけど。"
+    },
+    {
+     "s": "F",
+     "t": "わかりました。延ばしてもらえなかった場合は、デザイン担当の山本さんにも相談しないといけませんね。"
+    },
+    {
+     "s": "M",
+     "t": "それは返事を聞いてからでいいよ。取引先への電話は、午後でも間に合うだろう。"
+    },
+    {
+     "s": "F",
+     "t": "はい、ではそのようにします。"
+    }
+   ],
+   "ask": "女の人は、このあとまず何をしますか。",
+   "choices": [
+    "取引先に電話で出欠を確認する",
+    "リハーサルの日程を変更する",
+    "印刷会社に締め切りを延ばせるか聞く",
+    "山本さんにデザインの変更を相談する"
+   ],
+   "answer": 2,
+   "exp": "リハーサルは「そのままでいい」、山本さんへの相談は「返事を聞いてから」、取引先への電話は「午後でも間に合う」。課長が「まず聞いてみてくれ」と言った印刷会社への確認が最初。", "expR": "リハーサルは「そのままでいい」、{山本|やまもと}さんへの{相談|そうだん}は「{返事|へんじ}を{聞|き}いてから」、{取引|とりひき}{先|さき}への{電話|でんわ}は「{午後|ごご}でも{間|ま}に{合|あ}う」。{課長|かちょう}が「まず{聞|き}いてみてくれ」と{言|い}った{印刷|いんさつ}{会社|かいしゃ}への{確認|かくにん}が{最初|さいしょ}。",
+   "en": "Ask the printing company whether the deadline can be extended.",
+   "enx": "She planned to phone clients first, but the manager changes the order. The rehearsal stays as it is, Yamamoto is only needed if the printer says no, and the calls can wait until the afternoon. What he asks her to do まず (first) is ask the printing company for more time. Option 1 is the trap: it was her original plan."
+  },
+  {
+   "id": "lh-t03",
+   "type": "listening",
+   "sub": "task",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "まずすること",
+    "手続き"
+   ],
+   "printed": true,
+   "intro": "市役所で、男の人と女の職員が話しています。男の人は、このあとまず何をしなければなりませんか。",
+   "script": [
+    {
+     "s": "M",
+     "t": "先月この市に引っ越してきたんですが、子どもの保育園の申し込みは、こちらでよろしいですか。"
+    },
+    {
+     "s": "F",
+     "t": "はい、こちらです。転入の届けはもうお済みですか。"
+    },
+    {
+     "s": "M",
+     "t": "ええ、それは引っ越してすぐに出しました。"
+    },
+    {
+     "s": "F",
+     "t": "では、申込書と、ご両親お二人の就労証明書が必要です。"
+    },
+    {
+     "s": "M",
+     "t": "就労証明書……妻の分は持ってきたんですが、私の分は会社に頼んだら、来週になると言われまして。"
+    },
+    {
+     "s": "F",
+     "t": "そうですか。今月の締め切りは二十五日なんですが、それを過ぎると来月の受付になってしまうんです。"
+    },
+    {
+     "s": "M",
+     "t": "来月だと、入園が一か月遅れるってことですよね。それは困るなあ。"
+    },
+    {
+     "s": "F",
+     "t": "就労証明書は、後から提出することもできるんですよ。その場合は、申込書と一緒に「後日提出の申立書」を出していただきます。"
+    },
+    {
+     "s": "M",
+     "t": "ああ、それならよかった。じゃあ、その申立書をいただけますか。"
+    },
+    {
+     "s": "F",
+     "t": "はい、こちらです。ただ、申立書には、会社のご担当者のお名前と連絡先を書く欄がありまして。"
+    },
+    {
+     "s": "M",
+     "t": "え、担当者の名前ですか。人事の誰に頼んだんだったかな……。メールを見ればわかると思うんですけど、今日は携帯を家に置いてきてしまって。"
+    },
+    {
+     "s": "F",
+     "t": "締め切りまでまだ日がありますので、書類はお持ち帰りいただいて、書けましたらまたお越しいただいても大丈夫ですよ。"
+    },
+    {
+     "s": "M",
+     "t": "そうですね。じゃあ、今日はいったん帰って、確かめてみます。"
+    }
+   ],
+   "ask": "男の人は、このあとまず何をしなければなりませんか。",
+   "choices": [
+    "会社に就労証明書を早く出してもらう",
+    "メールで会社の担当者の名前を確かめる",
+    "妻の就労証明書を取りに帰る",
+    "来月の受付に申し込む"
+   ],
+   "answer": 1,
+   "exp": "就労証明書は後日提出できるので急がせる必要はない。妻の分は持ってきている。申立書に担当者の名前が必要だが、メールを見ないとわからないので、帰ってまずそれを確かめる。", "expR": "{就労|しゅうろう}{証明|しょうめい}{書|しょ}は{後日|ごじつ}{提出|ていしゅつ}できるので{急|いそ}がせる{必要|ひつよう}はない。{妻|つま}の{分|ぶん}は{持|も}ってきている。{申立|もうしたて}{書|しょ}に{担当|たんとう}{者|しゃ}の{名前|なまえ}が{必要|ひつよう}だが、メールを{見|み}ないとわからないので、{帰|かえ}ってまずそれを{確|たし}かめる。",
+   "en": "Check his email for the company contact person's name.",
+   "enx": "The late certificate is allowed if he files the statement form, and his wife's certificate is already here. What blocks him is the contact person's name, which is in an email on the phone he left at home. So first he checks the email. Option 1 sounds sensible but is no longer needed once 後日提出 is allowed."
+  },
+  {
+   "id": "lh-t04",
+   "type": "listening",
+   "sub": "task",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "これからすること",
+    "助言"
+   ],
+   "printed": true,
+   "intro": "大学で、女の学生と男の先生がレポートについて話しています。女の学生は、これから何をしますか。",
+   "script": [
+    {
+     "s": "F",
+     "t": "先生、先週提出したレポートのことで、ご相談があるんですが……。"
+    },
+    {
+     "s": "M",
+     "t": "ああ、林さん。読みましたよ。テーマはおもしろいと思いました。"
+    },
+    {
+     "s": "F",
+     "t": "ありがとうございます。それで、もっと調査の数を増やしたほうがいいかと思って、アンケートをもう一度やろうと考えているんですが。"
+    },
+    {
+     "s": "M",
+     "t": "うーん、数は今のままでも、この規模の研究なら十分ですよ。それより気になったのは、結論の部分ですね。"
+    },
+    {
+     "s": "F",
+     "t": "結論、ですか。"
+    },
+    {
+     "s": "M",
+     "t": "ええ。データからは「若者の読書量が減っている」とまでは言えても、「スマホが原因だ」とは言い切れないでしょう。そこは書き直したほうがいい。"
+    },
+    {
+     "s": "F",
+     "t": "あ、はい……。じゃあ、原因については、先行研究をもっと読んで、根拠を補強したほうがいいでしょうか。"
+    },
+    {
+     "s": "M",
+     "t": "それも一つの方法ですが、締め切りまであと一週間しかないから、今回は無理に原因を主張しないで、「可能性がある」程度にとどめておけば十分です。先行研究は卒論でじっくりやればいい。"
+    },
+    {
+     "s": "F",
+     "t": "わかりました。あと、グラフが見にくいって友達に言われたんですが……。"
+    },
+    {
+     "s": "M",
+     "t": "グラフはあのままで問題ないですよ。"
+    },
+    {
+     "s": "F",
+     "t": "そうですか。では、さっそく取りかかります。"
+    }
+   ],
+   "ask": "女の学生は、これから何をしますか。",
+   "choices": [
+    "アンケートをもう一度行う",
+    "先行研究を読んで根拠を補う",
+    "結論の書き方を変える",
+    "グラフを見やすく作り直す"
+   ],
+   "answer": 2,
+   "exp": "アンケートの数は「今のままで十分」、先行研究は「卒論でじっくり」、グラフは「あのままで問題ない」。先生が「書き直したほうがいい」と言ったのは結論なので、結論の書き方を変える。", "expR": "アンケートの{数|かず}は「{今|いま}のままで{十分|じゅうぶん}」、{先行|せんこう}{研究|けんきゅう}は「{卒論|そつろん}でじっくり」、グラフは「あのままで{問題|もんだい}ない」。{先生|せんせい}が「{書|か}き{直|なお}したほうがいい」と{言|い}ったのは{結論|けつろん}なので、{結論|けつろん}の{書|か}き{方|かた}を{変|か}える。",
+   "en": "Change how the conclusion is written.",
+   "enx": "Every plan she proposes is turned down: the survey size is already enough, the literature review can wait for her thesis, and the graphs are fine. The only thing the teacher says to fix is the conclusion: say 'may be a cause', not 'is the cause'. Option 2 is the trap because the teacher calls it 一つの方法 (one option) before rejecting it for now."
+  },
+  {
+   "id": "lh-t05",
+   "type": "listening",
+   "sub": "task",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "これからすること",
+    "予約変更"
+   ],
+   "printed": true,
+   "intro": "電話で、旅行会社の女の人と男の人が話しています。男の人は、このあと何をしますか。",
+   "script": [
+    {
+     "s": "F",
+     "t": "お電話ありがとうございます。さくら旅行でございます。"
+    },
+    {
+     "s": "M",
+     "t": "あの、来月の京都のツアーを予約している中村ですが、人数を一人増やしたいんです。"
+    },
+    {
+     "s": "F",
+     "t": "中村様ですね。確認いたします……三月十日出発のプランで、二名様でご予約いただいております。"
+    },
+    {
+     "s": "M",
+     "t": "はい。母も一緒に行くことになったので、三名にしたいんですが。"
+    },
+    {
+     "s": "F",
+     "t": "申し訳ございません。こちらのプランは、本日の時点で満席となっておりまして。"
+    },
+    {
+     "s": "M",
+     "t": "そうですか……。じゃあ、一日ずらして、十一日出発のほうはどうですか。"
+    },
+    {
+     "s": "F",
+     "t": "十一日出発でしたら、三名様分お取りできます。ただ、日程を変更されますと、変更手数料がお一人様千円かかります。"
+    },
+    {
+     "s": "M",
+     "t": "千円なら構いません。あ、でも、十一日だと、帰りが日曜日の夜になるんですよね。母が月曜の朝から病院の予約があるって言っていたような……。確認してからでもいいですか。"
+    },
+    {
+     "s": "F",
+     "t": "はい。ただ、お席を確保しておけるのは明日の正午までとなっております。"
+    },
+    {
+     "s": "M",
+     "t": "わかりました。じゃあ、母に聞いてみて、今日中にもう一度お電話します。"
+    }
+   ],
+   "ask": "男の人は、このあと何をしますか。",
+   "choices": [
+    "手数料を払って、十一日出発に変更する",
+    "母親に月曜日の予定を確認する",
+    "十日出発のプランを二名のまま申し込む",
+    "明日の正午に旅行会社に行く"
+   ],
+   "answer": 1,
+   "exp": "十日は満席、十一日は取れて手数料も構わないが、母の月曜の病院の予約が気になり「確認してからでもいいか」と言っている。まず母に月曜の予定を聞く。", "expR": "{十|じゅう}{日|にち}は{満席|まんせき}、{十|じゅう}{一|いち}{日|にち}は{取|と}れて{手数料|てすうりょう}も{構|かま}わないが、{母|はは}の{月曜|げつよう}の{病院|びょういん}の{予約|よやく}が{気|き}になり「{確認|かくにん}してからでもいいか」と{言|い}っている。まず{母|はは}に{月曜|げつよう}の{予定|よてい}を{聞|き}く。",
+   "en": "Check his mother's plans for Monday.",
+   "enx": "The 10th is full, and the 11th is available with a fee he accepts. But returning on Sunday night may clash with his mother's Monday-morning hospital appointment, so he wants to check first. Option 1 is the trap: he has not decided to change yet. Noon tomorrow is only how long the seats are held."
+  },
+  {
+   "id": "lh-p01",
+   "type": "listening",
+   "sub": "point",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "理由",
+    "否定される理由"
+   ],
+   "printed": true,
+   "intro": "テレビで、アナウンサーと料理店の店主が話しています。店主が店のメニューを減らした一番の理由は何ですか。",
+   "script": [
+    {
+     "s": "F",
+     "t": "こちらのお店、去年メニューを半分に減らされたそうですね。"
+    },
+    {
+     "s": "M",
+     "t": "ええ。以前は五十種類くらいあったんですが、今は二十五です。"
+    },
+    {
+     "s": "F",
+     "t": "やはり、材料費の値上がりが影響しているんでしょうか。"
+    },
+    {
+     "s": "M",
+     "t": "もちろん、それもないとは言えません。でも、それだけなら値段を上げれば済む話でしてね。"
+    },
+    {
+     "s": "F",
+     "t": "では、人手不足ですか。最近はどこも大変だと聞きますが。"
+    },
+    {
+     "s": "M",
+     "t": "うちは家族でやっているので、そこはまあ何とか。実は、あるとき常連のお客さんに、「この店は何が売りなのかわからない」と言われたんです。"
+    },
+    {
+     "s": "F",
+     "t": "それは厳しいですね。"
+    },
+    {
+     "s": "M",
+     "t": "ええ。何でもあるということは、裏を返せば、これといった看板料理がないということなんですよね。それで、本当に自信のある料理だけに絞って、その一品一品の質を上げようと決めたんです。"
+    },
+    {
+     "s": "F",
+     "t": "減らしたことで、お客さんは減りませんでしたか。"
+    },
+    {
+     "s": "M",
+     "t": "最初は少し減りました。でも今は、「あの店のあれが食べたい」と言って来てくださる方が増えて、前より忙しいくらいです。結果的に仕込みの手間も減って、助かっていますけどね。"
+    }
+   ],
+   "ask": "店主が店のメニューを減らした一番の理由は何ですか。",
+   "choices": [
+    "材料費が値上がりしたから",
+    "店で働く人が足りないから",
+    "自信のある料理の質を高めたいから",
+    "仕込みの手間を減らしたいから"
+   ],
+   "answer": 2,
+   "exp": "材料費は「それだけなら値段を上げれば済む」、人手は「何とか」。客の一言をきっかけに「自信のある料理だけに絞って質を上げよう」と決めた。仕込みの手間が減ったのは結果。", "expR": "{材料|ざいりょう}{費|ひ}は「それだけなら{値段|ねだん}を{上|あ}げれば{済|す}む」、{人手|ひとで}は「{何|なん}とか」。{客|きゃく}の{一言|ひとこと}をきっかけに「{自信|じしん}のある{料理|りょうり}だけに{絞|しぼ}って{質|しつ}を{上|あ}げよう」と{決|き}めた。{仕込|しこ}みの{手間|てま}が{減|へ}ったのは{結果|けっか}。",
+   "en": "Because he wanted to raise the quality of the dishes he is confident in.",
+   "enx": "Costs are partly true but 'could be solved by raising prices', and staffing is fine because it is a family business. The real reason follows a regular's remark: he narrowed the menu to the dishes he is proud of and made each one better. Option 4 is a result, not the reason (結果的に). Watch for 結果的に and でも、それだけなら: they mark something that isn't the main reason."
+  },
+  {
+   "id": "lh-p02",
+   "type": "listening",
+   "sub": "point",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "理由",
+    "本音"
+   ],
+   "printed": true,
+   "intro": "会社で、男の人と女の人が話しています。女の人が転職をやめた理由は何ですか。",
+   "script": [
+    {
+     "s": "M",
+     "t": "山口さん、転職するって話、あれどうなったの？"
+    },
+    {
+     "s": "F",
+     "t": "ああ、あれね。結局、断ったんだ。"
+    },
+    {
+     "s": "M",
+     "t": "えっ、なんで？ 給料、今よりずっといいって言ってたじゃない。"
+    },
+    {
+     "s": "F",
+     "t": "うん、条件は本当によかったの。通勤も今より楽になるし。"
+    },
+    {
+     "s": "M",
+     "t": "じゃあ、なおさらもったいないよ。もしかして、部長に引き止められたとか？"
+    },
+    {
+     "s": "F",
+     "t": "まあ、引き止められはしたけど、それで気持ちが変わったわけじゃないよ。"
+    },
+    {
+     "s": "M",
+     "t": "じゃあ何？"
+    },
+    {
+     "s": "F",
+     "t": "最終面接のときにね、入ったらどんな仕事をするのか詳しく聞いたら、私がやりたかった商品開発じゃなくて、しばらくは営業に回ってもらうって言われて。"
+    },
+    {
+     "s": "M",
+     "t": "ああ、それは話が違うね。"
+    },
+    {
+     "s": "F",
+     "t": "でしょ？ 営業が嫌いってわけじゃないんだけど、私が会社を移りたかったのは、新しいものを作る仕事がしたかったからだから。それができないなら、移る意味がないなって。"
+    },
+    {
+     "s": "M",
+     "t": "なるほどね。でも、今の会社でも、開発部への異動の希望を出してみたら？"
+    },
+    {
+     "s": "F",
+     "t": "うん、実は来月の面談で言ってみるつもり。"
+    }
+   ],
+   "ask": "女の人が転職をやめた理由は何ですか。",
+   "choices": [
+    "部長に強く引き止められたから",
+    "新しい会社では希望の仕事ができないから",
+    "給料が思ったほど高くなかったから",
+    "今の会社で開発部に異動できることになったから"
+   ],
+   "answer": 1,
+   "exp": "給料も通勤も条件はよかった。部長の引き止めは「それで気持ちが変わったわけじゃない」。営業に回されると聞き、やりたい商品開発ができないなら「移る意味がない」と断った。", "expR": "{給料|きゅうりょう}も{通勤|つうきん}も{条件|じょうけん}はよかった。{部長|ぶちょう}の{引|ひ}き{止|と}めは「それで{気持|きも}ちが{変|か}わったわけじゃない」。{営業|えいぎょう}に{回|まわ}されると{聞|き}き、やりたい{商品|しょうひん}{開発|かいはつ}ができないなら「{移|うつ}る{意味|いみ}がない」と{断|ことわ}った。",
+   "en": "Because she couldn't do the work she wanted at the new company.",
+   "enx": "The pay and commute were good, and the manager's pressure 'didn't change my mind'. The deciding fact came at the final interview: she would be put in sales, not product development, the very reason she wanted to move. Option 4 is the trap: she only plans to ask about a transfer next month, it hasn't happened."
+  },
+  {
+   "id": "lh-p04",
+   "type": "listening",
+   "sub": "point",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "理由",
+    "時系列"
+   ],
+   "printed": true,
+   "intro": "テレビで、女の人が研究者にインタビューしています。研究者は、この町の人口が増えた一番の理由は何だと言っていますか。",
+   "script": [
+    {
+     "s": "F",
+     "t": "この町では、ここ五年で人口が一割も増えたそうですね。"
+    },
+    {
+     "s": "M",
+     "t": "ええ、地方の町としては珍しいことです。"
+    },
+    {
+     "s": "F",
+     "t": "やはり、子育て支援が充実しているからでしょうか。医療費が無料だとか。"
+    },
+    {
+     "s": "M",
+     "t": "よくそう言われるんですが、実は周りの町もほとんど同じ制度を持っているんです。ですから、それだけでは説明がつかないんですよ。"
+    },
+    {
+     "s": "F",
+     "t": "では、新しい駅ができて、都市まで通いやすくなったことですか。"
+    },
+    {
+     "s": "M",
+     "t": "駅ができたのは確かに大きいです。ただ、駅ができたのは三年前で、人口が増え始めたのはその前からなんです。"
+    },
+    {
+     "s": "F",
+     "t": "そうなんですか。"
+    },
+    {
+     "s": "M",
+     "t": "調べてみると、転入してきた人の多くが、町が始めた「空き家バンク」を利用していたんです。古い家を安く借りて、自分で手を入れて住めるという仕組みで、これが特に若い世代に受けたようです。"
+    },
+    {
+     "s": "F",
+     "t": "なるほど、住む場所が手に入りやすくなったわけですね。"
+    },
+    {
+     "s": "M",
+     "t": "ええ。もちろん、駅や子育て支援が後押しになったことは間違いありませんが、きっかけは住まいだったと考えています。"
+    }
+   ],
+   "ask": "研究者は、この町の人口が増えた一番の理由は何だと言っていますか。",
+   "choices": [
+    "子育て支援の制度が充実しているから",
+    "新しい駅ができて通勤しやすくなったから",
+    "古い家を安く借りられる仕組みを作ったから",
+    "周りの町より医療費が安いから"
+   ],
+   "answer": 2,
+   "exp": "子育て支援は周りの町も同じ。駅ができたのは三年前で、人口が増え始めたのはその前から。転入者の多くが「空き家バンク」を利用しており、研究者は「きっかけは住まい」だと言っている。", "expR": "{子育|こそだ}て{支援|しえん}は{周|まわ}りの{町|まち}も{同|おな}じ。{駅|えき}ができたのは{三|さん}{年|ねん}{前|まえ}で、{人口|じんこう}が{増|ふ}え{始|はじ}めたのはその{前|まえ}から。{転入|てんにゅう}{者|しゃ}の{多|おお}くが「{空|あ}き{家|や}バンク」を{利用|りよう}しており、{研究|けんきゅう}{者|しゃ}は「きっかけは{住|す}まい」だと{言|い}っている。",
+   "en": "Because the town created a system for renting old houses cheaply.",
+   "enx": "Childcare support can't explain it because nearby towns have the same system. The station can't be the start because it opened three years ago and growth began earlier: a timing clue you must catch. Most newcomers used the 空き家バンク, cheap old houses to rent and fix up, so housing was the trigger (きっかけ). Option 4 is false: the costs are the same as nearby towns."
+  },
+  {
+   "id": "lh-p05",
+   "type": "listening",
+   "sub": "point",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "反省点",
+    "意見"
+   ],
+   "printed": true,
+   "intro": "大学で、女の学生と男の学生が話しています。男の学生は、発表の何がよくなかったと言っていますか。",
+   "script": [
+    {
+     "s": "F",
+     "t": "昨日のゼミの発表、どうだった？ 準備、すごく頑張ってたよね。"
+    },
+    {
+     "s": "M",
+     "t": "うーん、自分では資料もしっかり作ったつもりだったんだけどね。"
+    },
+    {
+     "s": "F",
+     "t": "先生に何か言われたの？ 時間が足りなかったとか？"
+    },
+    {
+     "s": "M",
+     "t": "いや、時間はぴったりだった。むしろ練習しすぎたくらい。"
+    },
+    {
+     "s": "F",
+     "t": "じゃあ、質問にうまく答えられなかった？"
+    },
+    {
+     "s": "M",
+     "t": "質問にはだいたい答えられたよ。ただ、終わってから先輩に言われたんだ。「データはすごいけど、結局何が言いたいのか伝わってこなかった」って。"
+    },
+    {
+     "s": "F",
+     "t": "ああ……。"
+    },
+    {
+     "s": "M",
+     "t": "言われてみると、調べたことを全部見せようとして、肝心の自分の意見をほとんど言ってなかったんだよね。データを並べるだけで満足しちゃってた。"
+    },
+    {
+     "s": "F",
+     "t": "でも、データがしっかりしてるのはいいことじゃない。"
+    },
+    {
+     "s": "M",
+     "t": "聞いてる人からすれば、数字ばかり次々に出てきて、どこに注目すればいいのかわからなかったんだと思う。"
+    },
+    {
+     "s": "M",
+     "t": "うん、それは先輩もほめてくれた。だから次は、データを半分に減らしてでも、最初と最後に自分の主張をはっきり言うようにしようと思ってる。"
+    }
+   ],
+   "ask": "男の学生は、発表の何がよくなかったと言っていますか。",
+   "choices": [
+    "発表の時間が足りなかったこと",
+    "質問にうまく答えられなかったこと",
+    "自分の主張がはっきりしなかったこと",
+    "集めたデータが不十分だったこと"
+   ],
+   "answer": 2,
+   "exp": "時間は「ぴったり」、質問には「だいたい答えられた」、データは先輩も「ほめてくれた」。よくなかったのは、自分の意見をほとんど言わず、何が言いたいのか伝わらなかったこと。", "expR": "{時間|じかん}は「ぴったり」、{質問|しつもん}には「だいたい{答|こた}えられた」、データは{先輩|せんぱい}も「ほめてくれた」。よくなかったのは、{自分|じぶん}の{意見|いけん}をほとんど{言|い}わず、{何|なに}が{言|い}いたいのか{伝|つた}わらなかったこと。",
+   "en": "That his own argument wasn't clear.",
+   "enx": "The woman guesses three problems and he rejects each: the timing was perfect, he answered most questions, and his data was praised. The real problem, from his senior: 'I couldn't tell what you wanted to say', meaning he showed data but never stated his own view. Option 4 reverses the facts: the data was a strength."
+  },
+  {
+   "id": "lh-p06",
+   "type": "listening",
+   "sub": "point",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "理由",
+    "否定される理由"
+   ],
+   "printed": true,
+   "intro": "電話で、男の人と女の人が話しています。女の人はどうして送別会に行けなくなりましたか。",
+   "script": [
+    {
+     "s": "M",
+     "t": "もしもし、明日の送別会、来られる？ 店に人数を伝えなきゃいけなくて。"
+    },
+    {
+     "s": "F",
+     "t": "あ、ごめん。それがね、行けなくなっちゃったの。"
+    },
+    {
+     "s": "M",
+     "t": "え、そうなの？ 仕事？ 最近忙しいって言ってたよね。"
+    },
+    {
+     "s": "F",
+     "t": "仕事はね、明日の分は今日中に片づけるつもりだったから、それは大丈夫だったんだけど。"
+    },
+    {
+     "s": "M",
+     "t": "じゃあ、体調でも悪い？ 声がちょっと変だけど。"
+    },
+    {
+     "s": "F",
+     "t": "ああ、これは昨日カラオケで歌いすぎただけ。実はね、母が急に入院することになって。"
+    },
+    {
+     "s": "M",
+     "t": "えっ、大丈夫なの？"
+    },
+    {
+     "s": "F",
+     "t": "うん、検査のための入院で、本人はいたって元気なの。ただ、明日の夕方に入院の手続きがあって、家族が付き添わないといけないんだって。父は出張中だし、兄も遠くに住んでるから、私しかいなくて。"
+    },
+    {
+     "s": "M",
+     "t": "そうか、それは仕方ないね。じゃあ、お店には一人減るって伝えておくよ。お母さんによろしく伝えて。"
+    },
+    {
+     "s": "F",
+     "t": "ありがとう。本当は送別会で直接お礼を言いたかったんだけどね。幹事の田中さんには、私からもメッセージを送っておくね。"
+    }
+   ],
+   "ask": "女の人はどうして送別会に行けなくなりましたか。",
+   "choices": [
+    "仕事が終わりそうにないから",
+    "のどの調子が悪いから",
+    "母親の入院の手続きに付き添うから",
+    "父親の代わりに出張に行くから"
+   ],
+   "answer": 2,
+   "exp": "仕事は「大丈夫だった」、声はカラオケのせい。母の検査入院の手続きに家族が付き添う必要があり、父は出張中、兄は遠くにいるので、自分が行くことになった。", "expR": "{仕事|しごと}は「{大丈夫|だいじょうぶ}だった」、{声|こえ}はカラオケのせい。{母|はは}の{検査|けんさ}{入院|にゅういん}の{手続|てつづ}きに{家族|かぞく}が{付|つ}き{添|そ}う{必要|ひつよう}があり、{父|ちち}は{出張|しゅっちょう}{中|ちゅう}、{兄|あに}は{遠|とお}くにいるので、{自分|じぶん}が{行|い}くことになった。",
+   "en": "Because she has to accompany her mother for the hospital admission.",
+   "enx": "Work is handled and the voice is just karaoke. The reason comes after 実はね: her mother is being admitted for tests, a family member must be there, and with her father away on business and her brother far off, she is the only one. Option 4 mixes up who is on the trip. 実は usually introduces the real reason."
+  },
+  {
+   "id": "lh-p03",
+   "type": "listening",
+   "sub": "point",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "問題点",
+    "意見"
+   ],
+   "printed": true,
+   "intro": "会議で、女の人と男の人が新しいアプリについて話しています。女の人は、アプリの何が一番問題だと言っていますか。",
+   "script": [
+    {
+     "s": "M",
+     "t": "試作版のアプリ、使ってみてどうでした？"
+    },
+    {
+     "s": "F",
+     "t": "うん、デザインはすごくいいと思う。色づかいも若い人に受けそう。"
+    },
+    {
+     "s": "M",
+     "t": "読み込みが遅いという意見もあったんですけど。"
+    },
+    {
+     "s": "F",
+     "t": "それは私も少し感じたけど、正式版でサーバーを増やせば解決するって技術の人が言ってたから、心配はしてないの。"
+    },
+    {
+     "s": "M",
+     "t": "そうですか。じゃあ、機能が多すぎるという点はどうですか。"
+    },
+    {
+     "s": "F",
+     "t": "多いのは悪いことじゃないと思う。使わない人は使わなければいいんだし。ただね、初めて開いたときに、何から始めればいいのか、まったく案内がないでしょう。"
+    },
+    {
+     "s": "M",
+     "t": "ああ、確かに。最初の画面に、いきなりメニューがずらっと並んでいますね。"
+    },
+    {
+     "s": "F",
+     "t": "そう。慣れた人には便利でも、初めての人はあそこで迷って、そのまま閉じちゃうと思うの。せっかく機能がそろっていても、そこまでたどり着いてもらえなかったら意味がないじゃない。"
+    },
+    {
+     "s": "M",
+     "t": "なるほど。じゃあ、最初に簡単な使い方の説明を入れる方向で検討します。"
+    },
+    {
+     "s": "F",
+     "t": "お願い。デザインはこのままでいいから。"
+    }
+   ],
+   "ask": "女の人は、アプリの何が一番問題だと言っていますか。",
+   "choices": [
+    "デザインが若い人向けすぎること",
+    "読み込みに時間がかかること",
+    "機能が多すぎること",
+    "初めて使う人への案内がないこと"
+   ],
+   "answer": 3,
+   "exp": "デザインは「すごくいい」、読み込みは「心配していない」、機能の多さは「悪いことじゃない」。問題は、初めて開いたときに何から始めればいいか案内がないこと。", "expR": "デザインは「すごくいい」、{読|よ}み{込|こ}みは「{心配|しんぱい}していない」、{機能|きのう}の{多|おお}さは「{悪|わる}いことじゃない」。{問題|もんだい}は、{初|はじ}めて{開|ひら}いたときに{何|なに}から{始|はじ}めればいいか{案内|あんない}がないこと。",
+   "en": "That there is no guidance for first-time users.",
+   "enx": "Every point the man raises gets dismissed: the design is great, slow loading will be fixed, and many features are fine. Her real concern starts with ただね: new users get no guidance on where to start, so they give up. Options 2 and 3 are traps because both are mentioned. In ポイント理解, the speaker's point often comes after ただ or でも."
+  },
+  {
+   "id": "lh-s01",
+   "type": "listening",
+   "sub": "summary",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "主張",
+    "失敗"
+   ],
+   "printed": false,
+   "intro": "テレビで、大学の先生が話しています。",
+   "script": [
+    {
+     "s": "M",
+     "t": "「失敗から学べ」とよく言われます。確かに、失敗には多くの学びがあります。しかし私は最近、この言葉が少し誤解されているのではないかと感じています。"
+    },
+    {
+     "s": "M",
+     "t": "学生を見ていると、失敗することそのものに価値があると思い込み、十分な準備もせずに挑戦して、うまくいかないと「いい経験になった」で終わらせてしまう人が少なくありません。"
+    },
+    {
+     "s": "M",
+     "t": "本人は前向きなつもりなのでしょう。けれども、同じところで何度もつまずいている姿を見ると、それは学んでいるのではなく、ただ繰り返しているだけなのだと言わざるを得ません。"
+    },
+    {
+     "s": "M",
+     "t": "失敗が学びになるのは、なぜうまくいかなかったのかを自分で振り返り、次にどう変えるかを考えたときだけです。振り返らない失敗は、ただの失敗にすぎません。"
+    },
+    {
+     "s": "M",
+     "t": "ですから私は、挑戦する勇気と同じくらい、立ち止まって考える習慣を大切にしてほしいと思っているのです。"
+    }
+   ],
+   "ask": "先生が最も言いたいことは何ですか。",
+   "choices": [
+    "失敗を恐れずに、どんどん挑戦するべきだ",
+    "失敗は振り返ってこそ学びになる",
+    "十分に準備をすれば失敗はしない",
+    "今の学生は失敗の経験が少なすぎる"
+   ],
+   "answer": 1,
+   "exp": "「失敗から学べ」が誤解されていると述べ、「失敗が学びになるのは、振り返り、次にどう変えるかを考えたときだけ」と主張している。", "expR": "「{失敗|しっぱい}から{学|まな}べ」が{誤解|ごかい}されていると{述|の}べ、「{失敗|しっぱい}が{学|まな}びになるのは、{振|ふ}り{返|かえ}り、{次|つぎ}にどう{変|か}えるかを{考|かんが}えたときだけ」と{主張|しゅちょう}している。",
+   "en": "Failure only teaches you something if you reflect on it.",
+   "enx": "He starts from the common saying 'learn from failure', then turns with しかし: people misunderstand it. His point is that failure only becomes learning when you look back at why it went wrong and plan what to change. Option 1 is the view he partly argues against. In 概要理解, the main point usually follows しかし and is restated at the end with ですから."
+  },
+  {
+   "id": "lh-s02",
+   "type": "listening",
+   "sub": "summary",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "主張",
+    "効率と無駄"
+   ],
+   "printed": false,
+   "intro": "ラジオで、男の人が話しています。",
+   "script": [
+    {
+     "s": "M",
+     "t": "最近、知らない町を歩くとき、私はスマートフォンの地図をほとんど見なくなりました。"
+    },
+    {
+     "s": "M",
+     "t": "もちろん、地図アプリは便利です。目的地までの最短の道を教えてくれますし、迷うこともありません。"
+    },
+    {
+     "s": "M",
+     "t": "ただ、画面の矢印だけを追って歩いていると、着いたあとで、どんな道を通ってきたのかまったく思い出せないことに気づいたんです。"
+    },
+    {
+     "s": "M",
+     "t": "便利な道具に任せきりにすると、自分の頭で道を覚えようとしなくなる。考えてみれば、当然のことかもしれません。"
+    },
+    {
+     "s": "M",
+     "t": "迷いながら歩けば、時間はかかります。でも、その分、角のパン屋や古い神社が目に入って、町が自分の中に残るんですね。"
+    },
+    {
+     "s": "M",
+     "t": "効率だけを考えれば、迷うことは無駄でしょう。けれども、その無駄の中にこそ、町を知る楽しさがあるのではないでしょうか。"
+    }
+   ],
+   "ask": "男の人は、町を歩くことについてどう考えていますか。",
+   "choices": [
+    "地図アプリを使えば、最短の道で目的地に着ける",
+    "迷いながら歩くことで、町をよく知ることができる",
+    "古い神社やパン屋を探しながら歩くべきだ",
+    "知らない町では、地図アプリを使うほうが安全だ"
+   ],
+   "answer": 1,
+   "exp": "地図アプリの便利さを認めたうえで、「迷いながら歩くと町が自分の中に残る」「無駄の中にこそ町を知る楽しさがある」と述べている。", "expR": "{地図|ちず}アプリの{便利|べんり}さを{認|みと}めたうえで、「{迷|まよ}いながら{歩|ある}くと{町|まち}が{自分|じぶん}の{中|なか}に{残|のこ}る」「{無駄|むだ}の{中|なか}にこそ{町|まち}を{知|し}る{楽|たの}しさがある」と{述|の}べている。",
+   "en": "Walking around and getting a little lost lets you really get to know a town.",
+   "enx": "He admits map apps are convenient (option 1 is true, but not his point). Then ただ introduces his view: following the arrow leaves no memory of the route, while getting lost lets the town 'stay inside you'. He ends with a rhetorical question that sums it up. Option 3 takes a detail (bakery, shrine) and turns it into a rule. Rhetorical 〜のではないでしょうか = 'I think ...'."
+  },
+  {
+   "id": "lh-s03",
+   "type": "listening",
+   "sub": "summary",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "テーマ",
+    "会議"
+   ],
+   "printed": false,
+   "intro": "会社の研修で、講師が話しています。",
+   "script": [
+    {
+     "s": "F",
+     "t": "最近、多くの会社で「会議の時間を短くしよう」という取り組みが行われています。"
+    },
+    {
+     "s": "F",
+     "t": "一時間の会議を三十分にする、資料は一枚にまとめる。どれも、それ自体は悪いことではありません。"
+    },
+    {
+     "s": "F",
+     "t": "ところが、時間を短くすることが目的になってしまい、本当に話し合うべきことが話し合われないまま会議が終わる、という例もよく耳にします。"
+    },
+    {
+     "s": "F",
+     "t": "会議が終わった後で、「あれ、結局どうなったんだっけ」と顔を見合わせた経験は、皆さんにもあるのではないでしょうか。"
+    },
+    {
+     "s": "F",
+     "t": "決まらなかったことは、結局、廊下での立ち話やメールのやり取りで決められていく。これでは、全員で集まる意味がありません。"
+    },
+    {
+     "s": "F",
+     "t": "大切なのは、時間の長さではなく、その会議で何を決めるのかを、始める前に全員がわかっていることです。それさえはっきりしていれば、会議は自然と短くなるはずです。"
+    }
+   ],
+   "ask": "講師の話のテーマは何ですか。",
+   "choices": [
+    "会議の資料を減らす方法",
+    "会議の時間を短くすることの効果",
+    "会議の前に目的をはっきりさせることの大切さ",
+    "メールで物事を決めることの問題点"
+   ],
+   "answer": 2,
+   "exp": "会議の短縮が目的化する問題を挙げ、「大切なのは、何を決めるのかを始める前に全員がわかっていること」とまとめている。", "expR": "{会議|かいぎ}の{短縮|たんしゅく}が{目的|もくてき}{化|か}する{問題|もんだい}を{挙|あ}げ、「{大切|たいせつ}なのは、{何|なに}を{決|き}めるのかを{始|はじ}める{前|まえ}に{全員|ぜんいん}がわかっていること」とまとめている。",
+   "en": "The importance of making the purpose clear before a meeting.",
+   "enx": "She starts with the trend of shorter meetings, then turns with ところが: shortening becomes the goal and nothing gets decided. Her conclusion is 大切なのは…: everyone must know what the meeting will decide before it starts. Options 2 and 4 are details she mentions along the way. For テーマ questions, pick the choice that covers the whole talk, usually the 大切なのは sentence."
+  },
+  {
+   "id": "lh-s04",
+   "type": "listening",
+   "sub": "summary",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "主張",
+    "言葉の変化"
+   ],
+   "printed": false,
+   "intro": "市民講座で、女の人が話しています。",
+   "script": [
+    {
+     "s": "F",
+     "t": "「最近の若い人の言葉は乱れている」という声をよく聞きます。"
+    },
+    {
+     "s": "F",
+     "t": "実は、こうした嘆きは今に始まったことではありません。千年前の書物にも、若者の言葉づかいを嘆く文章が残っているほどです。"
+    },
+    {
+     "s": "F",
+     "t": "そして、かつて「乱れ」と言われた表現の多くが、今では普通の日本語として辞書に載っています。"
+    },
+    {
+     "s": "F",
+     "t": "私たちが今、何の疑問も持たずに使っている言葉も、生まれた当時は眉をひそめる人が少なくなかったはずです。"
+    },
+    {
+     "s": "F",
+     "t": "言葉は、使う人々の生活とともに変わっていくものです。変化を一つ一つ「誤り」として退けていては、言葉はかえって生きた力を失ってしまうでしょう。"
+    },
+    {
+     "s": "F",
+     "t": "もちろん、場面に合った言葉を選ぶ力は必要です。ただ、新しい表現を頭から否定するのではなく、なぜそれが生まれたのかに目を向けてみてはどうでしょうか。"
+    }
+   ],
+   "ask": "女の人が最も言いたいことは何ですか。",
+   "choices": [
+    "若者の言葉の乱れは昔から問題になっている",
+    "場面に合った言葉を選ぶ力を身につけるべきだ",
+    "言葉の変化を否定せず、理由を考えてみるべきだ",
+    "新しい表現はすぐに辞書に載せるべきだ"
+   ],
+   "answer": 2,
+   "exp": "昔から言葉の乱れは嘆かれてきたが、言葉は変わるものだと述べ、「新しい表現を頭から否定せず、なぜ生まれたのかに目を向けては」と提案している。", "expR": "{昔|むかし}から{言葉|ことば}の{乱|みだ}れは{嘆|なげ}かれてきたが、{言葉|ことば}は{変|か}わるものだと{述|の}べ、「{新|あたら}しい{表現|ひょうげん}を{頭|あたま}から{否定|ひてい}せず、なぜ{生|う}まれたのかに{目|め}を{向|む}けては」と{提案|ていあん}している。",
+   "en": "We shouldn't reject changes in language; we should think about why they happen.",
+   "enx": "Option 1 is a supporting fact (people complained a thousand years ago too), and option 2 is a concession she makes with もちろん. Her real proposal comes after ただ: don't reject new expressions outright, look at why they appeared. The pattern もちろん X。ただ Y means Y is the main point."
+  },
+  {
+   "id": "lh-i01",
+   "type": "listening",
+   "sub": "integrated",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "情報＋会話",
+    "条件"
+   ],
+   "printed": true,
+   "intro": "ラジオで、市民センターの講座の案内を聞いたあと、夫婦が話しています。",
+   "script": [
+    {
+     "s": "N",
+     "t": "市民センターから、来月始まる講座のご案内です。"
+    },
+    {
+     "s": "N",
+     "t": "一つ目は写真講座です。スマートフォンでもきれいに撮れるコツを学びます。毎週土曜日の午前中、全四回です。"
+    },
+    {
+     "s": "N",
+     "t": "二つ目は料理講座。季節の野菜を使った家庭料理を作ります。平日の夜七時からで、材料費が別にかかります。"
+    },
+    {
+     "s": "N",
+     "t": "三つ目は英会話講座。旅行で使える簡単な会話を練習します。毎週日曜日の午後で、初心者向けです。"
+    },
+    {
+     "s": "N",
+     "t": "四つ目は歴史講座。この町の古い建物を、実際に歩いて回ります。土曜日の午後で、雨の日は中止になります。"
+    },
+    {
+     "s": "F",
+     "t": "ねえ、何か一緒に申し込まない？ 来年の旅行の前に、英会話なんてどう？"
+    },
+    {
+     "s": "M",
+     "t": "うーん、日曜の午後は、僕、少年野球のコーチがあるから無理だな。"
+    },
+    {
+     "s": "F",
+     "t": "そっか。じゃあ、あなたは何にするの？"
+    },
+    {
+     "s": "M",
+     "t": "歴史講座がおもしろそうだけど、雨で中止になるのはなあ。せっかく予定を空けても、無駄になるかもしれないし。平日の夜なら仕事の後でも行けるから、料理にしようかな。"
+    },
+    {
+     "s": "F",
+     "t": "料理か。私は夜は子どもの塾の送り迎えがあるからだめだな。私も歴史が気になるけど……土曜の午後は、母の病院に付き添う日があるし。"
+    },
+    {
+     "s": "M",
+     "t": "じゃあ、午前中のほうがいいんじゃない？"
+    },
+    {
+     "s": "F",
+     "t": "そうね。最近スマホで撮った写真がどれもぼやけてるから、ちょうどいいかも。英会話は、一人で動画でも見て勉強することにするわ。"
+    }
+   ],
+   "ask": "質問1。女の人は、どの講座に申し込みますか。",
+   "choices": [
+    "写真講座",
+    "料理講座",
+    "英会話講座",
+    "歴史講座"
+   ],
+   "answer": 0,
+   "exp": "女の人は、夜は塾の送り迎え、土曜の午後は母の付き添いがあるので、料理と歴史は無理。英会話は一人で勉強する。土曜の午前中の写真講座を選ぶ。", "expR": "{女|おんな}の{人|ひと}は、{夜|よる}は{塾|じゅく}の{送|おく}り{迎|むか}え、{土曜|どよう}の{午後|ごご}は{母|はは}の{付|つ}き{添|そ}いがあるので、{料理|りょうり}と{歴史|れきし}は{無理|むり}。{英会話|えいかいわ}は{一|いち}{人|にん}で{勉強|べんきょう}する。{土曜|どよう}の{午前|ごぜん}{中|ちゅう}の{写真|しゃしん}{講座|こうざ}を{選|えら}ぶ。",
+   "en": "The photography course.",
+   "enx": "Match each course's time to her constraints: weekday evenings are out (school pick-ups) and Saturday afternoons are out (hospital with her mother). She drops English to study alone, so the Saturday-morning photography course remains, and she gives a reason: her phone photos are blurry. Option 3 is the trap: she suggested it first. In 統合理解, note each option's time and condition while the announcement plays."
+  },
+  {
+   "id": "lh-i02",
+   "type": "listening",
+   "sub": "integrated",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "情報＋会話",
+    "条件"
+   ],
+   "printed": true,
+   "intro": "ラジオで、市民センターの講座の案内を聞いたあと、夫婦が話しています。",
+   "script": [
+    {
+     "s": "N",
+     "t": "市民センターから、来月始まる講座のご案内です。"
+    },
+    {
+     "s": "N",
+     "t": "一つ目は写真講座です。スマートフォンでもきれいに撮れるコツを学びます。毎週土曜日の午前中、全四回です。"
+    },
+    {
+     "s": "N",
+     "t": "二つ目は料理講座。季節の野菜を使った家庭料理を作ります。平日の夜七時からで、材料費が別にかかります。"
+    },
+    {
+     "s": "N",
+     "t": "三つ目は英会話講座。旅行で使える簡単な会話を練習します。毎週日曜日の午後で、初心者向けです。"
+    },
+    {
+     "s": "N",
+     "t": "四つ目は歴史講座。この町の古い建物を、実際に歩いて回ります。土曜日の午後で、雨の日は中止になります。"
+    },
+    {
+     "s": "F",
+     "t": "ねえ、何か一緒に申し込まない？ 来年の旅行の前に、英会話なんてどう？"
+    },
+    {
+     "s": "M",
+     "t": "うーん、日曜の午後は、僕、少年野球のコーチがあるから無理だな。"
+    },
+    {
+     "s": "F",
+     "t": "そっか。じゃあ、あなたは何にするの？"
+    },
+    {
+     "s": "M",
+     "t": "歴史講座がおもしろそうだけど、雨で中止になるのはなあ。せっかく予定を空けても、無駄になるかもしれないし。平日の夜なら仕事の後でも行けるから、料理にしようかな。"
+    },
+    {
+     "s": "F",
+     "t": "料理か。私は夜は子どもの塾の送り迎えがあるからだめだな。私も歴史が気になるけど……土曜の午後は、母の病院に付き添う日があるし。"
+    },
+    {
+     "s": "M",
+     "t": "じゃあ、午前中のほうがいいんじゃない？"
+    },
+    {
+     "s": "F",
+     "t": "そうね。最近スマホで撮った写真がどれもぼやけてるから、ちょうどいいかも。英会話は、一人で動画でも見て勉強することにするわ。"
+    }
+   ],
+   "ask": "質問2。男の人は、どの講座に申し込みますか。",
+   "choices": [
+    "写真講座",
+    "料理講座",
+    "英会話講座",
+    "歴史講座"
+   ],
+   "answer": 1,
+   "exp": "男の人は、日曜の午後は野球のコーチで英会話は無理、歴史は雨で中止になるのが嫌。平日の夜なら仕事の後に行けるので料理講座にする。", "expR": "{男|おとこ}の{人|ひと}は、{日曜|にちよう}の{午後|ごご}は{野球|やきゅう}のコーチで{英会話|えいかいわ}は{無理|むり}、{歴史|れきし}は{雨|あめ}で{中止|ちゅうし}になるのが{嫌|いや}。{平日|へいじつ}の{夜|よる}なら{仕事|しごと}の{後|のち}に{行|い}けるので{料理|りょうり}{講座|こうざ}にする。",
+   "en": "The cooking course.",
+   "enx": "Sunday afternoons are out for him (baseball coaching), and he dislikes that the history course is cancelled on rainy days. Weekday evenings suit him after work, so he picks cooking. Option 4 is the trap: he says it looks interesting before rejecting it. Two questions on the same audio means you track both people's conditions separately."
+  },
+  {
+   "id": "lh-i03",
+   "type": "listening",
+   "sub": "integrated",
+   "level": "N1",
+   "honban": true,
+   "tags": [
+    "三人の会話",
+    "結論"
+   ],
+   "printed": false,
+   "intro": "会社で、三人が社員旅行の行き先について話しています。",
+   "script": [
+    {
+     "s": "M",
+     "t": "社員旅行の行き先なんですが、アンケートの結果、温泉と、スキー場と、海辺のホテルの三つに分かれまして。"
+    },
+    {
+     "s": "F",
+     "t": "一番多かったのはどこ？"
+    },
+    {
+     "s": "M",
+     "t": "温泉です。ただ、去年も温泉だったので、また同じかという声もありました。"
+    },
+    {
+     "s": "N",
+     "t": "去年と同じだと、参加する人が減るかもしれないわね。"
+    },
+    {
+     "s": "F",
+     "t": "スキー場はどうですか。若い人には人気がありそうですけど。"
+    },
+    {
+     "s": "M",
+     "t": "ええ、二十代の人はほとんどスキー場を選んでいました。ただ、スキーをしない人は一日中やることがない、という意見もありまして。"
+    },
+    {
+     "s": "N",
+     "t": "それは困るわね。社員旅行は、全員が楽しめることが一番なんだから。"
+    },
+    {
+     "s": "F",
+     "t": "じゃあ、海辺のホテルは？ プールもあるし、泳がない人は近くの水族館にも行けますよ。"
+    },
+    {
+     "s": "M",
+     "t": "時期が二月なので、海はさすがに寒いかと……。プールも屋外だそうです。"
+    },
+    {
+     "s": "N",
+     "t": "二月の海じゃ、寒いばかりで何もできないわね。結局、全員が楽しめるのは温泉じゃないかしら。去年とは違う場所を選べば、文句も出ないでしょう。"
+    },
+    {
+     "s": "F",
+     "t": "温泉なら、スキー場が近いところもありますよね。滑りたい人は日帰りで行けばいいんじゃないですか。"
+    },
+    {
+     "s": "N",
+     "t": "それはいいわね。でも、まずは全員が楽しめる場所を選ぶのが先よ。"
+    },
+    {
+     "s": "M",
+     "t": "そうですね。では、去年とは別の地域の温泉で探してみます。"
+    }
+   ],
+   "ask": "社員旅行の行き先はどこに決まりましたか。",
+   "choices": [
+    "去年と同じ温泉",
+    "去年とは違う温泉",
+    "スキー場",
+    "海辺のホテル"
+   ],
+   "answer": 1,
+   "exp": "スキー場は「スキーをしない人はやることがない」、海辺のホテルは「二月で寒い・プールも屋外」で外れた。部長が「去年とは違う場所の温泉」を提案し、幹事も「別の地域の温泉で探す」と言っている。", "expR": "スキー{場|じょう}は「スキーをしない{人|ひと}はやることがない」、{海辺|うみべ}のホテルは「{二月|にがつ}で{寒|さむ}い・プールも{屋外|おくがい}」で{外|はず}れた。{部長|ぶちょう}が「{去年|きょねん}とは{違|ちが}う{場所|ばしょ}の{温泉|おんせん}」を{提案|ていあん}し、{幹事|かんじ}も「{別|べつ}の{地域|ちいき}の{温泉|おんせん}で{探|さが}す」と{言|い}っている。",
+   "en": "A different hot-spring resort from last year.",
+   "enx": "Three people talk and nothing is printed. Skiing is rejected (non-skiers have nothing to do) and the seaside is rejected (February is cold and the pool is outdoors). Hot springs win because everyone can enjoy them, on the condition it's somewhere new. Option 1 is the trap: hot springs, but the same place as last year was the complaint. Keep track of who has the final say."
+  }
+ ]
+}
