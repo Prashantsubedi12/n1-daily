@@ -153,3 +153,11 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   〜たところで/からには, vocab pairs 浮き彫り/しわ寄せ, 醍醐味/趣向, めざましい/たくましい, and forgotten 〜べくして. One change only
   (exam 12-06, keep the app stable): ROUTINE.md final-sets rule now includes them (3 of 8 grammar on his real misses).
   No app code changed beyond the version bump. npm test 38/0, validate OK, local + live smoke OK.
+- 2026-12-04 v26 (by hand, his request: "listening is too simple, make it like the hardest 本番 items"). Measured the gap:
+  response avg 28 chars and literal, point/task ~210–230 chars, all 25 概要理解 printed on screen, no 統合理解. Research
+  (jlpt.jp in maintenance again; counts 5/6/5/11/3, 55 min confirmed via search) → data/research/n1-listening-patterns.json.
+  Added data/bank/listening-honban.json: 30 original exam-length items (`honban: true`: 12 indirect response, 5 task,
+  6 point, 4 audio-only summary, 3 integrated incl. a 2-question announcement), new listening sub `integrated`, listen
+  rounds put unseen honban items first (up to half), old summaries now `printed: false`, validate enforces lengths,
+  ROUTINE.md 聴解 spec + daily mix with 1 integrated. 366 clips recorded. Local + live smoke OK. Watch: listening accuracy
+  on honban items vs old items; if it stays above 80%, the content still isn't hard enough.
