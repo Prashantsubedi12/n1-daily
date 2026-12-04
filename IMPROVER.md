@@ -153,3 +153,5 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   〜たところで/からには, vocab pairs 浮き彫り/しわ寄せ, 醍醐味/趣向, めざましい/たくましい, and forgotten 〜べくして. One change only
   (exam 12-06, keep the app stable): ROUTINE.md final-sets rule now includes them (3 of 8 grammar on his real misses).
   No app code changed beyond the version bump. npm test 38/0, validate OK, local + live smoke OK.
+- 2026-12-04 no change (by hand): `enx` backfilled for all 1,590 questions (was 346). validate and
+  tests/enx.test.mjs now fail when a question lacks `en` or a valid `enx`. npm test 39/0, validate OK.

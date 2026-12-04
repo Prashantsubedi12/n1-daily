@@ -235,7 +235,7 @@
         "ほどこして"
       ],
       "answer": 0,
-      "exp": "促す＝うながす（そうするように働きかける）。前に選んだ「ほどこす」は「施す」の読み。「もよおす」は「催す」、「かもす」は「醸す」。", "expR": "{促|うなが}す＝うながす（そうするように{働|はたら}きかける）。{前|まえ}に{選|えら}んだ「ほどこす」は「{施|ほどこ}す」の{読|よ}み。「もよおす」は「{催|もよお}す」、「かもす」は「{醸|かも}す」。",
+      "exp": "促す＝うながす（そうするように働きかける）。前に選んだ「ほどこす」は「施す」の読み。「もよおす」は「催す」、「かもす」は「醸す」。", "expR": "{促|うなが}す＝うながす（そうするように{働|はたら}きかける）。{前|まえ}に{選|えら}んだ「ほどこす」は「{施|ほどこ}す」の{読|よ}み。「もよおす」は「{催|もよお}す」、「かもす」は「{醸|かも}す」。", "enx": "促す is read うながす: to prompt or urge, as an announcement urges passengers to watch their step. ほどこす is 施す, もよおす is 催す, and かもす is 醸す (brew, create an atmosphere). Hook: 注意を促す = call for attention.",
       "en": "The station announcement urges passengers to watch their step."
     },
     {
@@ -253,7 +253,7 @@
         "じゅんざ"
       ],
       "answer": 0,
-      "exp": "頓挫＝とんざ（途中で行き詰まること）。前に選んだ「とんざつ」は「挫」を「雑（ざつ）」と混同した読み。「挫」は「挫折（ざせつ）」の「ざ」。", "expR": "{頓挫|とんざ}＝とんざ（{途中|とちゅう}で{行|い}き{詰|づ}まること）。{前|まえ}に{選|えら}んだ「とんざつ」は「挫」を「{雑|ざつ}（ざつ）」と{混同|こんどう}した{読|よ}み。「挫」は「{挫折|ざせつ}（ざせつ）」の「ざ」。",
+      "exp": "頓挫＝とんざ（途中で行き詰まること）。前に選んだ「とんざつ」は「挫」を「雑（ざつ）」と混同した読み。「挫」は「挫折（ざせつ）」の「ざ」。", "expR": "{頓挫|とんざ}＝とんざ（{途中|とちゅう}で{行|い}き{詰|づ}まること）。{前|まえ}に{選|えら}んだ「とんざつ」は「挫」を「{雑|ざつ}（ざつ）」と{混同|こんどう}した{読|よ}み。「挫」は「{挫折|ざせつ}（ざせつ）」の「ざ」。", "enx": "頓挫 is read とんざ: to stall midway. とんざつ confuses 挫 with 雑 (ざつ). 挫 is the ざ of 挫折 (ざせつ). とんさい and じゅんざ are not readings. Hook: 計画が頓挫 = the plan hit a snag.",
       "en": "Lacking funds, the plan to build a new library stalled."
     },
     {
@@ -271,7 +271,7 @@
         "とくぞく"
       ],
       "answer": 2,
-      "exp": "督促＝とくそく（早くするよう催促すること）。前に選んだ「しゅくそく」は誤り。「督」は「監督（かんとく）」の「とく」。", "expR": "{督促|とくそく}＝とくそく（{早|はや}くするよう{催促|さいそく}すること）。{前|まえ}に{選|えら}んだ「しゅくそく」は{誤|あやま}り。「{督|とく}」は「{監督|かんとく}（かんとく）」の「とく」。",
+      "exp": "督促＝とくそく（早くするよう催促すること）。前に選んだ「しゅくそく」は誤り。「督」は「監督（かんとく）」の「とく」。", "expR": "{督促|とくそく}＝とくそく（{早|はや}くするよう{催促|さいそく}すること）。{前|まえ}に{選|えら}んだ「しゅくそく」は{誤|あやま}り。「{督|とく}」は「{監督|かんとく}（かんとく）」の「とく」。", "enx": "督促 is read とくそく: urging someone to pay, as with tax arrears. 督 is とく as in 監督. しゅくそく, ちょくそく and とくぞく are misreadings. Hook: 督促状 = demand letter.",
       "en": "The city sent payment demand notices to residents behind on taxes."
     },
     {
@@ -289,7 +289,7 @@
         "かたくなな"
       ],
       "answer": 3,
-      "exp": "頑な＝かたくな。「頑固（がんこ）」と同じ字だが、「頑な」と送り仮名がつくと「かたくな」と読む。「がんじょう」は「頑丈」。", "expR": "頑な＝かたくな。「{頑固|がんこ}（がんこ）」と{同|おな}じ{字|じ}だが、「頑な」と{送|おく}り{仮名|かめい}がつくと「かたくな」と{読|よ}む。「がんじょう」は「{頑丈|がんじょう}」。",
+      "exp": "頑な＝かたくな。「頑固（がんこ）」と同じ字だが、「頑な」と送り仮名がつくと「かたくな」と読む。「がんじょう」は「頑丈」。", "expR": "頑な＝かたくな。「{頑固|がんこ}（がんこ）」と{同|おな}じ{字|じ}だが、「頑な」と{送|おく}り{仮名|かめい}がつくと「かたくな」と{読|よ}む。「がんじょう」は「{頑丈|がんじょう}」。", "enx": "頑な is read かたくな. It has the same kanji as 頑固 (がんこ), but with okurigana な it reads かたくな. がんじょう is 頑丈 (sturdy). Hook: 頑なな態度 = an unbending attitude.",
       "en": "He stayed stubborn to the end, and the talks went nowhere."
     },
     {
@@ -307,7 +307,7 @@
         "まばら"
       ],
       "answer": 2,
-      "exp": "まちまち＝それぞれ違っていてそろわないこと。前に選んだ「ありきたり」は“平凡でよくある”で、「まとまらない」理由にならない。「まばら」は人や物が少なく散らばる様子で、意見には使わない。", "expR": "まちまち＝それぞれ{違|ちが}っていてそろわないこと。{前|まえ}に{選|えら}んだ「ありきたり」は“{平凡|へいぼん}でよくある”で、「まとまらない」{理由|りゆう}にならない。「まばら」は{人|ひと}や{物|もの}が{少|すく}なく{散|ち}らばる{様子|ようす}で、{意見|いけん}には{使|つか}わない。",
+      "exp": "まちまち＝それぞれ違っていてそろわないこと。前に選んだ「ありきたり」は“平凡でよくある”で、「まとまらない」理由にならない。「まばら」は人や物が少なく散らばる様子で、意見には使わない。", "expR": "まちまち＝それぞれ{違|ちが}っていてそろわないこと。{前|まえ}に{選|えら}んだ「ありきたり」は“{平凡|へいぼん}でよくある”で、「まとまらない」{理由|りゆう}にならない。「まばら」は{人|ひと}や{物|もの}が{少|すく}なく{散|ち}らばる{様子|ようす}で、{意見|いけん}には{使|つか}わない。", "enx": "まちまち means opinions were all different, which is why they couldn't agree. ありきたり means ordinary and doesn't explain the deadlock. まばら means sparse and isn't used for opinions, and ひたむき means earnest. Hook: 意見がまちまち = opinions vary.",
       "en": "Opinions varied, so they couldn't agree on one."
     },
     {
@@ -325,7 +325,7 @@
         "スペック"
       ],
       "answer": 1,
-      "exp": "キャパシティ＝収容できる人数・容量。前に選んだ「ポテンシャル」は“潜在的な能力”で、人数には使わない。「ボリューム」は量や音量。", "expR": "キャパシティ＝{収容|しゅうよう}できる{人数|にんずう}・{容量|ようりょう}。{前|まえ}に{選|えら}んだ「ポテンシャル」は“{潜在|せんざい}{的|てき}な{能力|のうりょく}”で、{人数|にんずう}には{使|つか}わない。「ボリューム」は{量|りょう}や{音量|おんりょう}。",
+      "exp": "キャパシティ＝収容できる人数・容量。前に選んだ「ポテンシャル」は“潜在的な能力”で、人数には使わない。「ボリューム」は量や音量。", "expR": "キャパシティ＝{収容|しゅうよう}できる{人数|にんずう}・{容量|ようりょう}。{前|まえ}に{選|えら}んだ「ポテンシャル」は“{潜在|せんざい}{的|てき}な{能力|のうりょく}”で、{人数|にんずう}には{使|つか}わない。「ボリューム」は{量|りょう}や{音量|おんりょう}。", "enx": "キャパシティ means how many people a place can hold, here 500. ポテンシャル is potential ability, not a headcount. ボリューム is amount or volume, and スペック is specifications. Hook: キャパが足りない = not enough room.",
       "en": "The hall only holds 500 people, so we can't invite everyone."
     },
     {
@@ -343,7 +343,7 @@
         "ろくに"
       ],
       "answer": 2,
-      "exp": "いっそ＝中途半端にするより、思い切って。前に選んだ「ろくに」は「ろくに〜ない」と否定で使う語。「せめて」は“最低限”で文意に合わない。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}にするより、{思|おも}い{切|き}って。{前|まえ}に{選|えら}んだ「ろくに」は「ろくに〜ない」と{否定|ひてい}で{使|つか}う{語|かたり}。「せめて」は“{最低限|さいていげん}”で{文意|ぶんい}に{合|あ}わない。",
+      "exp": "いっそ＝中途半端にするより、思い切って。前に選んだ「ろくに」は「ろくに〜ない」と否定で使う語。「せめて」は“最低限”で文意に合わない。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}にするより、{思|おも}い{切|き}って。{前|まえ}に{選|えら}んだ「ろくに」は「ろくに〜ない」と{否定|ひてい}で{使|つか}う{語|かたり}。「せめて」は“{最低限|さいていげん}”で{文意|ぶんい}に{合|あ}わない。", "enx": "いっそ means 'rather than a half-measure, just go all the way', so 'it's cheaper to just buy new' fits. ろくに needs a negative after it, せめて means 'at least', and まして means 'let alone'. Hook: いっそ新しいのを = might as well get a new one.",
       "en": "If repairs cost this much, it's cheaper to just buy a new one."
     },
     {
@@ -361,7 +361,7 @@
         "進んで"
       ],
       "answer": 0,
-      "exp": "しぶしぶ＝気が進まないが仕方なく（＝いやいや）。前に選んだ「急いで」は速さを表すだけで、気持ちを表さない。「進んで」は正反対。", "expR": "しぶしぶ＝{気|き}が{進|すす}まないが{仕方|しかた}なく（＝いやいや）。{前|まえ}に{選|えら}んだ「{急|いそ}いで」は{速|はや}さを{表|あらわ}すだけで、{気持|きも}ちを{表|あらわ}さない。「{進|すす}んで」は{正|せい}{反対|はんたい}。",
+      "exp": "しぶしぶ＝気が進まないが仕方なく（＝いやいや）。前に選んだ「急いで」は速さを表すだけで、気持ちを表さない。「進んで」は正反対。", "expR": "しぶしぶ＝{気|き}が{進|すす}まないが{仕方|しかた}なく（＝いやいや）。{前|まえ}に{選|えら}んだ「{急|いそ}いで」は{速|はや}さを{表|あらわ}すだけで、{気持|きも}ちを{表|あらわ}さない。「{進|すす}んで」は{正|せい}{反対|はんたい}。", "enx": "しぶしぶ means doing something unwillingly, so いやいや (reluctantly) is the paraphrase. 急いで only shows speed. 進んで (willingly) is the opposite, and 黙って means silently. Hook: しぶしぶ = with a bitter face.",
       "en": "Told by Mom, my brother reluctantly started tidying his room."
     },
     {
@@ -379,7 +379,7 @@
         "ところどころに少しだけ"
       ],
       "answer": 3,
-      "exp": "まばら＝数が少なく、ぽつりぽつりと散らばっている様子。“それぞれ違う”は「まちまち」の意味なので混同しないこと。", "expR": "まばら＝{数|かず}が{少|すく}なく、ぽつりぽつりと{散|ち}らばっている{様子|ようす}。“それぞれ{違|ちが}う”は「まちまち」の{意味|いみ}なので{混同|こんどう}しないこと。",
+      "exp": "まばら＝数が少なく、ぽつりぽつりと散らばっている様子。“それぞれ違う”は「まちまち」の意味なので混同しないこと。", "expR": "まばら＝{数|かず}が{少|すく}なく、ぽつりぽつりと{散|ち}らばっている{様子|ようす}。“それぞれ{違|ちが}う”は「まちまち」の{意味|いみ}なので{混同|こんどう}しないこと。", "enx": "まばら means few and scattered, here and there, so ところどころに少しだけ fits. 'Each a different color' is the meaning of まちまち, a common mix-up. 'Packed tightly' is the opposite. Hook: まばら = sparse; まちまち = varied.",
       "en": "In the remote mountain hamlet, houses stood only here and there."
     },
     {
@@ -397,7 +397,7 @@
         "を限りに"
       ],
       "answer": 3,
-      "exp": "〜を限りに＝その時を最後に終える。「幕を閉じる」と合う。前に選んだ「を皮切りに」は“〜を始まりとして”で意味が逆。", "expR": "〜を{限|かぎ}りに＝その{時|とき}を{最後|さいご}に{終|お}える。「{幕|まく}を{閉|と}じる」と{合|あ}う。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は“〜を{始|はじ}まりとして”で{意味|いみ}が{逆|ぎゃく}。",
+      "exp": "〜を限りに＝その時を最後に終える。「幕を閉じる」と合う。前に選んだ「を皮切りに」は“〜を始まりとして”で意味が逆。", "expR": "〜を{限|かぎ}りに＝その{時|とき}を{最後|さいご}に{終|お}える。「{幕|まく}を{閉|と}じる」と{合|あ}う。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は“〜を{始|はじ}まりとして”で{意味|いみ}が{逆|ぎゃく}。", "enx": "〜を限りに means 'with ~ as the last', ending something long continued, which fits 幕を閉じる. を皮切りに means starting with, the opposite. を踏まえて means 'based on', and をめぐって means 'concerning'. Hook: 今年を限りに = this year is the last.",
       "en": "The long-loved shopping street summer festival will end with this year's."
     },
     {
@@ -415,7 +415,7 @@
         "ものの"
       ],
       "answer": 0,
-      "exp": "〜がてら＝〜のついでに、別のこともする。前に選んだ「かたわら」は「仕事のかたわら」のように長く続く本業と並行する活動に使い、「名詞＋の」が必要。", "expR": "〜がてら＝〜のついでに、{別|べつ}のこともする。{前|まえ}に{選|えら}んだ「かたわら」は「{仕事|しごと}のかたわら」のように{長|なが}く{続|つづ}く{本業|ほんぎょう}と{並行|へいこう}する{活動|かつどう}に{使|つか}い、「{名詞|めいし}＋の」が{必要|ひつよう}。",
+      "exp": "〜がてら＝〜のついでに、別のこともする。前に選んだ「かたわら」は「仕事のかたわら」のように長く続く本業と並行する活動に使い、「名詞＋の」が必要。", "expR": "〜がてら＝〜のついでに、{別|べつ}のこともする。{前|まえ}に{選|えら}んだ「かたわら」は「{仕事|しごと}のかたわら」のように{長|なが}く{続|つづ}く{本業|ほんぎょう}と{並行|へいこう}する{活動|かつどう}に{使|つか}い、「{名詞|めいし}＋の」が{必要|ひつよう}。", "enx": "〜がてら means doing something else on the same outing, like a stroll that includes the bakery. かたわら is for long-running side activities (仕事のかたわら) and needs の. なりに means 'in one's own way', and ものの means 'although'. Hook: 散歩がてら = while out walking.",
       "en": "The weather was nice, so I walked to the nearby bakery as part of a stroll."
     },
     {
@@ -433,7 +433,7 @@
         "っぽい"
       ],
       "answer": 0,
-      "exp": "〜まみれ＝汚れたものが全体にたくさんついている。前に選んだ「ぐるみ」は「家族ぐるみ」のように“全部いっしょに”の意味。「ずくめ」は「黒ずくめ」のように“全部それ”。", "expR": "〜まみれ＝{汚|よご}れたものが{全体|ぜんたい}にたくさんついている。{前|まえ}に{選|えら}んだ「ぐるみ」は「{家族|かぞく}ぐるみ」のように“{全部|ぜんぶ}いっしょに”の{意味|いみ}。「ずくめ」は「{黒|くろ}ずくめ」のように“{全部|ぜんぶ}それ”。",
+      "exp": "〜まみれ＝汚れたものが全体にたくさんついている。前に選んだ「ぐるみ」は「家族ぐるみ」のように“全部いっしょに”の意味。「ずくめ」は「黒ずくめ」のように“全部それ”。", "expR": "〜まみれ＝{汚|よご}れたものが{全体|ぜんたい}にたくさんついている。{前|まえ}に{選|えら}んだ「ぐるみ」は「{家族|かぞく}ぐるみ」のように“{全部|ぜんぶ}いっしょに”の{意味|いみ}。「ずくめ」は「{黒|くろ}ずくめ」のように“{全部|ぜんぶ}それ”。", "enx": "〜まみれ means covered all over in dirt, so ほこりまみれ (covered in dust) fits. ぐるみ means 'everyone together', ずくめ means 'all ~' (黒ずくめ), and っぽい means '-ish'. Hook: ほこりまみれ, 泥まみれ, 汗まみれ.",
       "en": "A dust-covered old album turned up at the back of the storeroom."
     },
     {
@@ -451,7 +451,7 @@
         "をふまえて"
       ],
       "answer": 3,
-      "exp": "〜をふまえて＝〜を判断の土台にして。「をよそに」は“〜を気にせず無視して”で、意見を反映して修正する文脈と合わない。", "expR": "〜をふまえて＝〜を{判断|はんだん}の{土台|どだい}にして。「をよそに」は“〜を{気|き}にせず{無視|むし}して”で、{意見|いけん}を{反映|はんえい}して{修正|しゅうせい}する{文脈|ぶんみゃく}と{合|あ}わない。",
+      "exp": "〜をふまえて＝〜を判断の土台にして。「をよそに」は“〜を気にせず無視して”で、意見を反映して修正する文脈と合わない。", "expR": "〜をふまえて＝〜を{判断|はんだん}の{土台|どだい}にして。「をよそに」は“〜を{気|き}にせず{無視|むし}して”で、{意見|いけん}を{反映|はんえい}して{修正|しゅうせい}する{文脈|ぶんみゃく}と{合|あ}わない。", "enx": "〜をふまえて means 'taking ~ as the basis', so revising the plan based on opinions from the last meeting fits. をよそに means ignoring, the opposite. を限りに means ending with, and をものともせず means defying. Hook: 踏まえる = stand firmly on.",
       "en": "We revised the proposal based on the opinions raised at the last meeting."
     },
     {
@@ -469,7 +469,7 @@
         "ばこそ"
       ],
       "answer": 1,
-      "exp": "〜とはいえ＝〜けれども（実際は違う）。「からには」は“〜以上は当然”で、後ろに義務や決意が来るので合わない。", "expR": "〜とはいえ＝〜けれども（{実際|じっさい}は{違|ちが}う）。「からには」は“〜{以上|いじょう}は{当然|とうぜん}”で、{後|うし}ろに{義務|ぎむ}や{決意|けつい}が{来|く}るので{合|あ}わない。",
+      "exp": "〜とはいえ＝〜けれども（実際は違う）。「からには」は“〜以上は当然”で、後ろに義務や決意が来るので合わない。", "expR": "〜とはいえ＝〜けれども（{実際|じっさい}は{違|ちが}う）。「からには」は“〜{以上|いじょう}は{当然|とうぜん}”で、{後|うし}ろに{義務|ぎむ}や{決意|けつい}が{来|く}るので{合|あ}わない。", "enx": "〜とはいえ means 'although ~, in reality', so 'it's spring on the calendar, but it's still cold' fits. からには means 'since ~, one must', followed by a duty or resolve. あまり means 'so much ~ that', and ばこそ means 'precisely because'. Hook: とはいえ = that said.",
       "en": "It may be spring by the calendar, but mornings and evenings are still cold."
     },
     {
@@ -487,7 +487,7 @@
         "に先駆けて"
       ],
       "answer": 0,
-      "exp": "〜にとどまらず＝その範囲だけで終わらず、さらに広がる。「国内→アジア各地」と範囲が広がっている。「に先駆けて」は“〜より先に”で、広がりを表さない。", "expR": "〜にとどまらず＝その{範囲|はんい}だけで{終|お}わらず、さらに{広|ひろ}がる。「{国内|こくない}→アジア{各地|かくち}」と{範囲|はんい}が{広|ひろ}がっている。「に{先駆|さきが}けて」は“〜より{先|さき}に”で、{広|ひろ}がりを{表|あらわ}さない。",
+      "exp": "〜にとどまらず＝その範囲だけで終わらず、さらに広がる。「国内→アジア各地」と範囲が広がっている。「に先駆けて」は“〜より先に”で、広がりを表さない。", "expR": "〜にとどまらず＝その{範囲|はんい}だけで{終|お}わらず、さらに{広|ひろ}がる。「{国内|こくない}→アジア{各地|かくち}」と{範囲|はんい}が{広|ひろ}がっている。「に{先駆|さきが}けて」は“〜より{先|さき}に”で、{広|ひろ}がりを{表|あらわ}さない。", "enx": "〜にとどまらず means 'not stopping at ~, spreading further', so popularity moved beyond Japan to all of Asia. に先駆けて means 'ahead of', which doesn't express spreading. を機に means 'taking the opportunity of', and いかんで means 'depending on'. Hook: とどまる = stay; にとどまらず = doesn't stay there.",
       "en": "The singer's popularity has spread beyond Japan across Asia."
     },
     {
@@ -505,7 +505,7 @@
         "いかんで"
       ],
       "answer": 2,
-      "exp": "〜いかんにかかわらず＝〜がどうであっても関係なく。「いかんで」は“〜によって（結果が変わる）”で、“受け付けない”という一律の規則と合わない。", "expR": "〜いかんにかかわらず＝〜がどうであっても{関係|かんけい}なく。「いかんで」は“〜によって（{結果|けっか}が{変|か}わる）”で、“{受|う}け{付|つ}けない”という{一律|いちりつ}の{規則|きそく}と{合|あ}わない。",
+      "exp": "〜いかんにかかわらず＝〜がどうであっても関係なく。「いかんで」は“〜によって（結果が変わる）”で、“受け付けない”という一律の規則と合わない。", "expR": "〜いかんにかかわらず＝〜がどうであっても{関係|かんけい}なく。「いかんで」は“〜によって（{結果|けっか}が{変|か}わる）”で、“{受|う}け{付|つ}けない”という{一律|いちりつ}の{規則|きそく}と{合|あ}わない。", "enx": "〜いかんにかかわらず means 'regardless of what ~ is', so 'no late reports accepted, whatever the reason' fits a blanket rule. いかんで means 'depending on ~', which would make the outcome vary. にとどまらず means 'not limited to', and に先駆けて means 'ahead of'. Hook: かかわらず = not related to.",
       "en": "Regardless of the reason, late reports will not be accepted."
     },
     {
@@ -523,7 +523,7 @@
         "を機に"
       ],
       "answer": 2,
-      "exp": "〜に先駆けて＝〜より先に。「先行上映」と合う。「を機に」は“〜をきっかけに”で、公開の後に何かを始める意味になり「先行」と矛盾する。", "expR": "〜に{先駆|さきが}けて＝〜より{先|さき}に。「{先行|せんこう}{上映|じょうえい}」と{合|あ}う。「を{機|き}に」は“〜をきっかけに”で、{公開|こうかい}の{後|のち}に{何|なに}かを{始|はじ}める{意味|いみ}になり「{先行|せんこう}」と{矛盾|むじゅん}する。",
+      "exp": "〜に先駆けて＝〜より先に。「先行上映」と合う。「を機に」は“〜をきっかけに”で、公開の後に何かを始める意味になり「先行」と矛盾する。", "expR": "〜に{先駆|さきが}けて＝〜より{先|さき}に。「{先行|せんこう}{上映|じょうえい}」と{合|あ}う。「を{機|き}に」は“〜をきっかけに”で、{公開|こうかい}の{後|のち}に{何|なに}かを{始|はじ}める{意味|いみ}になり「{先行|せんこう}」と{矛盾|むじゅん}する。", "enx": "〜に先駆けて means 'ahead of ~', which matches 先行上映 (advance screening) before the nationwide release. を機に means 'taking ~ as the trigger to start something', which would put it after the release. かと思うと means 'no sooner than', and にとどまらず means 'not stopping at'. Hook: 先駆け = the first to ride ahead.",
       "en": "Ahead of the nationwide release, the new film will preview at three Tokyo cinemas."
     },
     {
@@ -541,7 +541,7 @@
         "に先駆けて"
       ],
       "answer": 1,
-      "exp": "〜を機に＝〜をきっかけにして、新しいことを始める。「に先駆けて」は“退職より先に”となり、「退職を機に始めた」という流れに合わない。", "expR": "〜を{機|き}に＝〜をきっかけにして、{新|あたら}しいことを{始|はじ}める。「に{先駆|さきが}けて」は“{退職|たいしょく}より{先|さき}に”となり、「{退職|たいしょく}を{機|き}に{始|はじ}めた」という{流|なが}れに{合|あ}わない。",
+      "exp": "〜を機に＝〜をきっかけにして、新しいことを始める。「に先駆けて」は“退職より先に”となり、「退職を機に始めた」という流れに合わない。", "expR": "〜を{機|き}に＝〜をきっかけにして、{新|あたら}しいことを{始|はじ}める。「に{先駆|さきが}けて」は“{退職|たいしょく}より{先|さき}に”となり、「{退職|たいしょく}を{機|き}に{始|はじ}めた」という{流|なが}れに{合|あ}わない。", "enx": "〜を機に means 'taking ~ as the chance to start something new': upon retiring, he started country life. に先駆けて would mean 'before retiring', which doesn't fit the flow. いかんにかかわらず means 'regardless of', and にとどまらず means 'not limited to'. Hook: 機 = opportunity (機会).",
       "en": "My father started his long-awaited country life upon retiring."
     },
     {
@@ -559,7 +559,7 @@
         "ばこそ"
       ],
       "answer": 2,
-      "exp": "〜かと思うと＝〜したと思ったら、すぐに次のことが起きる。「どころか」は“〜ではなく、むしろ逆に”で、前後が逆の内容の時に使う。", "expR": "〜かと{思|おも}うと＝〜したと{思|おも}ったら、すぐに{次|つぎ}のことが{起|お}きる。「どころか」は“〜ではなく、むしろ{逆|ぎゃく}に”で、{前後|ぜんご}が{逆|ぎゃく}の{内容|ないよう}の{時|とき}に{使|つか}う。",
+      "exp": "〜かと思うと＝〜したと思ったら、すぐに次のことが起きる。「どころか」は“〜ではなく、むしろ逆に”で、前後が逆の内容の時に使う。", "expR": "〜かと{思|おも}うと＝〜したと{思|おも}ったら、すぐに{次|つぎ}のことが{起|お}きる。「どころか」は“〜ではなく、むしろ{逆|ぎゃく}に”で、{前後|ぜんご}が{逆|ぎゃく}の{内容|ないよう}の{時|とき}に{使|つか}う。", "enx": "〜かと思うと means 'just when I thought ~, the next thing happened right away': the sky darkened and then heavy rain began. どころか means 'far from ~, the opposite', used when the two parts contrast. を機に means 'taking the chance of', and ばこそ means 'precisely because'. Hook: かと思うと = no sooner than.",
       "en": "No sooner had the sky darkened than heavy rain began."
     },
     {
@@ -583,7 +583,7 @@
         3
       ],
       "answer": 2,
-      "exp": "正しい順：さっきまで／泣いていた／か／と思うと。★（3番目）は「か」。「〜たかと思うと」で“〜したと思ったらすぐに”。", "expR": "{正|ただ}しい{順|じゅん}：さっきまで／{泣|な}いていた／か／と{思|おも}うと。★（3{番目|ばんめ}）は「か」。「〜たかと{思|おも}うと」で“〜したと{思|おも}ったらすぐに”。",
+      "exp": "正しい順：さっきまで／泣いていた／か／と思うと。★（3番目）は「か」。「〜たかと思うと」で“〜したと思ったらすぐに”。", "expR": "{正|ただ}しい{順|じゅん}：さっきまで／{泣|な}いていた／か／と{思|おも}うと。★（3{番目|ばんめ}）は「か」。「〜たかと{思|おも}うと」で“〜したと{思|おも}ったらすぐに”。", "enx": "The order is さっきまで / 泣いていた / か / と思うと, so the starred third slot is か. 〜たかと思うと means 'just as ~ happened, immediately...'. Tip: か and と思うと always go together in that order, after a past-tense verb.",
       "en": "My kid was crying a moment ago, and now they're already laughing."
     },
     {
@@ -601,7 +601,7 @@
         "かそう"
       ],
       "answer": 1,
-      "exp": "過疎＝かそ（人口が少なくなりすぎること）。「疎」は「疎遠（そえん）」の「そ」。", "expR": "{過疎|かそ}＝かそ（{人口|じんこう}が{少|すく}なくなりすぎること）。「{疎|うと}」は「{疎遠|そえん}（そえん）」の「そ」。",
+      "exp": "過疎＝かそ（人口が少なくなりすぎること）。「疎」は「疎遠（そえん）」の「そ」。", "expR": "{過疎|かそ}＝かそ（{人口|じんこう}が{少|すく}なくなりすぎること）。「{疎|うと}」は「{疎遠|そえん}（そえん）」の「そ」。", "enx": "過疎 is read かそ: excessive depopulation, as in rural villages losing young people. 疎 is the そ of 疎遠 (そえん). がそ voices it wrongly, and かそう stretches it. Hook: 過疎 (too sparse) vs 過密 (かみつ, too dense).",
       "en": "With young people leaving, the village is becoming depopulated."
     },
     {
@@ -619,7 +619,7 @@
         "温床"
       ],
       "answer": 2,
-      "exp": "歯止めをかける＝悪い流れを止める。「拍車をかける」も同じ形だが“いっそう速める”という逆の意味で、政府の支援策の目的に合わない。", "expR": "{歯止|はど}めをかける＝{悪|わる}い{流|なが}れを{止|と}める。「{拍車|はくしゃ}をかける」も{同|おな}じ{形|かたち}だが“いっそう{速|はや}める”という{逆|ぎゃく}の{意味|いみ}で、{政府|せいふ}の{支援|しえん}{策|さく}の{目的|もくてき}に{合|あ}わない。",
+      "exp": "歯止めをかける＝悪い流れを止める。「拍車をかける」も同じ形だが“いっそう速める”という逆の意味で、政府の支援策の目的に合わない。", "expR": "{歯止|はど}めをかける＝{悪|わる}い{流|なが}れを{止|と}める。「{拍車|はくしゃ}をかける」も{同|おな}じ{形|かたち}だが“いっそう{速|はや}める”という{逆|ぎゃく}の{意味|いみ}で、{政府|せいふ}の{支援|しえん}{策|さく}の{目的|もくてき}に{合|あ}わない。", "enx": "歯止めをかける means to put the brakes on a bad trend, which fits the government's goal of stopping the falling birthrate. 拍車をかける uses the same shape but means to speed up even more, the opposite. 横行 means rampant, and 温床 means hotbed. Hook: 歯止め = a wheel stopper.",
       "en": "To halt the falling birthrate, the government announced new childcare support."
     },
     {
@@ -637,7 +637,7 @@
         "浮き彫り"
       ],
       "answer": 3,
-      "exp": "浮き彫りになる＝問題がはっきり見えるようになる。「しわ寄せ」は「しわ寄せが来る」の形で、“不備が〜になった”とは言わない。", "expR": "{浮|う}き{彫|ぼ}りになる＝{問題|もんだい}がはっきり{見|み}えるようになる。「しわ{寄|よ}せ」は「しわ{寄|よ}せが{来|く}る」の{形|かたち}で、“{不備|ふび}が〜になった”とは{言|い}わない。",
+      "exp": "浮き彫りになる＝問題がはっきり見えるようになる。「しわ寄せ」は「しわ寄せが来る」の形で、“不備が〜になった”とは言わない。", "expR": "{浮|う}き{彫|ぼ}りになる＝{問題|もんだい}がはっきり{見|み}えるようになる。「しわ{寄|よ}せ」は「しわ{寄|よ}せが{来|く}る」の{形|かたち}で、“{不備|ふび}が〜になった”とは{言|い}わない。", "enx": "浮き彫りになる means a problem becomes clearly visible, so the disaster exposed the flaws. しわ寄せ is used as しわ寄せが来る (the burden is pushed onto someone), not 'flaws became しわ寄せ'. 温床 means hotbed, and 歯止め means brake. Hook: 浮き彫り = relief carving; the problem stands out.",
       "en": "The disaster exposed the flaws in the local disaster-prevention system."
     },
     {
@@ -655,7 +655,7 @@
         "厳しく取り締まられている"
       ],
       "answer": 2,
-      "exp": "横行＝悪いことが、あちこちで盛んに行われていること。「一部で問題になり始めている」では、広がりの大きさが表せない。", "expR": "{横行|おうこう}＝{悪|わる}いことが、あちこちで{盛|さか}んに{行|おこな}われていること。「{一部|いちぶ}で{問題|もんだい}になり{始|はじ}めている」では、{広|ひろ}がりの{大|おお}きさが{表|あらわ}せない。",
+      "exp": "横行＝悪いことが、あちこちで盛んに行われていること。「一部で問題になり始めている」では、広がりの大きさが表せない。", "expR": "{横行|おうこう}＝{悪|わる}いことが、あちこちで{盛|さか}んに{行|おこな}われていること。「{一部|いちぶ}で{問題|もんだい}になり{始|はじ}めている」では、{広|ひろ}がりの{大|おお}きさが{表|あらわ}せない。", "enx": "横行 (おうこう) means something bad is happening widely and openly everywhere, so 'actively carried out all over' fits. 'Starting to be a problem in some places' is too small for 横行. 'Gradually decreasing' and 'strictly cracked down on' are opposites. Hook: 横 = sideways; it spreads across everywhere.",
       "en": "Scams targeting the elderly are rampant in this area."
     },
     {
@@ -673,7 +673,7 @@
         "古い家具を根絶して、部屋を広くした。"
       ],
       "answer": 1,
-      "exp": "根絶＝悪いものを根本からなくすこと。髪は「切る」、計画は「中止する」、家具は「処分する」が自然。", "expR": "{根絶|こんぜつ}＝{悪|わる}いものを{根本|こんぽん}からなくすこと。{髪|かみ}は「{切|き}る」、{計画|けいかく}は「{中止|ちゅうし}する」、{家具|かぐ}は「{処分|しょぶん}する」が{自然|しぜん}。",
+      "exp": "根絶＝悪いものを根本からなくすこと。髪は「切る」、計画は「中止する」、家具は「処分する」が自然。", "expR": "{根絶|こんぜつ}＝{悪|わる}いものを{根本|こんぽん}からなくすこと。{髪|かみ}は「{切|き}る」、{計画|けいかく}は「{中止|ちゅうし}する」、{家具|かぐ}は「{処分|しょぶん}する」が{自然|しぜん}。", "enx": "根絶 (こんぜつ) means wiping out something bad from its roots, so いじめを根絶する (choice 2) is right. Hair should be 切る (1), a plan 中止する (3), and furniture 処分する (4). Hook: 根 root + 絶 cut off = eradicate.",
       "en": "Eradicating bullying requires schools and families to work together."
     },
     {
@@ -692,7 +692,7 @@
         "自立した人は、困ったときでも人に頼らないものだ。"
       ],
       "answer": 1,
-      "exp": "最後の文で、本当に自立している人とは「頼れる相手を何人も持ち、必要なときにためらわずに頼れる人」だと述べている。", "expR": "{最後|さいご}の{文|ぶん}で、{本当|ほんとう}に{自立|じりつ}している{人|ひと}とは「{頼|たよ}れる{相手|あいて}を{何|なん}{人|にん}も{持|も}ち、{必要|ひつよう}なときにためらわずに{頼|たよ}れる{人|ひと}」だと{述|の}べている。",
+      "exp": "最後の文で、本当に自立している人とは「頼れる相手を何人も持ち、必要なときにためらわずに頼れる人」だと述べている。", "expR": "{最後|さいご}の{文|ぶん}で、{本当|ほんとう}に{自立|じりつ}している{人|ひと}とは「{頼|たよ}れる{相手|あいて}を{何|なん}{人|にん}も{持|も}ち、{必要|ひつよう}なときにためらわずに{頼|たよ}れる{人|ひと}」だと{述|の}べている。", "enx": "The final sentence says a truly independent person has many people to rely on and can lean on them without hesitation when needed. That's choice 2. Choices 1, 3 and 4 all equate independence with never relying on others, which the writer rejects. Hook: 頼れることこそ自立.",
       "en": "Real independence = having people to lean on and leaning when needed.",
       "passage": "rd-s35",
       "evidence": {
@@ -720,7 +720,7 @@
         "警告札が付いてから2週間以内に、自転車を処分する。"
       ],
       "answer": 2,
-      "exp": "「12月1日（火）〜12月10日（木）に、管理室で配布する登録シールを、ご自分の自転車に貼ってください」とある。", "expR": "「12{月|つき}1{日|にち}（{火|ひ}）〜12{月|つき}10{日|にち}（{木|き}）に、{管理|かんり}{室|しつ}で{配布|はいふ}する{登録|とうろく}シールを、ご{自分|じぶん}の{自転車|じてんしゃ}に{貼|は}ってください」とある。",
+      "exp": "「12月1日（火）〜12月10日（木）に、管理室で配布する登録シールを、ご自分の自転車に貼ってください」とある。", "expR": "「12{月|つき}1{日|にち}（{火|ひ}）〜12{月|つき}10{日|にち}（{木|き}）に、{管理|かんり}{室|しつ}で{配布|はいふ}する{登録|とうろく}シールを、ご{自分|じぶん}の{自転車|じてんしゃ}に{貼|は}ってください」とある。", "enx": "The notice says to put the registration sticker, handed out at the management office Dec 1 to 10, on your bike. That's choice 3. Warning tags (1, 4) apply to unregistered bikes after the deadline, and reporting unused bikes (2) isn't the required action. Tip: ご自分の自転車に貼ってください is the instruction.",
       "en": "Pick up a sticker at the office and put it on your bike by Dec 10.",
       "passage": "rd-s36",
       "evidence": {
@@ -748,7 +748,7 @@
         "質問がないと、相手がどこでつまずいているのかわからず、問題が起きてから気づくことになるから"
       ],
       "answer": 3,
-      "exp": "「黙っていられると、理解しているのかどうかさえ判断できず、問題が起きてから初めて気づくことになる」とある。", "expR": "「{黙|だま}っていられると、{理解|りかい}しているのかどうかさえ{判断|はんだん}できず、{問題|もんだい}が{起|お}きてから{初|はじ}めて{気|き}づくことになる」とある。",
+      "exp": "「黙っていられると、理解しているのかどうかさえ判断できず、問題が起きてから初めて気づくことになる」とある。", "expR": "「{黙|だま}っていられると、{理解|りかい}しているのかどうかさえ{判断|はんだん}できず、{問題|もんだい}が{起|お}きてから{初|はじ}めて{気|き}づくことになる」とある。", "enx": "The text says when a newcomer stays silent, you can't even tell whether they understand, and you notice only after trouble happens. That's choice 4. More work for the senior (1) and lack of motivation (3) aren't the reason given. Tip: the next sentence explains the quoted claim.",
       "en": "Without questions, you can't see where they're stuck until trouble hits.",
       "passage": "rd-m23",
       "evidence": {
@@ -776,7 +776,7 @@
         "後輩の間違いを毎日確認して、注意するため"
       ],
       "answer": 1,
-      "exp": "先輩に声をかけるのは「誰にとっても勇気がいる」ので、「今日わからなかったことはあった？」と「こちらから聞く」ことにした、とある。", "expR": "{先輩|せんぱい}に{声|こえ}をかけるのは「{誰|だれ}にとっても{勇気|ゆうき}がいる」ので、「{今日|きょう}わからなかったことはあった？」と「こちらから{聞|き}く」ことにした、とある。",
+      "exp": "先輩に声をかけるのは「誰にとっても勇気がいる」ので、「今日わからなかったことはあった？」と「こちらから聞く」ことにした、とある。", "expR": "{先輩|せんぱい}に{声|こえ}をかけるのは「{誰|だれ}にとっても{勇気|ゆうき}がいる」ので、「{今日|きょう}わからなかったことはあった？」と「こちらから{聞|き}く」ことにした、とある。", "enx": "The writer says speaking up to a senior takes courage for anyone, so they decided to ask juniors themselves, 'was there anything you didn't understand today?'. That's choice 2. Reporting to a boss (1) or checking mistakes (4) isn't the purpose. Hook: こちらから聞く = I ask first.",
       "en": "To draw out questions from juniors who hesitate to ask.",
       "passage": "rd-m23",
       "evidence": {
@@ -804,7 +804,7 @@
         "質問できないのは本人の性格の問題なので、本人が努力するしかない。"
       ],
       "answer": 2,
-      "exp": "最後の段落で「わからないと言える職場こそが、結局は人を早く育てるのだと思う」と結んでいる。", "expR": "{最後|さいご}の{段落|だんらく}で「わからないと{言|い}える{職場|しょくば}こそが、{結局|けっきょく}は{人|ひと}を{早|はや}く{育|そだ}てるのだと{思|おも}う」と{結|むす}んでいる。",
+      "exp": "最後の段落で「わからないと言える職場こそが、結局は人を早く育てるのだと思う」と結んでいる。", "expR": "{最後|さいご}の{段落|だんらく}で「わからないと{言|い}える{職場|しょくば}こそが、{結局|けっきょく}は{人|ひと}を{早|はや}く{育|そだ}てるのだと{思|おも}う」と{結|むす}んでいる。", "enx": "The last paragraph says a workplace where people can say 'I don't understand' is what ultimately grows people fastest. That's choice 3. Choice 4 blames personality, and choices 1 and 2 put the burden on newcomers, which the writer argues against. Tip: 〜こそが、結局は is the conclusion.",
       "en": "A workplace where people can say \"I don't know\" grows people faster.",
       "passage": "rd-m23",
       "evidence": {
@@ -832,7 +832,7 @@
         "移住者が増えすぎると、地元の人との間に摩擦が生まれるから"
       ],
       "answer": 1,
-      "exp": "直前に「限られた移住者を自治体どうしが奪い合っても、国全体として人が増えるわけではない」とある。", "expR": "{直前|ちょくぜん}に「{限|かぎ}られた{移住|いじゅう}{者|しゃ}を{自治体|じちたい}どうしが{奪|うば}い{合|あ}っても、{国|くに}{全体|ぜんたい}として{人|ひと}が{増|ふ}えるわけではない」とある。",
+      "exp": "直前に「限られた移住者を自治体どうしが奪い合っても、国全体として人が増えるわけではない」とある。", "expR": "{直前|ちょくぜん}に「{限|かぎ}られた{移住|いじゅう}{者|しゃ}を{自治体|じちたい}どうしが{奪|うば}い{合|あ}っても、{国|くに}{全体|ぜんたい}として{人|ひと}が{増|ふ}えるわけではない」とある。", "enx": "Right before, the text says that even if municipalities fight over a limited number of movers, the national population doesn't grow. That's choice 2. Running out of money (1), movers getting bored (3), and friction with locals (4) aren't the reason. Tip: 奪い合っても…わけではない = zero-sum.",
       "en": "Fighting over a shrinking pool of movers doesn't grow the total.",
       "passage": "rd-l07",
       "evidence": {
@@ -860,7 +860,7 @@
         "町に移住して、空き家で店を開いた人"
       ],
       "answer": 2,
-      "exp": "関係人口は「その土地に住んではいないが」「継続的に地域とかかわる人々」で、観光客とも住民とも違う「第三の人々」だと説明されている。", "expR": "{関係|かんけい}{人口|じんこう}は「その{土地|とち}に{住|す}んではいないが」「{継続|けいぞく}{的|てき}に{地域|ちいき}とかかわる{人々|ひとびと}」で、{観光|かんこう}{客|きゃく}とも{住民|じゅうみん}とも{違|ちが}う「{第|だい}{三|さん}の{人々|ひとびと}」だと{説明|せつめい}されている。",
+      "exp": "関係人口は「その土地に住んではいないが」「継続的に地域とかかわる人々」で、観光客とも住民とも違う「第三の人々」だと説明されている。", "expR": "{関係|かんけい}{人口|じんこう}は「その{土地|とち}に{住|す}んではいないが」「{継続|けいぞく}{的|てき}に{地域|ちいき}とかかわる{人々|ひとびと}」で、{観光|かんこう}{客|きゃく}とも{住民|じゅうみん}とも{違|ちが}う「{第|だい}{三|さん}の{人々|ひとびと}」だと{説明|せつめい}されている。", "enx": "関係人口 is defined as people who don't live there but keep engaging with the area continuously, a 'third group' distinct from tourists and residents. A weekend volunteer helping renovate empty houses (3) fits. A one-time tourist (1), a lifelong resident (2) and a mover (4) don't. Tip: 住んではいないが継続的に is the definition.",
       "en": "Someone who doesn't live there but keeps coming to help.",
       "passage": "rd-l07",
       "evidence": {
@@ -888,7 +888,7 @@
         "関係人口が増えると、かえって移住者が減ってしまうこと"
       ],
       "answer": 2,
-      "exp": "「その負担が一部の住民に集中すれば、やがて疲れ果ててしまうだろう」とあり、受け入れの仕組みづくりが欠かせないと述べている。", "expR": "「その{負担|ふたん}が{一部|いちぶ}の{住民|じゅうみん}に{集中|しゅうちゅう}すれば、やがて{疲|つか}れ{果|は}ててしまうだろう」とあり、{受|う}け{入|い}れの{仕組|しく}みづくりが{欠|か}かせないと{述|の}べている。",
+      "exp": "「その負担が一部の住民に集中すれば、やがて疲れ果ててしまうだろう」とあり、受け入れの仕組みづくりが欠かせないと述べている。", "expR": "「その{負担|ふたん}が{一部|いちぶ}の{住民|じゅうみん}に{集中|しゅうちゅう}すれば、やがて{疲|つか}れ{果|は}ててしまうだろう」とあり、{受|う}け{入|い}れの{仕組|しく}みづくりが{欠|か}かせないと{述|の}べている。", "enx": "The writer warns that if the hosting burden falls on a few residents, they'll eventually burn out, so a support system is essential. That's choice 3. Young people's lack of interest (1), conflict (2) and fewer movers (4) aren't mentioned as challenges. Hook: 負担が集中 = the load piles on a few.",
       "en": "The hosting burden can wear out a few locals.",
       "passage": "rd-l07",
       "evidence": {
@@ -916,7 +916,7 @@
         "都市の若者に、地方へ移住するよう強く働きかけること"
       ],
       "answer": 0,
-      "exp": "最終段落で「住んでいるかどうかで人を区切るのではなく、地域を思う人の輪を少しずつ広げていくこと」が「現実的な道」だと述べている。", "expR": "{最終|さいしゅう}{段落|だんらく}で「{住|す}んでいるかどうかで{人|ひと}を{区切|くぎ}るのではなく、{地域|ちいき}を{思|おも}う{人|ひと}の{輪|わ}を{少|すこ}しずつ{広|ひろ}げていくこと」が「{現実|げんじつ}{的|てき}な{道|みち}」だと{述|の}べている。",
+      "exp": "最終段落で「住んでいるかどうかで人を区切るのではなく、地域を思う人の輪を少しずつ広げていくこと」が「現実的な道」だと述べている。", "expR": "{最終|さいしゅう}{段落|だんらく}で「{住|す}んでいるかどうかで{人|ひと}を{区切|くぎ}るのではなく、{地域|ちいき}を{思|おも}う{人|ひと}の{輪|わ}を{少|すこ}しずつ{広|ひろ}げていくこと」が「{現実|げんじつ}{的|てき}な{道|みち}」だと{述|の}べている。", "enx": "The final paragraph says the realistic path is to stop dividing people by whether they live there and slowly widen the circle of people who care about the area. That's choice 1. Choice 3 is the competition the writer says has limits, and 2 and 4 aren't proposed. Hook: 人の輪を広げる = widen the circle.",
       "en": "Widen the circle of people who care, resident or not.",
       "passage": "rd-l07",
       "evidence": {
@@ -948,7 +948,7 @@
         "じゃあ、新しい車はいつ届くの？"
       ],
       "answer": 0,
-      "exp": "「〜を機に」＝引っ越しをきっかけに、車を手放す（売る）。車なしで暮らせる場所かと聞く返事が自然。新しい車の話は「手放す」と矛盾し、引っ越しをやめたとも言っていない。", "expR": "「〜を{機|き}に」＝{引|ひ}っ{越|こ}しをきっかけに、{車|くるま}を{手放|てばな}す（{売|う}る）。{車|くるま}なしで{暮|く}らせる{場所|ばしょ}かと{聞|き}く{返事|へんじ}が{自然|しぜん}。{新|あたら}しい{車|くるま}の{話|はなし}は「{手放|てばな}す」と{矛盾|むじゅん}し、{引|ひ}っ{越|こ}しをやめたとも{言|い}っていない。",
+      "exp": "「〜を機に」＝引っ越しをきっかけに、車を手放す（売る）。車なしで暮らせる場所かと聞く返事が自然。新しい車の話は「手放す」と矛盾し、引っ越しをやめたとも言っていない。", "expR": "「〜を{機|き}に」＝{引|ひ}っ{越|こ}しをきっかけに、{車|くるま}を{手放|てばな}す（{売|う}る）。{車|くるま}なしで{暮|く}らせる{場所|ばしょ}かと{聞|き}く{返事|へんじ}が{自然|しぜん}。{新|あたら}しい{車|くるま}の{話|はなし}は「{手放|てばな}す」と{矛盾|むじゅん}し、{引|ひ}っ{越|こ}しをやめたとも{言|い}っていない。", "enx": "引っ越しを機に means 'taking the move as the chance', so he's giving up his car. Asking whether he'll live closer to a station fits. Choice 3 (a new car) contradicts 手放す (let go of), and choice 2 thinks he cancelled the move. Hook: 手放す = part with.",
       "en": "Oh, so you'll live closer to a station now?"
     },
     {
@@ -971,7 +971,7 @@
         "わかりました。結果がよかったら報告します。"
       ],
       "answer": 1,
-      "exp": "「〜いかんにかかわらず」＝結果がどうであっても関係なく。よい結果の時だけ出す、結果が出なければ出さない、という返事は指示と逆。", "expR": "「〜いかんにかかわらず」＝{結果|けっか}がどうであっても{関係|かんけい}なく。よい{結果|けっか}の{時|とき}だけ{出|だ}す、{結果|けっか}が{出|で}なければ{出|だ}さない、という{返事|へんじ}は{指示|しじ}と{逆|ぎゃく}。",
+      "exp": "「〜いかんにかかわらず」＝結果がどうであっても関係なく。よい結果の時だけ出す、結果が出なければ出さない、という返事は指示と逆。", "expR": "「〜いかんにかかわらず」＝{結果|けっか}がどうであっても{関係|かんけい}なく。よい{結果|けっか}の{時|とき}だけ{出|だ}す、{結果|けっか}が{出|で}なければ{出|だ}さない、という{返事|へんじ}は{指示|しじ}と{逆|ぎゃく}。", "enx": "〜いかんにかかわらず means 'no matter what ~ is', so the report is due Friday whatever the result. Choice 2 confirms that. Choices 1 and 3 make submission depend on the result, the opposite of the instruction. Hook: いかん = how it turns out.",
       "en": "Yes, I'll submit it by Friday whatever the result."
     },
     {
@@ -994,7 +994,7 @@
         "いっそ、最初から考え直してみたら？"
       ],
       "answer": 2,
-      "exp": "いっそ＝中途半端に直し続けるより、思い切って。何度直してもうまくいかない人への助言として自然。「ろくに」は否定の形で使う語で、この返事は意味が通らない。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}に{直|なお}し{続|つづ}けるより、{思|おも}い{切|き}って。{何|なん}{度|ど}{直|なお}してもうまくいかない{人|ひと}への{助言|じょげん}として{自然|しぜん}。「ろくに」は{否定|ひてい}の{形|かたち}で{使|つか}う{語|かたり}で、この{返事|へんじ}は{意味|いみ}が{通|とお}らない。",
+      "exp": "いっそ＝中途半端に直し続けるより、思い切って。何度直してもうまくいかない人への助言として自然。「ろくに」は否定の形で使う語で、この返事は意味が通らない。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}に{直|なお}し{続|つづ}けるより、{思|おも}い{切|き}って。{何|なん}{度|ど}{直|なお}してもうまくいかない{人|ひと}への{助言|じょげん}として{自然|しぜん}。「ろくに」は{否定|ひてい}の{形|かたち}で{使|つか}う{語|かたり}で、この{返事|へんじ}は{意味|いみ}が{通|とお}らない。", "enx": "He keeps revising the proposal but it never feels right, so advising 'why not just rethink it from scratch?' with いっそ fits. Choice 1 misuses ろくに, which needs a negative and makes no sense here. Choice 2 assumes it's finished. Hook: いっそ = rather than patching, start over.",
       "en": "Why not just rethink it from scratch?"
     },
     {
@@ -1041,7 +1041,7 @@
         "平日の夜に別のボランティアを始めるから"
       ],
       "answer": 2,
-      "exp": "仕事は「落ち着いてきた」、体調も「大丈夫」。理由は母の介護で週末に実家に帰るため、土曜日の子ども食堂に行けないこと。平日の配達は女の人の提案で、まだ始めると決めてはいない。", "expR": "{仕事|しごと}は「{落|お}ち{着|つ}いてきた」、{体調|たいちょう}も「{大丈夫|だいじょうぶ}」。{理由|りゆう}は{母|はは}の{介護|かいご}で{週末|しゅうまつ}に{実家|じっか}に{帰|かえ}るため、{土曜日|どようび}の{子|こ}ども{食堂|しょくどう}に{行|い}けないこと。{平日|へいじつ}の{配達|はいたつ}は{女|おんな}の{人|ひと}の{提案|ていあん}で、まだ{始|はじ}めると{決|き}めてはいない。",
+      "exp": "仕事は「落ち着いてきた」、体調も「大丈夫」。理由は母の介護で週末に実家に帰るため、土曜日の子ども食堂に行けないこと。平日の配達は女の人の提案で、まだ始めると決めてはいない。", "expR": "{仕事|しごと}は「{落|お}ち{着|つ}いてきた」、{体調|たいちょう}も「{大丈夫|だいじょうぶ}」。{理由|りゆう}は{母|はは}の{介護|かいご}で{週末|しゅうまつ}に{実家|じっか}に{帰|かえ}るため、{土曜日|どようび}の{子|こ}ども{食堂|しょくどう}に{行|い}けないこと。{平日|へいじつ}の{配達|はいたつ}は{女|おんな}の{人|ひと}の{提案|ていあん}で、まだ{始|はじ}めると{決|き}めてはいない。", "enx": "He says work has calmed down and his health is fine. The real reason: his mother's care has begun, so he must go home on weekends, and the children's cafeteria is on Saturdays. That's choice 3. The weekday delivery (4) is only her suggestion. Tip: 実はね again marks the reason.",
       "en": "Because he has to care for his mother on weekends."
     },
     {
@@ -1092,7 +1092,7 @@
         "資料をもう一部印刷する"
       ],
       "answer": 2,
-      "exp": "印刷は「そのあとでいい」、会議室は六人用で「大丈夫」、お茶は男の人が「もう頼んである」。まずは三ページ目の数字を直す。", "expR": "{印刷|いんさつ}は「そのあとでいい」、{会議|かいぎ}{室|しつ}は{六|ろく}{人|にん}{用|よう}で「{大丈夫|だいじょうぶ}」、お{茶|ちゃ}は{男|おとこ}の{人|ひと}が「もう{頼|たの}んである」。まずは{三|さん}ページ{目|め}の{数字|すうじ}を{直|なお}す。",
+      "exp": "印刷は「そのあとでいい」、会議室は六人用で「大丈夫」、お茶は男の人が「もう頼んである」。まずは三ページ目の数字を直す。", "expR": "{印刷|いんさつ}は「そのあとでいい」、{会議|かいぎ}{室|しつ}は{六|ろく}{人|にん}{用|よう}で「{大丈夫|だいじょうぶ}」、お{茶|ちゃ}は{男|おとこ}の{人|ひと}が「もう{頼|たの}んである」。まずは{三|さん}ページ{目|め}の{数字|すうじ}を{直|なお}す。", "enx": "Printing can wait until afterward, the room for six is fine, and tea is already arranged. He asks her to fix the page-3 figures still showing last week's numbers. So choice 3 comes first. Tip: その前に and 印刷はそのあとでいい set the order.",
       "en": "First, fix the figures on page 3."
     },
     {
@@ -1119,7 +1119,7 @@
         "商店街が衰退したのは、大型店やネット通販のせいだ"
       ],
       "answer": 2,
-      "exp": "大型店やネット通販は「それだけではない」と言っている。イベントより「先に、新しい担い手をどう育てるか」を考えるべきだ、が結論。", "expR": "{大型|おおがた}{店|てん}やネット{通販|つうはん}は「それだけではない」と{言|い}っている。イベントより「{先|さき}に、{新|あたら}しい{担|にな}い{手|て}をどう{育|そだ}てるか」を{考|かんが}えるべきだ、が{結論|けつろん}。",
+      "exp": "大型店やネット通販は「それだけではない」と言っている。イベントより「先に、新しい担い手をどう育てるか」を考えるべきだ、が結論。", "expR": "{大型|おおがた}{店|てん}やネット{通販|つうはん}は「それだけではない」と{言|い}っている。イベントより「{先|さき}に、{新|あたら}しい{担|にな}い{手|て}をどう{育|そだ}てるか」を{考|かんが}えるべきだ、が{結論|けつろん}。", "enx": "The professor says big stores and online shopping aren't the only cause; aging owners with no successors also close shops. His conclusion: before events to attract customers, think about how to develop new people to run shops. That's choice 3. Choice 4 is the view he says is incomplete. Tip: 〜より先に marks the priority.",
       "en": "To revive shopping streets, first grow people to take over the shops."
     }
   ]

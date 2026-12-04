@@ -56,7 +56,7 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
        point, and every choice is something the speaker mentioned.
      - 言語知識: N1-only vocabulary and grammar (no N2 points), distractors that are all grammatical-looking N1 forms
        with close meanings, so the learner must know the nuance (e.g. とばかりに vs んばかりに, にかこつけて vs をいいことに).
-   - Every new question gets `enx`: 2–4 plain English sentences (40–700 chars) that say why the answer is right,
+   - Every new question gets `enx` (validate fails without it): 2–4 plain English sentences (40–700 chars) that say why the answer is right,
      why the tempting wrong choices are wrong, and one memory hook or the clue in the text. Japanese words may appear
      with their reading, but the sentence is English. He reads Japanese slowly (N2), so this is how he learns from mistakes.
    - Past tests are copyrighted: use the research file for *which points* to test, never to reproduce a real item.
@@ -69,7 +69,8 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
    recorded; if `.venv` is missing, first run `python3 -m venv .venv && .venv/bin/pip install edge-tts`). It must end with
    every clip recorded (exit 0). If edge-tts fails, still publish the set — those questions fall back to the phone's voice —
    but say so in the commit message. Commit the new `audio/*.mp3` files and `audio/index.json` together with the set.
-   Then English explanations for older questions, his mistakes first: `node tools/enx.mjs --next 40` prints the next 40
+   Every question has had `enx` since 2026-12-04, so this is now a safety net. If `node tools/enx.mjs --check` shows any
+   left, write them, his mistakes first: `node tools/enx.mjs --next 40` prints the next 40
    (wrong answers newest first, then slow/まぐれ, then newest sets). Write `[{"id","enx"}]` to a scratch file and run
    `node tools/enx.mjs --apply <file>`; it refuses glosses, markup or mostly-Japanese text. If the run is short on
    budget, do at least the ones he answered wrong.

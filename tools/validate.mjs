@@ -6,6 +6,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isBankPath, isContentDate } from '../js/data.js';
+import { checkEnx } from './enx.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -147,7 +148,9 @@ for (const f of files) {
     if (new Set(q.choices).size !== q.choices.length) err(w, 'duplicate choices');
     if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.choices.length) err(w, `answer index ${q.answer} out of range`);
     if (!str(q.exp)) err(w, 'missing explanation (exp)');
-    if (q.enx !== undefined && !str(q.enx)) err(w, 'enx (English explanation) must be a nonempty string');
+    if (!str(q.en)) err(w, 'missing short English line (en)');
+    if (q.enx === undefined) err(w, 'missing English explanation (enx) — write one with tools/enx.mjs');
+    else if (checkEnx(q.enx)) err(w, `bad English explanation (enx): ${checkEnx(q.enx)}`);
 
     if (q.type === 'listening') {
       if (!Array.isArray(q.script) || !q.script.length) err(w, 'listening needs script');

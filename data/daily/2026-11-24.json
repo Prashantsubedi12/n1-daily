@@ -232,7 +232,7 @@
         "じんさい"
       ],
       "answer": 2,
-      "exp": "甚大＝じんだい（被害や損害の程度が非常に大きい）。「甚」は「甚だしい（はなはだしい）」の字で、音読みは「じん」。「大」はここでは濁って「だい」。", "expR": "{甚大|じんだい}＝じんだい（{被害|ひがい}や{損害|そんがい}の{程度|ていど}が{非常|ひじょう}に{大|おお}きい）。「甚」は「{甚|はなは}だしい（はなはだしい）」の{字|じ}で、{音読|おんよ}みは「じん」。「{大|だい}」はここでは{濁|にご}って「だい」。",
+      "exp": "甚大＝じんだい（被害や損害の程度が非常に大きい）。「甚」は「甚だしい（はなはだしい）」の字で、音読みは「じん」。「大」はここでは濁って「だい」。", "expR": "{甚大|じんだい}＝じんだい（{被害|ひがい}や{損害|そんがい}の{程度|ていど}が{非常|ひじょう}に{大|おお}きい）。「甚」は「{甚|はなは}だしい（はなはだしい）」の{字|じ}で、{音読|おんよ}みは「じん」。「{大|だい}」はここでは{濁|にご}って「だい」。", "enx": "甚大 is read じんだい: extremely great, used for damage or losses (甚大な被害). 甚 is the kanji of 甚だしい (はなはだしい), with the on-reading じん, and 大 becomes voiced だい here. しんだい, じんたい and じんさい all get one sound wrong. Hook: 甚大な被害 is a news-headline collocation.",
       "en": "The coastal fishing ports suffered enormous damage in the earthquake.",
       "level": "N1",
       "id": "d1124-01"
@@ -250,7 +250,7 @@
         "ひがい"
       ],
       "answer": 1,
-      "exp": "弊害＝へいがい（悪い影響）。前に選んだ「はいがい」は間違い。「弊」は「弊社（へいしゃ）」の「へい」と覚えよう。", "expR": "{弊害|へいがい}＝へいがい（{悪|わる}い{影響|えいきょう}）。{前|まえ}に{選|えら}んだ「はいがい」は{間違|まちが}い。「{弊|へい}」は「{弊社|へいしゃ}（へいしゃ）」の「へい」と{覚|おぼ}えよう。",
+      "exp": "弊害＝へいがい（悪い影響）。前に選んだ「はいがい」は間違い。「弊」は「弊社（へいしゃ）」の「へい」と覚えよう。", "expR": "{弊害|へいがい}＝へいがい（{悪|わる}い{影響|えいきょう}）。{前|まえ}に{選|えら}んだ「はいがい」は{間違|まちが}い。「{弊|へい}」は「{弊社|へいしゃ}（へいしゃ）」の「へい」と{覚|おぼ}えよう。", "enx": "弊害 is read へいがい: a harmful side effect. はいがい is a common misreading. 弊 is the same へい as in 弊社 (へいしゃ, 'our humble company'). ひがい is 被害 (damage suffered). Hook: 弊社 and 弊害 share へい; both carry a sense of 'bad, worn out'.",
       "en": "Lack of sleep is cited as a harmful effect of overusing smartphones.",
       "level": "N1",
       "id": "d1124-02"
@@ -268,7 +268,7 @@
         "けんえん"
       ],
       "answer": 2,
-      "exp": "懸念＝けねん（気にかかって心配すること）。「懸」は「懸命（けんめい）」では「けん」だが、懸念では「け」と読む。「けんねん」と伸ばさない。", "expR": "{懸念|けねん}＝けねん（{気|き}にかかって{心配|しんぱい}すること）。「{懸|かか}」は「{懸命|けんめい}（けんめい）」では「けん」だが、{懸念|けねん}では「け」と{読|よ}む。「けんねん」と{伸|の}ばさない。",
+      "exp": "懸念＝けねん（気にかかって心配すること）。「懸」は「懸命（けんめい）」では「けん」だが、懸念では「け」と読む。「けんねん」と伸ばさない。", "expR": "{懸念|けねん}＝けねん（{気|き}にかかって{心配|しんぱい}すること）。「{懸|かか}」は「{懸命|けんめい}（けんめい）」では「けん」だが、{懸念|けねん}では「け」と{読|よ}む。「けんねん」と{伸|の}ばさない。", "enx": "懸念 is read けねん: worry or concern about something. 懸 is けん in 懸命 (けんめい), but in 懸念 it shortens to け, so don't say けんねん. かねん and けんえん are not words. Hook: 懸念 = け + ねん, short and worried.",
       "en": "Experts are concerned that rising prices will continue.",
       "level": "N1",
       "id": "d1124-03"
@@ -286,7 +286,7 @@
         "をもってしても"
       ],
       "answer": 1,
-      "exp": "〜を限りに＝その時を最後に（終わる）。「幕を下ろす」と合う。前に選んだ「を皮切りに」は「そこから始まる」で逆、「に至って」は「〜の段階になってやっと」で意味が合わない。", "expR": "〜を{限|かぎ}りに＝その{時|とき}を{最後|さいご}に（{終|お}わる）。「{幕|まく}を{下|お}ろす」と{合|あ}う。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は「そこから{始|はじ}まる」で{逆|ぎゃく}、「に{至|いた}って」は「〜の{段階|だんかい}になってやっと」で{意味|いみ}が{合|あ}わない。",
+      "exp": "〜を限りに＝その時を最後に（終わる）。「幕を下ろす」と合う。前に選んだ「を皮切りに」は「そこから始まる」で逆、「に至って」は「〜の段階になってやっと」で意味が合わない。", "expR": "〜を{限|かぎ}りに＝その{時|とき}を{最後|さいご}に（{終|お}わる）。「{幕|まく}を{下|お}ろす」と{合|あ}う。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は「そこから{始|はじ}まる」で{逆|ぎゃく}、「に{至|いた}って」は「〜の{段階|だんかい}になってやっと」で{意味|いみ}が{合|あ}わない。", "enx": "〜を限りに means 'with ~ as the last time', marking the end of something, so 本日を限りに fits 幕を下ろす (close for good). を皮切りに means the starting point, the opposite. に至って means 'only when it reached ~', and をもってしても means 'even with ~'. Hook: 限り = limit; today is the limit.",
       "en": "As of today, our shop closes its doors after forty years.",
       "level": "N1",
       "id": "d1124-04"
@@ -304,7 +304,7 @@
         "に至るまで"
       ],
       "answer": 2,
-      "exp": "〜を皮切りに＝〜を始まりとして、次々と続く。「ツアーが始まる」と合う。「を限りに」は「〜を最後に終わる」なので逆の意味。", "expR": "〜を{皮切|かわき}りに＝〜を{始|はじ}まりとして、{次々|つぎつぎ}と{続|つづ}く。「ツアーが{始|はじ}まる」と{合|あ}う。「を{限|かぎ}りに」は「〜を{最後|さいご}に{終|お}わる」なので{逆|ぎゃく}の{意味|いみ}。",
+      "exp": "〜を皮切りに＝〜を始まりとして、次々と続く。「ツアーが始まる」と合う。「を限りに」は「〜を最後に終わる」なので逆の意味。", "expR": "〜を{皮切|かわき}りに＝〜を{始|はじ}まりとして、{次々|つぎつぎ}と{続|つづ}く。「ツアーが{始|はじ}まる」と{合|あ}う。「を{限|かぎ}りに」は「〜を{最後|さいご}に{終|お}わる」なので{逆|ぎゃく}の{意味|いみ}。", "enx": "〜を皮切りに means 'starting with ~, and then one after another', so the Tokyo show kicks off a twenty-city tour. を限りに is the opposite (the last time). をよそに means ignoring, and に至るまで means 'all the way to'. Hook: 皮切り was the first cut of moxibustion; it's the first in a series.",
       "en": "The tour of twenty cities nationwide starts with next month's Tokyo show.",
       "level": "N1",
       "id": "d1124-05"
@@ -322,7 +322,7 @@
         "に即して"
       ],
       "answer": 1,
-      "exp": "〜をよそに＝周りの心配や反対を気にしないで。前に選んだ「をもって」は「〜で／〜を最後に」で、「心配をもって」は意味をなさない。「をふまえて」は「〜を考えに入れて」で、心配を無視する内容と合わない。", "expR": "〜をよそに＝{周|まわ}りの{心配|しんぱい}や{反対|はんたい}を{気|き}にしないで。{前|まえ}に{選|えら}んだ「をもって」は「〜で／〜を{最後|さいご}に」で、「{心配|しんぱい}をもって」は{意味|いみ}をなさない。「をふまえて」は「〜を{考|かんが}えに{入|い}れて」で、{心配|しんぱい}を{無視|むし}する{内容|ないよう}と{合|あ}わない。",
+      "exp": "〜をよそに＝周りの心配や反対を気にしないで。前に選んだ「をもって」は「〜で／〜を最後に」で、「心配をもって」は意味をなさない。「をふまえて」は「〜を考えに入れて」で、心配を無視する内容と合わない。", "expR": "〜をよそに＝{周|まわ}りの{心配|しんぱい}や{反対|はんたい}を{気|き}にしないで。{前|まえ}に{選|えら}んだ「をもって」は「〜で／〜を{最後|さいご}に」で、「{心配|しんぱい}をもって」は{意味|いみ}をなさない。「をふまえて」は「〜を{考|かんが}えに{入|い}れて」で、{心配|しんぱい}を{無視|むし}する{内容|ないよう}と{合|あ}わない。", "enx": "〜をよそに means 'ignoring the worries or objections of others', so 家族の心配をよそに fits quitting to travel the world. をもって means 'by means of' or 'as of', and 心配をもって makes no sense. をふまえて means 'taking ~ into account', the opposite of ignoring, and に即して means 'in line with'. Hook: よそ = elsewhere; he puts the worry somewhere else.",
       "en": "Ignoring his family's worries, he quit his job and set off around the world.",
       "level": "N1",
       "id": "d1124-06"
@@ -340,7 +340,7 @@
         "とあって"
       ],
       "answer": 1,
-      "exp": "〜がてら＝〜のついでに、別のこともする（散歩・買い物など移動を伴うことが多い）。前に選んだ「かたわら」は「仕事のかたわら」のように長く続ける本業と並行する活動に使い、一回の買い物には合わない。", "expR": "〜がてら＝〜のついでに、{別|べつ}のこともする（{散歩|さんぽ}・{買|か}い{物|もの}など{移動|いどう}を{伴|ともな}うことが{多|おお}い）。{前|まえ}に{選|えら}んだ「かたわら」は「{仕事|しごと}のかたわら」のように{長|なが}く{続|つづ}ける{本業|ほんぎょう}と{並行|へいこう}する{活動|かつどう}に{使|つか}い、{一|いち}{回|かい}の{買|か}い{物|もの}には{合|あ}わない。",
+      "exp": "〜がてら＝〜のついでに、別のこともする（散歩・買い物など移動を伴うことが多い）。前に選んだ「かたわら」は「仕事のかたわら」のように長く続ける本業と並行する活動に使い、一回の買い物には合わない。", "expR": "〜がてら＝〜のついでに、{別|べつ}のこともする（{散歩|さんぽ}・{買|か}い{物|もの}など{移動|いどう}を{伴|ともな}うことが{多|おお}い）。{前|まえ}に{選|えら}んだ「かたわら」は「{仕事|しごと}のかたわら」のように{長|なが}く{続|つづ}ける{本業|ほんぎょう}と{並行|へいこう}する{活動|かつどう}に{使|つか}い、{一|いち}{回|かい}の{買|か}い{物|もの}には{合|あ}わない。", "enx": "〜がてら means 'while doing ~, also do something else', usually with movement like walks or shopping: 買い物がてら公園まで歩く. かたわら is for a long-term side activity alongside a main job (仕事のかたわら小説を書く), not a single shopping trip. ながらも means 'although', and とあって means 'because of the special situation'. Hook: がてら = two birds, one outing.",
       "en": "The weather was nice, so I walked to the new park by the station while out shopping.",
       "level": "N1",
       "id": "d1124-07"
@@ -358,7 +358,7 @@
         "とあれば"
       ],
       "answer": 2,
-      "exp": "〜や否や＝〜するとすぐに。「ベルが鳴る」と「飛び出す」がほぼ同時に起きている。「ともなく」は「何となく〜する」、「とあれば」は「〜という事情なら」で、時間の前後を表さない。", "expR": "〜や{否|いな}や＝〜するとすぐに。「ベルが{鳴|な}る」と「{飛|と}び{出|だ}す」がほぼ{同時|どうじ}に{起|お}きている。「ともなく」は「{何|なん}となく〜する」、「とあれば」は「〜という{事情|じじょう}なら」で、{時間|じかん}の{前後|ぜんご}を{表|あらわ}さない。",
+      "exp": "〜や否や＝〜するとすぐに。「ベルが鳴る」と「飛び出す」がほぼ同時に起きている。「ともなく」は「何となく〜する」、「とあれば」は「〜という事情なら」で、時間の前後を表さない。", "expR": "〜や{否|いな}や＝〜するとすぐに。「ベルが{鳴|な}る」と「{飛|と}び{出|だ}す」がほぼ{同時|どうじ}に{起|お}きている。「ともなく」は「{何|なん}となく〜する」、「とあれば」は「〜という{事情|じじょう}なら」で、{時間|じかん}の{前後|ぜんご}を{表|あらわ}さない。", "enx": "〜や否や means 'the instant ~ happened', so the bell rang and the students rushed out at once. ともなく means doing something without really meaning to, かたわら means alongside a main activity, and とあれば means 'if it's for ~'. None show immediate sequence. Hook: や否や = 'whether yes or no' was even decided, it already happened.",
       "en": "The moment the bell rang, the students all rushed out of the classroom.",
       "level": "N1",
       "id": "d1124-08"
@@ -376,7 +376,7 @@
         "にひきかえ"
       ],
       "answer": 0,
-      "exp": "〜なくしては＝〜がなければ（後ろは「できない」など否定）。「ならでは」は「〜だけが持つ」、「をおいて」は「〜以外に（ない）」で、「協力をおいて…できなかった」は意味が通らない。", "expR": "〜なくしては＝〜がなければ（{後|うし}ろは「できない」など{否定|ひてい}）。「ならでは」は「〜だけが{持|も}つ」、「をおいて」は「〜{以外|いがい}に（ない）」で、「{協力|きょうりょく}をおいて…できなかった」は{意味|いみ}が{通|とお}らない。",
+      "exp": "〜なくしては＝〜がなければ（後ろは「できない」など否定）。「ならでは」は「〜だけが持つ」、「をおいて」は「〜以外に（ない）」で、「協力をおいて…できなかった」は意味が通らない。", "expR": "〜なくしては＝〜がなければ（{後|うし}ろは「できない」など{否定|ひてい}）。「ならでは」は「〜だけが{持|も}つ」、「をおいて」は「〜{以外|いがい}に（ない）」で、「{協力|きょうりょく}をおいて…できなかった」は{意味|いみ}が{通|とお}らない。", "enx": "〜なくしては means 'without ~', followed by a negative such as できない: without the locals' help, the festival couldn't have lasted fifty years. ならでは means 'unique to', をおいて means 'apart from ~ (there is no other)', and にひきかえ contrasts. Hook: なくしては…ない = no X, no result.",
       "en": "Without the cooperation of local people, this festival could not have continued for fifty years.",
       "level": "N1",
       "id": "d1124-09"
@@ -394,7 +394,7 @@
         "をものともせず"
       ],
       "answer": 1,
-      "exp": "〜をふまえて＝〜を判断の根拠・前提にして。アンケートの結果を参考に見直すので2。「をよそに」「をものともせず」は逆に「気にしないで」、「にかこつけて」は「〜を口実にして」。", "expR": "〜をふまえて＝〜を{判断|はんだん}の{根拠|こんきょ}・{前提|ぜんてい}にして。アンケートの{結果|けっか}を{参考|さんこう}に{見直|みなお}すので2。「をよそに」「をものともせず」は{逆|ぎゃく}に「{気|き}にしないで」、「にかこつけて」は「〜を{口実|こうじつ}にして」。",
+      "exp": "〜をふまえて＝〜を判断の根拠・前提にして。アンケートの結果を参考に見直すので2。「をよそに」「をものともせず」は逆に「気にしないで」、「にかこつけて」は「〜を口実にして」。", "expR": "〜をふまえて＝〜を{判断|はんだん}の{根拠|こんきょ}・{前提|ぜんてい}にして。アンケートの{結果|けっか}を{参考|さんこう}に{見直|みなお}すので2。「をよそに」「をものともせず」は{逆|ぎゃく}に「{気|き}にしないで」、「にかこつけて」は「〜を{口実|こうじつ}にして」。", "enx": "〜をふまえて means 'based on, taking ~ as a premise', so revising courses based on the survey fits. をよそに and をものともせず mean ignoring or defying something, the opposite. にかこつけて means 'using ~ as an excuse'. Hook: ふまえる = step firmly on; build your decision on the results.",
       "en": "Based on the participant survey, we decided to revise next year's courses.",
       "level": "N1",
       "id": "d1124-10"
@@ -412,7 +412,7 @@
         "とはいえ"
       ],
       "answer": 3,
-      "exp": "〜とはいえ＝〜ではあるが、それでも（予想と違う後件）。春なのにまだ寒い、という逆接なので4。「とあって」「ばこそ」「からには」はどれも順接で、後ろの内容と合わない。", "expR": "〜とはいえ＝〜ではあるが、それでも（{予想|よそう}と{違|ちが}う{後件|こうけん}）。{春|はる}なのにまだ{寒|さむ}い、という{逆接|ぎゃくせつ}なので4。「とあって」「ばこそ」「からには」はどれも{順接|じゅんせつ}で、{後|うし}ろの{内容|ないよう}と{合|あ}わない。",
+      "exp": "〜とはいえ＝〜ではあるが、それでも（予想と違う後件）。春なのにまだ寒い、という逆接なので4。「とあって」「ばこそ」「からには」はどれも順接で、後ろの内容と合わない。", "expR": "〜とはいえ＝〜ではあるが、それでも（{予想|よそう}と{違|ちが}う{後件|こうけん}）。{春|はる}なのにまだ{寒|さむ}い、という{逆接|ぎゃくせつ}なので4。「とあって」「ばこそ」「からには」はどれも{順接|じゅんせつ}で、{後|うし}ろの{内容|ないよう}と{合|あ}わない。", "enx": "〜とはいえ means 'although ~, still', so 'it's spring on the calendar, yet I still need a coat' fits. とあって, ばこそ and からには all express reason or consequence, not contrast. Hook: とはいえ = 'that said...', used when reality doesn't match the label.",
       "en": "Although it is officially spring, I still can't do without a coat in the mornings and evenings.",
       "level": "N1",
       "id": "d1124-11"
@@ -430,7 +430,7 @@
         "急いで"
       ],
       "answer": 1,
-      "exp": "ずるずる＝けじめがつかないまま、よくない状態を長引かせるさま。「断るきっかけを逃して」と合う。「文句を言いながら」は気持ちを表すだけで、長引くという意味がない。", "expR": "ずるずる＝けじめがつかないまま、よくない{状態|じょうたい}を{長引|ながび}かせるさま。「{断|ことわ}るきっかけを{逃|のが}して」と{合|あ}う。「{文句|もんく}を{言|い}いながら」は{気持|きも}ちを{表|あらわ}すだけで、{長引|ながび}くという{意味|いみ}がない。",
+      "exp": "ずるずる＝けじめがつかないまま、よくない状態を長引かせるさま。「断るきっかけを逃して」と合う。「文句を言いながら」は気持ちを表すだけで、長引くという意味がない。", "expR": "ずるずる＝けじめがつかないまま、よくない{状態|じょうたい}を{長引|ながび}かせるさま。「{断|ことわ}るきっかけを{逃|のが}して」と{合|あ}う。「{文句|もんく}を{言|い}いながら」は{気持|きも}ちを{表|あらわ}すだけで、{長引|ながび}くという{意味|いみ}がない。", "enx": "ずるずる describes letting a bad situation drag on without drawing a line, so 'without being able to make a clean break' is the paraphrase. 'While complaining' only describes feelings and doesn't mean dragging on. 'Enjoying' and 'hurriedly' are unrelated. Hook: ずるずる is the sound of something being dragged along the ground.",
       "en": "Having missed my chance to say no, I keep taking on the role without ever drawing a line.",
       "level": "N1",
       "id": "d1124-12"
@@ -448,7 +448,7 @@
         "にかたくない"
       ],
       "answer": 1,
-      "exp": "〜てやまない＝心から強く〜し続けている。「願う」と結びつく。「しまつだ」は悪い結果、「を禁じ得ない」「にかたくない」は名詞や辞書形に付き、て形には付かない。", "expR": "〜てやまない＝{心|こころ}から{強|つよ}く〜し{続|つづ}けている。「{願|ねが}う」と{結|むす}びつく。「しまつだ」は{悪|わる}い{結果|けっか}、「を{禁|きん}じ{得|え}ない」「にかたくない」は{名詞|めいし}や{辞書|じしょ}{形|がた}に{付|つ}き、て{形|かたち}には{付|つ}かない。",
+      "exp": "〜てやまない＝心から強く〜し続けている。「願う」と結びつく。「しまつだ」は悪い結果、「を禁じ得ない」「にかたくない」は名詞や辞書形に付き、て形には付かない。", "expR": "〜てやまない＝{心|こころ}から{強|つよ}く〜し{続|つづ}けている。「{願|ねが}う」と{結|むす}びつく。「しまつだ」は{悪|わる}い{結果|けっか}、「を{禁|きん}じ{得|え}ない」「にかたくない」は{名詞|めいし}や{辞書|じしょ}{形|がた}に{付|つ}き、て{形|かたち}には{付|つ}かない。", "enx": "〜てやまない means 'never stop ~, wish deeply', and pairs with verbs of feeling like 願う or 祈る: 願ってやまない. しまつだ marks a bad outcome. を禁じ得ない and にかたくない attach to nouns or dictionary forms, not the て-form. Hook: やまない = doesn't stop; the wish keeps going.",
       "en": "We sincerely wish for the healthy growth of the children.",
       "level": "N1",
       "id": "d1124-13"
@@ -466,7 +466,7 @@
         "にすむ"
       ],
       "answer": 1,
-      "exp": "〜ずにはおかない＝（作品・言葉などが）必ず〜という結果を引き起こす。主語が「スピーチ」なので2。「ずにはいられない」は人が自分の気持ちを抑えられないときに使い、「ずにはすまない」は「〜しなければ済まされない（義務）」。", "expR": "〜ずにはおかない＝（{作品|さくひん}・{言葉|ことば}などが）{必|かなら}ず〜という{結果|けっか}を{引|ひ}き{起|お}こす。{主語|しゅご}が「スピーチ」なので2。「ずにはいられない」は{人|ひと}が{自分|じぶん}の{気持|きも}ちを{抑|おさ}えられないときに{使|つか}い、「ずにはすまない」は「〜しなければ{済|す}まされない（{義務|ぎむ}）」。",
+      "exp": "〜ずにはおかない＝（作品・言葉などが）必ず〜という結果を引き起こす。主語が「スピーチ」なので2。「ずにはいられない」は人が自分の気持ちを抑えられないときに使い、「ずにはすまない」は「〜しなければ済まされない（義務）」。", "expR": "〜ずにはおかない＝（{作品|さくひん}・{言葉|ことば}などが）{必|かなら}ず〜という{結果|けっか}を{引|ひ}き{起|お}こす。{主語|しゅご}が「スピーチ」なので2。「ずにはいられない」は{人|ひと}が{自分|じぶん}の{気持|きも}ちを{抑|おさ}えられないときに{使|つか}い、「ずにはすまない」は「〜しなければ{済|す}まされない（{義務|ぎむ}）」。", "enx": "〜ずにはおかない means a thing (a work, words, an event) will inevitably cause a result, so a speech as the subject fits: 心を動かさずにはおかない. ずにはいられない is for a person who can't help a feeling. ずにはすまない means it won't be acceptable unless one does it (obligation). Hook: おかない = won't leave you unmoved.",
       "en": "Her passionate speech could not fail to move the listeners.",
       "level": "N1",
       "id": "d1124-14"
@@ -484,7 +484,7 @@
         "をよそに"
       ],
       "answer": 1,
-      "exp": "〜かたがた＝〜を兼ねて。「お礼」と「挨拶に伺う」を一度にする改まった言い方。「かたわら」は本業と並行して長く続ける活動に使い、「お礼のかたわら」とは言わない。", "expR": "〜かたがた＝〜を{兼|か}ねて。「お{礼|れい}」と「{挨拶|あいさつ}に{伺|うかが}う」を{一|いち}{度|ど}にする{改|あらた}まった{言|い}い{方|かた}。「かたわら」は{本業|ほんぎょう}と{並行|へいこう}して{長|なが}く{続|つづ}ける{活動|かつどう}に{使|つか}い、「お{礼|れい}のかたわら」とは{言|い}わない。",
+      "exp": "〜かたがた＝〜を兼ねて。「お礼」と「挨拶に伺う」を一度にする改まった言い方。「かたわら」は本業と並行して長く続ける活動に使い、「お礼のかたわら」とは言わない。", "expR": "〜かたがた＝〜を{兼|か}ねて。「お{礼|れい}」と「{挨拶|あいさつ}に{伺|うかが}う」を{一|いち}{度|ど}にする{改|あらた}まった{言|い}い{方|かた}。「かたわら」は{本業|ほんぎょう}と{並行|へいこう}して{長|なが}く{続|つづ}ける{活動|かつどう}に{使|つか}い、「お{礼|れい}のかたわら」とは{言|い}わない。", "enx": "〜かたがた means 'also serving as ~', a formal way of combining two purposes in one visit: お礼かたがたご挨拶に伺う. かたわら is for a long-term parallel activity, and お礼のかたわら is not said. ならでは means unique to, and をよそに means ignoring. Hook: かたがた is for polite visits that do double duty.",
       "en": "I would like to visit you soon to greet you and also to thank you for the other day.",
       "level": "N1",
       "id": "d1124-15"
@@ -508,7 +508,7 @@
         "退学になる"
       ],
       "answer": 3,
-      "exp": "正しい順：成績不良で／大学を／退学になる／しまつ（だ）。★（3番目）は「退学になる」。動詞辞書形＋しまつだ＝悪いことが続いて、最後にはひどい結果になった。", "expR": "{正|ただ}しい{順|じゅん}：{成績|せいせき}{不良|ふりょう}で／{大学|だいがく}を／{退学|たいがく}になる／しまつ（だ）。★（3{番目|ばんめ}）は「{退学|たいがく}になる」。{動詞|どうし}{辞書|じしょ}{形|がた}＋しまつだ＝{悪|わる}いことが{続|つづ}いて、{最後|さいご}にはひどい{結果|けっか}になった。",
+      "exp": "正しい順：成績不良で／大学を／退学になる／しまつ（だ）。★（3番目）は「退学になる」。動詞辞書形＋しまつだ＝悪いことが続いて、最後にはひどい結果になった。", "expR": "{正|ただ}しい{順|じゅん}：{成績|せいせき}{不良|ふりょう}で／{大学|だいがく}を／{退学|たいがく}になる／しまつ（だ）。★（3{番目|ばんめ}）は「{退学|たいがく}になる」。{動詞|どうし}{辞書|じしょ}{形|がた}＋しまつだ＝{悪|わる}いことが{続|つづ}いて、{最後|さいご}にはひどい{結果|けっか}になった。", "enx": "The order is 成績不良で / 大学を / 退学になる / しまつ (だ), so the starred third slot is 退学になる. Dictionary form + しまつだ means that after a string of bad behavior, it finally ended in a terrible result. Tip: しまつ always comes last and needs a verb right before it.",
       "en": "My brother did nothing but play, and in the end he was expelled from university for poor grades.",
       "level": "N1",
       "id": "d1124-16"
@@ -526,7 +526,7 @@
         "にあって"
       ],
       "answer": 0,
-      "exp": "お招きにあずかる＝招待を受ける（へりくだった言い方）。「にあたり」は「〜する時に」、「にかかわり」は「〜に関係して」、「にあって」は「〜という状況で」で、「お招き」と合わない。", "expR": "お{招|まね}きにあずかる＝{招待|しょうたい}を{受|う}ける（へりくだった{言|い}い{方|かた}）。「にあたり」は「〜する{時|とき}に」、「にかかわり」は「〜に{関係|かんけい}して」、「にあって」は「〜という{状況|じょうきょう}で」で、「お{招|まね}き」と{合|あ}わない。",
+      "exp": "お招きにあずかる＝招待を受ける（へりくだった言い方）。「にあたり」は「〜する時に」、「にかかわり」は「〜に関係して」、「にあって」は「〜という状況で」で、「お招き」と合わない。", "expR": "お{招|まね}きにあずかる＝{招待|しょうたい}を{受|う}ける（へりくだった{言|い}い{方|かた}）。「にあたり」は「〜する{時|とき}に」、「にかかわり」は「〜に{関係|かんけい}して」、「にあって」は「〜という{状況|じょうきょう}で」で、「お{招|まね}き」と{合|あ}わない。", "enx": "お招きにあずかる is the humble way to say you received an invitation, so お招きにあずかり, ありがとうございます is the set phrase. にあたり means 'on the occasion of', にかかわり means 'related to', and にあって means 'in the situation of'. Hook: お褒めにあずかる and お招きにあずかる are the two classic あずかる phrases.",
       "en": "Thank you very much for inviting me to such a grand event today.",
       "level": "N1",
       "id": "d1124-17"
@@ -544,7 +544,7 @@
         "ものか"
       ],
       "answer": 1,
-      "exp": "〜ものを＝〜のに（残念・不満の気持ち）。「相談してくれればよかったのに」という意味。「ものなら」は「もし〜できるなら」、「ものだから」は理由で、どちらも「よかった」の後に続かない。", "expR": "〜ものを＝〜のに（{残念|ざんねん}・{不満|ふまん}の{気持|きも}ち）。「{相談|そうだん}してくれればよかったのに」という{意味|いみ}。「ものなら」は「もし〜できるなら」、「ものだから」は{理由|りゆう}で、どちらも「よかった」の{後|のち}に{続|つづ}かない。",
+      "exp": "〜ものを＝〜のに（残念・不満の気持ち）。「相談してくれればよかったのに」という意味。「ものなら」は「もし〜できるなら」、「ものだから」は理由で、どちらも「よかった」の後に続かない。", "expR": "〜ものを＝〜のに（{残念|ざんねん}・{不満|ふまん}の{気持|きも}ち）。「{相談|そうだん}してくれればよかったのに」という{意味|いみ}。「ものなら」は「もし〜できるなら」、「ものだから」は{理由|りゆう}で、どちらも「よかった」の{後|のち}に{続|つづ}かない。", "enx": "〜ものを means 'even though ~ (if only)', expressing regret or frustration: you could have just talked to me, so why didn't you? ものなら means 'if it were possible to', ものだから gives a reason, and ものか is a strong 'no way'. Hook: よかったものを = よかったのに with a sigh.",
       "en": "If only you had talked to me — why did you keep it all to yourself?",
       "level": "N1",
       "id": "d1124-18"
@@ -562,7 +562,7 @@
         "予想外だった"
       ],
       "answer": 0,
-      "exp": "歴然＝誰の目にもはっきりしているさま。差が大きく明らかだったという意味。「わずかだった」は逆、「予想外だった」は「歴然」の意味に含まれない。", "expR": "{歴然|れきぜん}＝{誰|だれ}の{目|め}にもはっきりしているさま。{差|さ}が{大|おお}きく{明|あき}らかだったという{意味|いみ}。「わずかだった」は{逆|ぎゃく}、「{予想|よそう}{外|がい}だった」は「{歴然|れきぜん}」の{意味|いみ}に{含|ふく}まれない。",
+      "exp": "歴然＝誰の目にもはっきりしているさま。差が大きく明らかだったという意味。「わずかだった」は逆、「予想外だった」は「歴然」の意味に含まれない。", "expR": "{歴然|れきぜん}＝{誰|だれ}の{目|め}にもはっきりしているさま。{差|さ}が{大|おお}きく{明|あき}らかだったという{意味|いみ}。「わずかだった」は{逆|ぎゃく}、「{予想|よそう}{外|がい}だった」は「{歴然|れきぜん}」の{意味|いみ}に{含|ふく}まれない。", "enx": "歴然 (れきぜん) means clear and obvious to anyone, so はっきりしていた is the paraphrase. わずかだった (slight) is the opposite. 'Unexpected' and 'gradually narrowing' are not part of 歴然's meaning. Hook: 歴然とした差 = a gap anyone could see.",
       "en": "In the final, the gap in ability between the two teams was obvious.",
       "level": "N1",
       "id": "d1124-19"
@@ -580,7 +580,7 @@
         "もちろん"
       ],
       "answer": 1,
-      "exp": "いささか＝少し、わずかに（改まった言い方）。「かなり」は程度が大きく、意味が違う。", "expR": "いささか＝{少|すこ}し、わずかに（{改|あらた}まった{言|い}い{方|かた}）。「かなり」は{程度|ていど}が{大|おお}きく、{意味|いみ}が{違|ちが}う。",
+      "exp": "いささか＝少し、わずかに（改まった言い方）。「かなり」は程度が大きく、意味が違う。", "expR": "いささか＝{少|すこ}し、わずかに（{改|あらた}まった{言|い}い{方|かた}）。「かなり」は{程度|ていど}が{大|おお}きく、{意味|いみ}が{違|ちが}う。", "enx": "いささか is a formal word for 'a little, somewhat', so 少し matches. かなり (quite a lot) has the opposite strength, まったく means 'completely', and もちろん means 'of course'. Hook: いささか softens criticism politely: いささか無理がある.",
       "en": "I think that explanation is a little forced.",
       "level": "N1",
       "id": "d1124-20"
@@ -598,7 +598,7 @@
         "覚えられない"
       ],
       "answer": 2,
-      "exp": "腑に落ちない＝納得できない。「気に入らない」は好き嫌いの問題で、理屈がわからないという意味ではない。", "expR": "{腑|ふ}に{落|お}ちない＝{納得|なっとく}できない。「{気|き}に{入|い}らない」は{好|す}き{嫌|きら}いの{問題|もんだい}で、{理屈|りくつ}がわからないという{意味|いみ}ではない。",
+      "exp": "腑に落ちない＝納得できない。「気に入らない」は好き嫌いの問題で、理屈がわからないという意味ではない。", "expR": "{腑|ふ}に{落|お}ちない＝{納得|なっとく}できない。「{気|き}に{入|い}らない」は{好|す}き{嫌|きら}いの{問題|もんだい}で、{理屈|りくつ}がわからないという{意味|いみ}ではない。", "enx": "腑に落ちない means 'can't accept or make sense of it', so 納得できない is the match. 気に入らない is about likes and dislikes, not logic. 聞き取れない (can't hear) and 覚えられない (can't remember) are unrelated. Hook: 腑 is the gut; the explanation won't go down into your gut.",
       "en": "No matter how many times I hear it, his explanation doesn't convince me.",
       "level": "N1",
       "id": "d1124-21"
@@ -616,7 +616,7 @@
         "みんなそろって"
       ],
       "answer": 3,
-      "exp": "こぞって＝みんなそろって、一人残らず。「遠くから」は場所、「ようやく」は時間の意味で、人数の多さを表さない。", "expR": "こぞって＝みんなそろって、{一|いち}{人|にん}{残|のこ}らず。「{遠|とお}くから」は{場所|ばしょ}、「ようやく」は{時間|じかん}の{意味|いみ}で、{人数|にんずう}の{多|おお}さを{表|あらわ}さない。",
+      "exp": "こぞって＝みんなそろって、一人残らず。「遠くから」は場所、「ようやく」は時間の意味で、人数の多さを表さない。", "expR": "こぞって＝みんなそろって、{一|いち}{人|にん}{残|のこ}らず。「{遠|とお}くから」は{場所|ばしょ}、「ようやく」は{時間|じかん}の{意味|いみ}で、{人数|にんずう}の{多|おお}さを{表|あらわ}さない。", "enx": "こぞって means 'all together, every one of them', so みんなそろって fits fans flooding the shops. 遠くから describes place, ようやく time, and 静かに manner; none express everyone at once. Hook: こぞって参加する = everyone joins in.",
       "en": "On the release day, fans flocked to the stores all together.",
       "level": "N1",
       "id": "d1124-22"
@@ -634,7 +634,7 @@
         "心もとなく"
       ],
       "answer": 0,
-      "exp": "呆気ない＝思ったより簡単に終わって物足りない。準備したのに簡単に負けた、という内容に合う。「せわしなく」は「落ち着かず忙しそうに」、「頑として」は「考えを変えずに」で、負け方を表さない。", "expR": "{呆気|あっけ}ない＝{思|おも}ったより{簡単|かんたん}に{終|お}わって{物足|ものた}りない。{準備|じゅんび}したのに{簡単|かんたん}に{負|ま}けた、という{内容|ないよう}に{合|あ}う。「せわしなく」は「{落|お}ち{着|つ}かず{忙|いそが}しそうに」、「{頑|がん}として」は「{考|かんが}えを{変|か}えずに」で、{負|ま}け{方|かた}を{表|あらわ}さない。",
+      "exp": "呆気ない＝思ったより簡単に終わって物足りない。準備したのに簡単に負けた、という内容に合う。「せわしなく」は「落ち着かず忙しそうに」、「頑として」は「考えを変えずに」で、負け方を表さない。", "expR": "{呆気|あっけ}ない＝{思|おも}ったより{簡単|かんたん}に{終|お}わって{物足|ものた}りない。{準備|じゅんび}したのに{簡単|かんたん}に{負|ま}けた、という{内容|ないよう}に{合|あ}う。「せわしなく」は「{落|お}ち{着|つ}かず{忙|いそが}しそうに」、「{頑|がん}として」は「{考|かんが}えを{変|か}えずに」で、{負|ま}け{方|かた}を{表|あらわ}さない。", "enx": "呆気なく (あっけなく) means 'disappointingly easily, over too quickly', which fits losing in the first round after so much preparation. せわしなく means restlessly busy, 頑として means stubbornly, and 心もとなく means uneasily. Hook: 呆気ない = it ended before you could even react.",
       "en": "We had prepared so hard for that match, yet we lost in the first round all too easily.",
       "level": "N1",
       "id": "d1124-23"
@@ -662,7 +662,7 @@
           "3": "速さではなく、遅さに意味があると言っている。"
         }
       },
-      "exp": "「何が大事なのかをその場で判断し、短い言葉にまとめる」「その不便さこそが、私に考える時間を与えてくれている」とある。1は「遅い」という事実だけを取り出した誤り。", "expR": "「{何|なに}が{大事|だいじ}なのかをその{場|ば}で{判断|はんだん}し、{短|みじか}い{言葉|ことば}にまとめる」「その{不便|ふべん}さこそが、{私|わたし}に{考|かんが}える{時間|じかん}を{与|あた}えてくれている」とある。1は「{遅|おそ}い」という{事実|じじつ}だけを{取|と}り{出|だ}した{誤|あやま}り。",
+      "exp": "「何が大事なのかをその場で判断し、短い言葉にまとめる」「その不便さこそが、私に考える時間を与えてくれている」とある。1は「遅い」という事実だけを取り出した誤り。", "expR": "「{何|なに}が{大事|だいじ}なのかをその{場|ば}で{判断|はんだん}し、{短|みじか}い{言葉|ことば}にまとめる」「その{不便|ふべん}さこそが、{私|わたし}に{考|かんが}える{時間|じかん}を{与|あた}えてくれている」とある。1は「{遅|おそ}い」という{事実|じじつ}だけを{取|と}り{出|だ}した{誤|あやま}り。", "enx": "The writer says handwriting forces them to judge on the spot what matters and condense it into short words, and that this inconvenience gives them time to think. So choice 2. Choice 1 takes only the fact that handwriting is slow and turns it into a negative. Choices 3 and 4 aren't claimed. Tip: こそ marks the author's real point (その不便さこそ).",
       "en": "Handwriting is slow, so you have to think while summarizing.",
       "level": "N1",
       "id": "d1124-24"
@@ -690,7 +690,7 @@
           "3": "費用は管理費に含まれており、別に払う必要はない。"
         }
       },
-      "exp": "「当日ご都合が悪い方は、12月2日（水）までに管理事務所へご連絡ください」とある。12月12日は予備日なので3は違う。", "expR": "「{当日|とうじつ}ご{都合|つごう}が{悪|わる}い{方|ほう}は、12{月|つき}2{日|にち}（{水|みず}）までに{管理|かんり}{事務所|じむしょ}へご{連絡|れんらく}ください」とある。12{月|つき}12{日|にち}は{予備|よび}{日|び}なので3は{違|ちが}う。",
+      "exp": "「当日ご都合が悪い方は、12月2日（水）までに管理事務所へご連絡ください」とある。12月12日は予備日なので3は違う。", "expR": "「{当日|とうじつ}ご{都合|つごう}が{悪|わる}い{方|ほう}は、12{月|つき}2{日|にち}（{水|みず}）までに{管理|かんり}{事務所|じむしょ}へご{連絡|れんらく}ください」とある。12{月|つき}12{日|にち}は{予備|よび}{日|び}なので3は{違|ちが}う。", "enx": "The notice says anyone not available on the day should contact the management office by Wednesday Dec 2: choice 2. Dec 12 is just the backup date, so choice 3 is wrong. Nothing says to ask about times or pay extra. Tip: ご都合が悪い方は〜までにご連絡ください is the line to find.",
       "en": "Contact the management office by December 2.",
       "level": "N1",
       "id": "d1124-25"
@@ -718,7 +718,7 @@
           "3": "筆者は後で「嫌がったわけではないだろう」と考えている。"
         }
       },
-      "exp": "直後に「断られて気まずい思いをするのは避けたい。正直に言えば、そんな気持ちがあった」とある。男性は声をかけたが断られたので、3のように席が譲られたわけではない。", "expR": "{直後|ちょくご}に「{断|ことわ}られて{気|き}まずい{思|おも}いをするのは{避|さ}けたい。{正直|しょうじき}に{言|い}えば、そんな{気持|きも}ちがあった」とある。{男性|だんせい}は{声|こえ}をかけたが{断|ことわ}られたので、3のように{席|せき}が{譲|ゆず}られたわけではない。",
+      "exp": "直後に「断られて気まずい思いをするのは避けたい。正直に言えば、そんな気持ちがあった」とある。男性は声をかけたが断られたので、3のように席が譲られたわけではない。", "expR": "{直後|ちょくご}に「{断|ことわ}られて{気|き}まずい{思|おも}いをするのは{避|さ}けたい。{正直|しょうじき}に{言|い}えば、そんな{気持|きも}ちがあった」とある。{男性|だんせい}は{声|こえ}をかけたが{断|ことわ}られたので、3のように{席|せき}が{譲|ゆず}られたわけではない。", "enx": "Right after, the writer admits they wanted to avoid the awkwardness of being refused. The young man who did speak up was turned down, so the writer was relieved not to have been in that spot: choice 2. Choice 3 is wrong because the seat was not actually given up. Tip: 正直に言えば introduces the honest reason.",
       "en": "He was relieved he hadn't been turned down himself.",
       "level": "N1",
       "id": "d1124-26"
@@ -746,7 +746,7 @@
           "3": "受け入れる側の問題は述べられていない。"
         }
       },
-      "exp": "「おせっかいを恐れて誰も声をかけない社会は、一見、互いを尊重しているようで、実は互いに無関心な社会」とある。1は「一見」そう見えるだけの姿で、筆者の言う実態ではない。", "expR": "「おせっかいを{恐|おそ}れて{誰|だれ}も{声|こえ}をかけない{社会|しゃかい}は、{一見|いっけん}、{互|たが}いを{尊重|そんちょう}しているようで、{実|じつ}は{互|たが}いに{無関心|むかんしん}な{社会|しゃかい}」とある。1は「{一見|いっけん}」そう{見|み}えるだけの{姿|すがた}で、{筆者|ひっしゃ}の{言|い}う{実態|じったい}ではない。",
+      "exp": "「おせっかいを恐れて誰も声をかけない社会は、一見、互いを尊重しているようで、実は互いに無関心な社会」とある。1は「一見」そう見えるだけの姿で、筆者の言う実態ではない。", "expR": "「おせっかいを{恐|おそ}れて{誰|だれ}も{声|こえ}をかけない{社会|しゃかい}は、{一見|いっけん}、{互|たが}いを{尊重|そんちょう}しているようで、{実|じつ}は{互|たが}いに{無関心|むかんしん}な{社会|しゃかい}」とある。1は「{一見|いっけん}」そう{見|み}えるだけの{姿|すがた}で、{筆者|ひっしゃ}の{言|い}う{実態|じったい}ではない。", "enx": "The text says a society where nobody speaks up for fear of meddling seems respectful at first glance, but is really one where people don't care about each other. So choice 2. Choice 1 is only how it looks at first glance (一見), not the reality the writer means. Hook: 一見〜ようで、実は = looks like A, but is really B.",
       "en": "A society where no one speaks up for fear of being refused.",
       "level": "N1",
       "id": "d1124-27"
@@ -774,7 +774,7 @@
           "3": "確かめることより、まず声をかけることを勧めている。"
         }
       },
-      "exp": "最後に「断られることもある。それでいいのだと思う。大切なのは…まず声をかけてみることだ」とある。2は「断られたからといって、その親切が無駄だったことにはならない」と反対。", "expR": "{最後|さいご}に「{断|ことわ}られることもある。それでいいのだと{思|おも}う。{大切|たいせつ}なのは…まず{声|こえ}をかけてみることだ」とある。2は「{断|ことわ}られたからといって、その{親切|しんせつ}が{無駄|むだ}だったことにはならない」と{反対|はんたい}。",
+      "exp": "最後に「断られることもある。それでいいのだと思う。大切なのは…まず声をかけてみることだ」とある。2は「断られたからといって、その親切が無駄だったことにはならない」と反対。", "expR": "{最後|さいご}に「{断|ことわ}られることもある。それでいいのだと{思|おも}う。{大切|たいせつ}なのは…まず{声|こえ}をかけてみることだ」とある。2は「{断|ことわ}られたからといって、その{親切|しんせつ}が{無駄|むだ}だったことにはならない」と{反対|はんたい}。", "enx": "The ending says you may be refused, and that's fine; what matters is speaking up first. That's choice 3. Choice 2 contradicts the line that being refused doesn't make the kindness wasted. Choices 1 and 4 recommend holding back, the opposite of the message. Tip: それでいいのだと思う signals the writer's stance.",
       "en": "Accept that you may be refused, and speak up anyway.",
       "level": "N1",
       "id": "d1124-28"
@@ -802,7 +802,7 @@
           "3": "Bだけの内容。"
         }
       },
-      "exp": "Aは「本が汚れる心配はあるが」、Bは「一度こぼれた飲み物のしみは、簡単には消えない」と、どちらも本が汚れる点に触れている。2と4はBだけ、3はAだけ。", "expR": "Aは「{本|ほん}が{汚|よご}れる{心配|しんぱい}はあるが」、Bは「{一|いち}{度|ど}こぼれた{飲|の}み{物|もの}のしみは、{簡単|かんたん}には{消|き}えない」と、どちらも{本|ほん}が{汚|よご}れる{点|てん}に{触|ふ}れている。2と4はBだけ、3はAだけ。",
+      "exp": "Aは「本が汚れる心配はあるが」、Bは「一度こぼれた飲み物のしみは、簡単には消えない」と、どちらも本が汚れる点に触れている。2と4はBだけ、3はAだけ。", "expR": "Aは「{本|ほん}が{汚|よご}れる{心配|しんぱい}はあるが」、Bは「{一|いち}{度|ど}こぼれた{飲|の}み{物|もの}のしみは、{簡単|かんたん}には{消|き}えない」と、どちらも{本|ほん}が{汚|よご}れる{点|てん}に{触|ふ}れている。2と4はBだけ、3はAだけ。", "enx": "A says 'there is the worry that books get dirty', and B says a spilled drink stain doesn't come out easily, so both mention dirty books: choice 1. Choices 2 and 4 are only in B, and 3 only in A. Tip: eliminate any choice found in just one text.",
       "en": "Both mention the risk of books getting dirty.",
       "level": "N1",
       "id": "d1124-29"
@@ -830,7 +830,7 @@
           "3": "Aは利用者が増える意味が大きいとして、認める立場。"
         }
       },
-      "exp": "Aは「利用者が増えることの意味は大きい」「人に使われてこそ価値がある」、Bは「飲食を認めるのであれば…本と利用者の両方に配慮した工夫が欠かせない」と述べている。3は立場が逆。", "expR": "Aは「{利用|りよう}{者|しゃ}が{増|ふ}えることの{意味|いみ}は{大|おお}きい」「{人|ひと}に{使|つか}われてこそ{価値|かち}がある」、Bは「{飲食|いんしょく}を{認|みと}めるのであれば…{本|ほん}と{利用|りよう}{者|しゃ}の{両方|りょうほう}に{配慮|はいりょ}した{工夫|くふう}が{欠|か}かせない」と{述|の}べている。3は{立場|たちば}が{逆|ぎゃく}。",
+      "exp": "Aは「利用者が増えることの意味は大きい」「人に使われてこそ価値がある」、Bは「飲食を認めるのであれば…本と利用者の両方に配慮した工夫が欠かせない」と述べている。3は立場が逆。", "expR": "Aは「{利用|りよう}{者|しゃ}が{増|ふ}えることの{意味|いみ}は{大|おお}きい」「{人|ひと}に{使|つか}われてこそ{価値|かち}がある」、Bは「{飲食|いんしょく}を{認|みと}めるのであれば…{本|ほん}と{利用|りよう}{者|しゃ}の{両方|りょうほう}に{配慮|はいりょ}した{工夫|くふう}が{欠|か}かせない」と{述|の}べている。3は{立場|たちば}が{逆|ぎゃく}。", "enx": "A values the increase in users (a library has value when people use it), while B says that if eating is allowed, measures protecting both books and other users are essential. That's choice 2. Choice 3 reverses their positions, and 1 and 4 make them agree. Tip: B's 〜のであれば…欠かせない means conditional acceptance, not opposition.",
       "en": "A favors it for more users; B says it needs safeguards.",
       "level": "N1",
       "id": "d1124-30"
@@ -853,7 +853,7 @@
         "では、私がお預かりしておきます。"
       ],
       "answer": 0,
-      "exp": "お褒めにあずかる＝褒めていただく。褒められて恐縮している相手には、1のように謙遜して返すのが自然。3は同じ音の「預かる（物を保管する）」と混同させるひっかけ。", "expR": "お{褒|ほ}めにあずかる＝{褒|ほ}めていただく。{褒|ほ}められて{恐縮|きょうしゅく}している{相手|あいて}には、1のように{謙遜|けんそん}して{返|かえ}すのが{自然|しぜん}。3は{同|おな}じ{音|おと}の「{預|あず}かる（{物|もの}を{保管|ほかん}する）」と{混同|こんどう}させるひっかけ。",
+      "exp": "お褒めにあずかる＝褒めていただく。褒められて恐縮している相手には、1のように謙遜して返すのが自然。3は同じ音の「預かる（物を保管する）」と混同させるひっかけ。", "expR": "お{褒|ほ}めにあずかる＝{褒|ほ}めていただく。{褒|ほ}められて{恐縮|きょうしゅく}している{相手|あいて}には、1のように{謙遜|けんそん}して{返|かえ}すのが{自然|しぜん}。3は{同|おな}じ{音|おと}の「{預|あず}かる（{物|もの}を{保管|ほかん}する）」と{混同|こんどう}させるひっかけ。", "enx": "お褒めにあずかる means being praised, and she is humbly embarrassed by it, so the modest reply 'I only said what was true' fits. Choice 2 misreads the situation as not being praised. Choice 3 is a sound trap with 預かる (keep something for someone). Hook: 〜たまでです = I merely did ~.",
       "en": "Not at all, I only said what was true.",
       "level": "N1",
       "id": "d1124-31"
@@ -876,7 +876,7 @@
         "それは、ずいぶんひどいね。"
       ],
       "answer": 2,
-      "exp": "〜しまつだ＝悪いことが続いて、最後にはひどい結果になった（あきれた気持ち）。店員の態度に怒っているので3。1は「謝りもしないで」と反対、2は「注文を間違えた」と合わない。", "expR": "〜しまつだ＝{悪|わる}いことが{続|つづ}いて、{最後|さいご}にはひどい{結果|けっか}になった（あきれた{気持|きも}ち）。{店員|てんいん}の{態度|たいど}に{怒|おこ}っているので3。1は「{謝|あやま}りもしないで」と{反対|はんたい}、2は「{注文|ちゅうもん}を{間違|まちが}えた」と{合|あ}わない。",
+      "exp": "〜しまつだ＝悪いことが続いて、最後にはひどい結果になった（あきれた気持ち）。店員の態度に怒っているので3。1は「謝りもしないで」と反対、2は「注文を間違えた」と合わない。", "expR": "〜しまつだ＝{悪|わる}いことが{続|つづ}いて、{最後|さいご}にはひどい{結果|けっか}になった（あきれた{気持|きも}ち）。{店員|てんいん}の{態度|たいど}に{怒|おこ}っているので3。1は「{謝|あやま}りもしないで」と{反対|はんたい}、2は「{注文|ちゅうもん}を{間違|まちが}えた」と{合|あ}わない。", "enx": "〜しまつだ expresses exasperation that things went from bad to worse: he got the order wrong and then made excuses without apologizing. So the sympathetic 'that's terrible' fits. Choice 1 contradicts 謝りもしないで, and choice 2 contradicts 注文を間違えた. Hook: しまつだ = 'and to top it off...'.",
       "en": "That's really terrible.",
       "level": "N1",
       "id": "d1124-32"
@@ -923,7 +923,7 @@
         "他社のアプリにない特長がないから"
       ],
       "answer": 3,
-      "exp": "アイデアはおもしろい、費用は予算内、デザインがいいのは認める、と否定したあと「他のアプリにない機能がひとつでもあれば、賛成する」と言っている。", "expR": "アイデアはおもしろい、{費用|ひよう}は{予算|よさん}{内|ない}、デザインがいいのは{認|みと}める、と{否定|ひてい}したあと「{他|た}のアプリにない{機能|きのう}がひとつでもあれば、{賛成|さんせい}する」と{言|い}っている。",
+      "exp": "アイデアはおもしろい、費用は予算内、デザインがいいのは認める、と否定したあと「他のアプリにない機能がひとつでもあれば、賛成する」と言っている。", "expR": "アイデアはおもしろい、{費用|ひよう}は{予算|よさん}{内|ない}、デザインがいいのは{認|みと}める、と{否定|ひてい}したあと「{他|た}のアプリにない{機能|きのう}がひとつでもあれば、{賛成|さんせい}する」と{言|い}っている。", "enx": "She says the idea is interesting, the cost is within budget, and the design is good, then says she'd agree if there were even one feature other apps don't have. So she objects because it has no unique strength: choice 4. Choices 1, 2 and 3 are all things she explicitly accepted. Tip: 〜があれば賛成する reveals what's missing.",
       "en": "It has nothing other apps don't already offer.",
       "level": "N1",
       "id": "d1124-33"
@@ -962,7 +962,7 @@
         "料理の腕を磨くこと"
       ],
       "answer": 1,
-      "exp": "仕入れや人を雇うことは「なんとかなりました」、料理の腕は「修業時代に鍛えられた」と言い、「実は、料理の値段を決めることなんです」と答えている。", "expR": "{仕入|しい}れや{人|ひと}を{雇|やと}うことは「なんとかなりました」、{料理|りょうり}の{腕|うで}は「{修業|しゅうぎょう}{時代|じだい}に{鍛|きた}えられた」と{言|い}い、「{実|じつ}は、{料理|りょうり}の{値段|ねだん}を{決|き}めることなんです」と{答|こた}えている。",
+      "exp": "仕入れや人を雇うことは「なんとかなりました」、料理の腕は「修業時代に鍛えられた」と言い、「実は、料理の値段を決めることなんです」と答えている。", "expR": "{仕入|しい}れや{人|ひと}を{雇|やと}うことは「なんとかなりました」、{料理|りょうり}の{腕|うで}は「{修業|しゅうぎょう}{時代|じだい}に{鍛|きた}えられた」と{言|い}い、「{実|じつ}は、{料理|りょうり}の{値段|ねだん}を{決|き}めることなんです」と{答|こた}えている。", "enx": "He says supplies and hiring worked out with help, and his cooking skills were trained during his apprenticeship. Then: 実は, deciding the prices was the hardest, because cheap prices mean worse ingredients and high prices keep customers away. That's choice 2. Tip: 実は introduces the real answer after the expected ones.",
       "en": "Deciding the prices of his dishes.",
       "level": "N1",
       "id": "d1124-34"
@@ -1021,7 +1021,7 @@
         "推薦書を先に事務室に出す"
       ],
       "answer": 1,
-      "exp": "職員が「その前に、申請書のここ、学生番号が抜けています。書いてから出してください」と言っている。先生に頼むのはそのあと。", "expR": "{職員|しょくいん}が「その{前|まえ}に、{申請|しんせい}{書|しょ}のここ、{学生|がくせい}{番号|ばんごう}が{抜|ぬ}けています。{書|か}いてから{出|だ}してください」と{言|い}っている。{先生|せんせい}に{頼|たの}むのはそのあと。",
+      "exp": "職員が「その前に、申請書のここ、学生番号が抜けています。書いてから出してください」と言っている。先生に頼むのはそのあと。", "expR": "{職員|しょくいん}が「その{前|まえ}に、{申請|しんせい}{書|しょ}のここ、{学生|がくせい}{番号|ばんごう}が{抜|ぬ}けています。{書|か}いてから{出|だ}してください」と{言|い}っている。{先生|せんせい}に{頼|たの}むのはそのあと。", "enx": "Before she asks her professor to send the letter directly, the clerk says 'before that, your student number is missing here; write it before you submit'. So her first action is choice 2. Asking the teacher (1) comes after. Choices 3 and 4 don't fit the Friday deadline. Tip: その前に is the key signal.",
       "en": "First, write her student number on the form.",
       "level": "N1",
       "id": "d1124-35"
@@ -1072,7 +1072,7 @@
         "資料を二十二部コピーする"
       ],
       "answer": 2,
-      "exp": "女の人が「それより先に」グラフの差し替えを頼み、「まずそれ（田中さんのメール）を見てみて」と言っている。コピーはグラフを直したあと。", "expR": "{女|おんな}の{人|ひと}が「それより{先|さき}に」グラフの{差|さ}し{替|か}えを{頼|たの}み、「まずそれ（{田中|たなか}さんのメール）を{見|み}てみて」と{言|い}っている。コピーはグラフを{直|なお}したあと。",
+      "exp": "女の人が「それより先に」グラフの差し替えを頼み、「まずそれ（田中さんのメール）を見てみて」と言っている。コピーはグラフを直したあと。", "expR": "{女|おんな}の{人|ひと}が「それより{先|さき}に」グラフの{差|さ}し{替|か}えを{頼|たの}み、「まずそれ（{田中|たなか}さんのメール）を{見|み}てみて」と{言|い}っている。コピーはグラフを{直|なお}したあと。", "enx": "When he offers to copy two more, she says 'before that' the graph on page 3 needs the latest numbers, and to first look at the email from Tanaka in accounting. So choice 3. Copying happens only after the graph is fixed, and he doesn't call Tanaka. Tip: それより先に and まず both point to the first step.",
       "en": "First, check the latest data in the email.",
       "level": "N1",
       "id": "d1124-36"

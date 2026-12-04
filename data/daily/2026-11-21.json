@@ -226,7 +226,7 @@
       "level": "N1",
       "tags": ["頓挫"],
       "q": "資金が集まらず、映画の撮影は半ばで__頓挫__したままだ。",
-      "exp": "頓挫＝とんざ（途中で行き詰まること）。前に選んだ「とんざつ」は存在しない読み。「挫」は「挫折（ざせつ）」の「ざ」で、「つ」はつかない。", "expR": "{頓挫|とんざ}＝とんざ（{途中|とちゅう}で{行|い}き{詰|づ}まること）。{前|まえ}に{選|えら}んだ「とんざつ」は{存在|そんざい}しない{読|よ}み。「挫」は「{挫折|ざせつ}（ざせつ）」の「ざ」で、「つ」はつかない。",
+      "exp": "頓挫＝とんざ（途中で行き詰まること）。前に選んだ「とんざつ」は存在しない読み。「挫」は「挫折（ざせつ）」の「ざ」で、「つ」はつかない。", "expR": "{頓挫|とんざ}＝とんざ（{途中|とちゅう}で{行|い}き{詰|づ}まること）。{前|まえ}に{選|えら}んだ「とんざつ」は{存在|そんざい}しない{読|よ}み。「挫」は「{挫折|ざせつ}（ざせつ）」の「ざ」で、「つ」はつかない。", "enx": "頓挫 is read とんざ: to stall or break down midway. とんざつ is not a reading; 挫 is the ざ of 挫折 (ざせつ), with no つ. とうざ and とんさ get a sound wrong. Hook: 頓挫 and 挫折 share the 挫 of failing partway.",
       "en": "The film shoot stalled halfway because funding never came together.",
       "choices": ["とんざつ", "とうざ", "とんさ", "とんざ"],
       "answer": 3
@@ -237,7 +237,7 @@
       "level": "N1",
       "tags": ["督促"],
       "q": "家賃の支払いが二か月遅れ、管理会社から__督促__の電話がかかってきた。",
-      "exp": "督促＝とくそく（早くするよう強く求めること）。「督」は「監督（かんとく）」の「とく」。前に選んだ「しゅくそく」は「祝・縮」の音と混ざった誤り。", "expR": "{督促|とくそく}＝とくそく（{早|はや}くするよう{強|つよ}く{求|もと}めること）。「{督|とく}」は「{監督|かんとく}（かんとく）」の「とく」。{前|まえ}に{選|えら}んだ「しゅくそく」は「{祝|しゅく}・{縮|ちぢみ}」の{音|おと}と{混|ま}ざった{誤|あやま}り。",
+      "exp": "督促＝とくそく（早くするよう強く求めること）。「督」は「監督（かんとく）」の「とく」。前に選んだ「しゅくそく」は「祝・縮」の音と混ざった誤り。", "expR": "{督促|とくそく}＝とくそく（{早|はや}くするよう{強|つよ}く{求|もと}めること）。「{督|とく}」は「{監督|かんとく}（かんとく）」の「とく」。{前|まえ}に{選|えら}んだ「しゅくそく」は「{祝|しゅく}・{縮|ちぢみ}」の{音|おと}と{混|ま}ざった{誤|あやま}り。", "enx": "督促 is read とくそく: a firm demand to pay or act quickly. 督 is the とく of 監督 (かんとく). しゅくそく mixes in the sound of 祝 or 縮, and どくそく wrongly voices it. Hook: 督促 calls come when rent is overdue.",
       "en": "Two months behind on rent, I got a payment-demand call from the management company.",
       "choices": ["とくそく", "しゅくそく", "とくそう", "どくそく"],
       "answer": 0
@@ -248,7 +248,7 @@
       "level": "N1",
       "tags": ["促す"],
       "q": "駅員は、ホームで立ち止まっている乗客に、黄色い線の内側に下がるよう__促した__。",
-      "exp": "促す＝うながす（そうするように勧める）。前に選んだ「ほどこす」は「施す」の読み。「もよおす」は「催す」。", "expR": "{促|うなが}す＝うながす（そうするように{勧|すす}める）。{前|まえ}に{選|えら}んだ「ほどこす」は「{施|ほどこ}す」の{読|よ}み。「もよおす」は「{催|もよお}す」。",
+      "exp": "促す＝うながす（そうするように勧める）。前に選んだ「ほどこす」は「施す」の読み。「もよおす」は「催す」。", "expR": "{促|うなが}す＝うながす（そうするように{勧|すす}める）。{前|まえ}に{選|えら}んだ「ほどこす」は「{施|ほどこ}す」の{読|よ}み。「もよおす」は「{催|もよお}す」。", "enx": "促す is read うながす: to urge or prompt someone, here to step back behind the yellow line. ほどこす is 施す, もよおす is 催す, and うるおす is 潤す. Hook: 催促 (さいそく, pressing someone) uses 促 too.",
       "en": "The station attendant urged passengers to step back behind the yellow line.",
       "choices": ["ほどこした", "もよおした", "うながした", "うるおした"],
       "answer": 2
@@ -259,7 +259,7 @@
       "level": "N1",
       "tags": ["頑な"],
       "q": "祖父は、家族にどれだけ説得されても__頑なに__入院を拒んだ。",
-      "exp": "頑な＝かたくな（意地を張って考えを変えない）。「がんこ」は「頑固」と書いたときの読みで、「頑な」をそう読むことはできない。", "expR": "頑な＝かたくな（{意地|いじ}を{張|は}って{考|かんが}えを{変|か}えない）。「がんこ」は「{頑固|がんこ}」と{書|か}いたときの{読|よ}みで、「頑な」をそう{読|よ}むことはできない。",
+      "exp": "頑な＝かたくな（意地を張って考えを変えない）。「がんこ」は「頑固」と書いたときの読みで、「頑な」をそう読むことはできない。", "expR": "頑な＝かたくな（{意地|いじ}を{張|は}って{考|かんが}えを{変|か}えない）。「がんこ」は「{頑固|がんこ}」と{書|か}いたときの{読|よ}みで、「頑な」をそう{読|よ}むことはできない。", "enx": "頑なに is read かたくなに: stubbornly, refusing to budge. がんこ is the reading for 頑固, not for 頑な. がんなに and かたきなに are not words. Hook: 頑な = かたい (hard-headed).",
       "en": "Grandpa stubbornly refused to be hospitalized, however hard the family pleaded.",
       "choices": ["がんなに", "かたくなに", "がんこに", "かたきなに"],
       "answer": 1
@@ -270,7 +270,7 @@
       "level": "N1",
       "tags": ["まちまち"],
       "q": "会議の開始時刻についての認識が参加者ごとに（　　）だったため、全員がそろうまで三十分もかかった。",
-      "exp": "まちまち＝それぞれ違っていてそろわない。人によって認識が違っていたから、全員がそろうのに時間がかかった。前に選んだ「ありきたり」は“平凡でよくある”で、時間がかかった理由にならない。「まばら」は人や物がすき間だらけの様子。", "expR": "まちまち＝それぞれ{違|ちが}っていてそろわない。{人|ひと}によって{認識|にんしき}が{違|ちが}っていたから、{全員|ぜんいん}がそろうのに{時間|じかん}がかかった。{前|まえ}に{選|えら}んだ「ありきたり」は“{平凡|へいぼん}でよくある”で、{時間|じかん}がかかった{理由|りゆう}にならない。「まばら」は{人|ひと}や{物|もの}がすき{間|ま}だらけの{様子|ようす}。",
+      "exp": "まちまち＝それぞれ違っていてそろわない。人によって認識が違っていたから、全員がそろうのに時間がかかった。前に選んだ「ありきたり」は“平凡でよくある”で、時間がかかった理由にならない。「まばら」は人や物がすき間だらけの様子。", "expR": "まちまち＝それぞれ{違|ちが}っていてそろわない。{人|ひと}によって{認識|にんしき}が{違|ちが}っていたから、{全員|ぜんいん}がそろうのに{時間|じかん}がかかった。{前|まえ}に{選|えら}んだ「ありきたり」は“{平凡|へいぼん}でよくある”で、{時間|じかん}がかかった{理由|りゆう}にならない。「まばら」は{人|ひと}や{物|もの}がすき{間|ま}だらけの{様子|ようす}。", "enx": "まちまち means each person had a different idea, so it took 30 minutes for everyone to gather. ありきたり (commonplace) wouldn't explain the delay. まばら describes sparse scattering, and わずか means slight. Hook: 人ごとにまちまち = different for each person.",
       "en": "Everyone had a different idea of the start time, so it took 30 minutes for all to gather.",
       "choices": ["ありきたり", "まちまち", "まばら", "わずか"],
       "answer": 1
@@ -281,7 +281,7 @@
       "level": "N1",
       "tags": ["まばら"],
       "q": "平日の昼間の映画館は客が（　　）で、好きな席を選ぶことができた。",
-      "exp": "まばら＝人や物が少なく、あちこちにすき間がある様子。だから好きな席を選べた。「まちまち」は“それぞれ違う”で、人の数の少なさは表せない。「ぎっしり」は逆。", "expR": "まばら＝{人|ひと}や{物|もの}が{少|すく}なく、あちこちにすき{間|ま}がある{様子|ようす}。だから{好|す}きな{席|せき}を{選|えら}べた。「まちまち」は“それぞれ{違|ちが}う”で、{人|ひと}の{数|かず}の{少|すく}なさは{表|あらわ}せない。「ぎっしり」は{逆|ぎゃく}。",
+      "exp": "まばら＝人や物が少なく、あちこちにすき間がある様子。だから好きな席を選べた。「まちまち」は“それぞれ違う”で、人の数の少なさは表せない。「ぎっしり」は逆。", "expR": "まばら＝{人|ひと}や{物|もの}が{少|すく}なく、あちこちにすき{間|ま}がある{様子|ようす}。だから{好|す}きな{席|せき}を{選|えら}べた。「まちまち」は“それぞれ{違|ちが}う”で、{人|ひと}の{数|かず}の{少|すく}なさは{表|あらわ}せない。「ぎっしり」は{逆|ぎゃく}。", "enx": "まばら means sparse, with only a few people here and there, which is why any seat was available. まちまち means varied and doesn't describe numbers. ちぐはぐ means mismatched, and ぎっしり (packed) is the opposite. Hook: 客がまばら = customers few and far between.",
       "en": "The cinema was nearly empty on a weekday afternoon, so I could pick any seat.",
       "choices": ["まちまち", "ちぐはぐ", "まばら", "ぎっしり"],
       "answer": 2
@@ -292,7 +292,7 @@
       "level": "N1",
       "tags": ["キャパシティ"],
       "q": "新しい市民ホールは（　　）が二千人と、市内で最も大きい。",
-      "exp": "キャパシティ＝収容できる人数・量。「二千人」と合う。前に選んだ「ポテンシャル」は“潜在的な能力・可能性”で、人数は表さない。", "expR": "キャパシティ＝{収容|しゅうよう}できる{人数|にんずう}・{量|りょう}。「{二|に}{千|せん}{人|にん}」と{合|あ}う。{前|まえ}に{選|えら}んだ「ポテンシャル」は“{潜在|せんざい}{的|てき}な{能力|のうりょく}・{可能|かのう}{性|せい}”で、{人数|にんずう}は{表|あらわ}さない。",
+      "exp": "キャパシティ＝収容できる人数・量。「二千人」と合う。前に選んだ「ポテンシャル」は“潜在的な能力・可能性”で、人数は表さない。", "expR": "キャパシティ＝{収容|しゅうよう}できる{人数|にんずう}・{量|りょう}。「{二|に}{千|せん}{人|にん}」と{合|あ}う。{前|まえ}に{選|えら}んだ「ポテンシャル」は“{潜在|せんざい}{的|てき}な{能力|のうりょく}・{可能|かのう}{性|せい}”で、{人数|にんずう}は{表|あらわ}さない。", "enx": "キャパシティ means the maximum number a place can hold, matching 'two thousand people'. ポテンシャル means potential ability, not seat count. ボリューム is volume, and スペース is space but isn't used with a headcount like this. Hook: キャパ二千人 = holds 2,000.",
       "en": "The new civic hall seats 2,000, the largest in the city.",
       "choices": ["ポテンシャル", "キャパシティ", "ボリューム", "スペース"],
       "answer": 1
@@ -303,7 +303,7 @@
       "level": "N1",
       "tags": ["いっそ"],
       "q": "毎日満員電車で一時間かけて通うくらいなら、__いっそ__会社の近くに引っ越そうかと思う。",
-      "exp": "いっそ＝中途半端にせず、思い切って。前に選んだ「ろくに」は「ろくに〜ない」と否定で使う語。「せめて」は“最低限”、「とりあえず」は“ひとまず”で意味が違う。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}にせず、{思|おも}い{切|き}って。{前|まえ}に{選|えら}んだ「ろくに」は「ろくに〜ない」と{否定|ひてい}で{使|つか}う{語|かたり}。「せめて」は“{最低限|さいていげん}”、「とりあえず」は“ひとまず”で{意味|いみ}が{違|ちが}う。",
+      "exp": "いっそ＝中途半端にせず、思い切って。前に選んだ「ろくに」は「ろくに〜ない」と否定で使う語。「せめて」は“最低限”、「とりあえず」は“ひとまず”で意味が違う。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}にせず、{思|おも}い{切|き}って。{前|まえ}に{選|えら}んだ「ろくに」は「ろくに〜ない」と{否定|ひてい}で{使|つか}う{語|かたり}。「せめて」は“{最低限|さいていげん}”、「とりあえず」は“ひとまず”で{意味|いみ}が{違|ちが}う。", "enx": "いっそ means 'rather than putting up with a half-measure, boldly', so 思い切って fits: rather than commuting an hour daily, just move. ろくに needs a negative. せめて means 'at least', and とりあえず means 'for now'. Hook: くらいなら、いっそ = if it's that bad, go all the way.",
       "en": "Rather than an hour on a packed train daily, I might just move near the office.",
       "choices": ["ろくに", "せめて", "思い切って", "とりあえず"],
       "answer": 2
@@ -314,7 +314,7 @@
       "level": "N1",
       "tags": ["〜を限りに"],
       "q": "長年チームを支えてきた田中選手は、今シーズン（　　）現役を引退すると発表した。",
-      "exp": "〜を限りに＝その時を最後に、続けてきたことをやめる。「引退する」と合う。前に選んだ「を皮切りに」は“〜を始まりとして次々に”で、意味が逆。", "expR": "〜を{限|かぎ}りに＝その{時|とき}を{最後|さいご}に、{続|つづ}けてきたことをやめる。「{引退|いんたい}する」と{合|あ}う。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は“〜を{始|はじ}まりとして{次々|つぎつぎ}に”で、{意味|いみ}が{逆|ぎゃく}。",
+      "exp": "〜を限りに＝その時を最後に、続けてきたことをやめる。「引退する」と合う。前に選んだ「を皮切りに」は“〜を始まりとして次々に”で、意味が逆。", "expR": "〜を{限|かぎ}りに＝その{時|とき}を{最後|さいご}に、{続|つづ}けてきたことをやめる。「{引退|いんたい}する」と{合|あ}う。{前|まえ}に{選|えら}んだ「を{皮切|かわき}りに」は“〜を{始|はじ}まりとして{次々|つぎつぎ}に”で、{意味|いみ}が{逆|ぎゃく}。", "enx": "〜を限りに means 'with ~ as the last', ending something long continued, which fits retiring after this season. を皮切りに means starting with, the opposite. をめぐって means 'concerning', and をおいて means 'except'. Hook: 今シーズンを限りに引退 = this season is his last.",
       "en": "Veteran player Tanaka announced he will retire at the end of this season.",
       "choices": ["を皮切りに", "をめぐって", "をおいて", "を限りに"],
       "answer": 3
@@ -325,7 +325,7 @@
       "level": "N1",
       "tags": ["〜がてら"],
       "q": "天気がいいので、散歩（　　）駅前の本屋まで行ってきた。",
-      "exp": "〜がてら＝〜するついでに、別のこともする（一回の行動）。前に選んだ「かたわら」は「名詞＋の＋かたわら」で、仕事と趣味など長く並行する活動に使う。", "expR": "〜がてら＝〜するついでに、{別|べつ}のこともする（{一|いち}{回|かい}の{行動|こうどう}）。{前|まえ}に{選|えら}んだ「かたわら」は「{名詞|めいし}＋の＋かたわら」で、{仕事|しごと}と{趣味|しゅみ}など{長|なが}く{並行|へいこう}する{活動|かつどう}に{使|つか}う。",
+      "exp": "〜がてら＝〜するついでに、別のこともする（一回の行動）。前に選んだ「かたわら」は「名詞＋の＋かたわら」で、仕事と趣味など長く並行する活動に使う。", "expR": "〜がてら＝〜するついでに、{別|べつ}のこともする（{一|いち}{回|かい}の{行動|こうどう}）。{前|まえ}に{選|えら}んだ「かたわら」は「{名詞|めいし}＋の＋かたわら」で、{仕事|しごと}と{趣味|しゅみ}など{長|なが}く{並行|へいこう}する{活動|かつどう}に{使|つか}う。", "enx": "〜がてら means doing one thing and taking care of another on the same outing, a single action: a stroll to the bookstore. かたわら (名詞+のかたわら) is for long-running parallel activities like work and a hobby. ながらに means 'while remaining', and とともに means 'together with'. Hook: 散歩がてら = while out for a walk.",
       "en": "The weather was nice, so I walked to the bookstore by the station as a stroll.",
       "choices": ["かたわら", "がてら", "ながらに", "とともに"],
       "answer": 1
@@ -336,7 +336,7 @@
       "level": "N1",
       "tags": ["〜まみれ"],
       "q": "子どもたちは雨上がりの公園で遊んで、全身泥（　　）になって帰ってきた。",
-      "exp": "〜まみれ＝表面に汚いものがべったりついている。「泥まみれ」。前に選んだ「ぐるみ」は“全体で”（家族ぐるみ）で、汚れは表さない。", "expR": "〜まみれ＝{表面|ひょうめん}に{汚|きたな}いものがべったりついている。「{泥|どろ}まみれ」。{前|まえ}に{選|えら}んだ「ぐるみ」は“{全体|ぜんたい}で”（{家族|かぞく}ぐるみ）で、{汚|よご}れは{表|あらわ}さない。",
+      "exp": "〜まみれ＝表面に汚いものがべったりついている。「泥まみれ」。前に選んだ「ぐるみ」は“全体で”（家族ぐるみ）で、汚れは表さない。", "expR": "〜まみれ＝{表面|ひょうめん}に{汚|きたな}いものがべったりついている。「{泥|どろ}まみれ」。{前|まえ}に{選|えら}んだ「ぐるみ」は“{全体|ぜんたい}で”（{家族|かぞく}ぐるみ）で、{汚|よご}れは{表|あらわ}さない。", "enx": "〜まみれ means covered all over in something dirty, so 泥まみれ fits kids coming back from a muddy park. ぐるみ means 'as a whole' (家族ぐるみ) and doesn't express dirt. ずくめ means 'nothing but', and がち means 'tend to'. Hook: 泥まみれ, 汗まみれ, 血まみれ.",
       "en": "The kids came home covered in mud after playing in the park after the rain.",
       "choices": ["ぐるみ", "ずくめ", "まみれ", "がち"],
       "answer": 2
@@ -350,7 +350,7 @@
       "choices": ["吸うのを", "その日", "たばこを", "を限りに"],
       "order": [1, 3, 2, 0],
       "answer": 2,
-      "exp": "正しい順：その日／を限りに／たばこを／吸うのを。★（3番目）は「たばこを」。「その日を限りに」＝その日を最後に。", "expR": "{正|ただ}しい{順|じゅん}：その{日|ひ}／を{限|かぎ}りに／たばこを／{吸|す}うのを。★（3{番目|ばんめ}）は「たばこを」。「その{日|ひ}を{限|かぎ}りに」＝その{日|ひ}を{最後|さいご}に。",
+      "exp": "正しい順：その日／を限りに／たばこを／吸うのを。★（3番目）は「たばこを」。「その日を限りに」＝その日を最後に。", "expR": "{正|ただ}しい{順|じゅん}：その{日|ひ}／を{限|かぎ}りに／たばこを／{吸|す}うのを。★（3{番目|ばんめ}）は「たばこを」。「その{日|ひ}を{限|かぎ}りに」＝その{日|ひ}を{最後|さいご}に。", "enx": "The order is その日 / を限りに / たばこを / 吸うのを, so the starred third slot is たばこを. その日を限りに means 'from that day on, never again'. Tip: を限りに needs a time noun before it, and 吸うのを must sit right before やめた.",
       "en": "Dad quit smoking from the very day the doctor warned him."
     },
     {
@@ -359,7 +359,7 @@
       "level": "N1",
       "tags": ["〜がらみ"],
       "q": "今回の汚職事件は、市の公共工事（　　）のものだと見られている。",
-      "exp": "〜がらみ＝〜に関係がある（多くは悪い話）。「公共工事がらみの汚職」。「ぐるみ」は“全体で”、「まみれ」は“汚れがついている”で合わない。", "expR": "〜がらみ＝〜に{関係|かんけい}がある（{多|おお}くは{悪|わる}い{話|はなし}）。「{公共|こうきょう}{工事|こうじ}がらみの{汚職|おしょく}」。「ぐるみ」は“{全体|ぜんたい}で”、「まみれ」は“{汚|よご}れがついている”で{合|あ}わない。",
+      "exp": "〜がらみ＝〜に関係がある（多くは悪い話）。「公共工事がらみの汚職」。「ぐるみ」は“全体で”、「まみれ」は“汚れがついている”で合わない。", "expR": "〜がらみ＝〜に{関係|かんけい}がある（{多|おお}くは{悪|わる}い{話|はなし}）。「{公共|こうきょう}{工事|こうじ}がらみの{汚職|おしょく}」。「ぐるみ」は“{全体|ぜんたい}で”、「まみれ」は“{汚|よご}れがついている”で{合|あ}わない。", "enx": "〜がらみ means 'connected to', usually something shady: 公共工事がらみの汚職 (corruption tied to public works). ぐるみ means 'as a whole group', まみれ means smeared with dirt, and ずくめ means 'nothing but'. Hook: がらみ comes from 絡む (to be entangled).",
       "en": "The corruption case is believed to be tied to the city’s public works.",
       "choices": ["がらみ", "ぐるみ", "まみれ", "ずくめ"],
       "answer": 0
@@ -370,7 +370,7 @@
       "level": "N1",
       "tags": ["〜ずとも"],
       "q": "これくらい簡単な料理なら、レシピを（　　）作れる。",
-      "exp": "〜ずとも＝〜しなくても。「見ずとも作れる」。「見ずには」は後ろに「いられない」などが必要。「見ないまでも」は“〜しないとしても、せめて”で文が続かない。", "expR": "〜ずとも＝〜しなくても。「{見|み}ずとも{作|つく}れる」。「{見|み}ずには」は{後|うし}ろに「いられない」などが{必要|ひつよう}。「{見|み}ないまでも」は“〜しないとしても、せめて”で{文|ぶん}が{続|つづ}かない。",
+      "exp": "〜ずとも＝〜しなくても。「見ずとも作れる」。「見ずには」は後ろに「いられない」などが必要。「見ないまでも」は“〜しないとしても、せめて”で文が続かない。", "expR": "〜ずとも＝〜しなくても。「{見|み}ずとも{作|つく}れる」。「{見|み}ずには」は{後|うし}ろに「いられない」などが{必要|ひつよう}。「{見|み}ないまでも」は“〜しないとしても、せめて”で{文|ぶん}が{続|つづ}かない。", "enx": "〜ずとも means 'even without doing ~': 見ずとも作れる (can make it without looking). 見ずには needs いられない or something similar after it. 見ないまでも means 'even if not ~, at least', and 見ようにも means 'even if I wanted to look, I couldn't'. Hook: ずとも = なくても in formal style.",
       "en": "A dish this easy, I can make without looking at a recipe.",
       "choices": ["見ずには", "見ないまでも", "見ようにも", "見ずとも"],
       "answer": 3
@@ -381,7 +381,7 @@
       "level": "N1",
       "tags": ["〜であろうと"],
       "q": "たとえ相手が社長（　　）、間違っていることは間違っていると言うべきだ。",
-      "exp": "〜であろうと＝たとえ〜でも関係なく。「たとえ」と呼応する。「であるからには」は“〜である以上”、「であるまいし」は“〜ではないのだから”で、「たとえ」と合わない。", "expR": "〜であろうと＝たとえ〜でも{関係|かんけい}なく。「たとえ」と{呼応|こおう}する。「であるからには」は“〜である{以上|いじょう}”、「であるまいし」は“〜ではないのだから”で、「たとえ」と{合|あ}わない。",
+      "exp": "〜であろうと＝たとえ〜でも関係なく。「たとえ」と呼応する。「であるからには」は“〜である以上”、「であるまいし」は“〜ではないのだから”で、「たとえ」と合わない。", "expR": "〜であろうと＝たとえ〜でも{関係|かんけい}なく。「たとえ」と{呼応|こおう}する。「であるからには」は“〜である{以上|いじょう}”、「であるまいし」は“〜ではないのだから”で、「たとえ」と{合|あ}わない。", "enx": "〜であろうと means 'no matter if it's ~', and pairs with たとえ: even if it's the president. であるからには means 'since it is ~', であればこそ means 'precisely because it is', and であるまいし means 'it's not as if ~'. Hook: たとえ…であろうと = even if.",
       "en": "Even if it’s the president, you should say what’s wrong is wrong.",
       "choices": ["であるからには", "であろうと", "であればこそ", "であるまいし"],
       "answer": 1
@@ -392,7 +392,7 @@
       "level": "N1",
       "tags": ["〜を前提に"],
       "q": "二人は結婚（　　）付き合っているそうだ。",
-      "exp": "〜を前提に＝〜を条件・出発点として。「結婚を前提に付き合う」は決まった言い方。「を皮切りに」は“始まりとして”、「をよそに」は“〜を気にせず”で合わない。", "expR": "〜を{前提|ぜんてい}に＝〜を{条件|じょうけん}・{出発|しゅっぱつ}{点|てん}として。「{結婚|けっこん}を{前提|ぜんてい}に{付|つ}き{合|あ}う」は{決|き}まった{言|い}い{方|かた}。「を{皮切|かわき}りに」は“{始|はじ}まりとして”、「をよそに」は“〜を{気|き}にせず”で{合|あ}わない。",
+      "exp": "〜を前提に＝〜を条件・出発点として。「結婚を前提に付き合う」は決まった言い方。「を皮切りに」は“始まりとして”、「をよそに」は“〜を気にせず”で合わない。", "expR": "〜を{前提|ぜんてい}に＝〜を{条件|じょうけん}・{出発|しゅっぱつ}{点|てん}として。「{結婚|けっこん}を{前提|ぜんてい}に{付|つ}き{合|あ}う」は{決|き}まった{言|い}い{方|かた}。「を{皮切|かわき}りに」は“{始|はじ}まりとして”、「をよそに」は“〜を{気|き}にせず”で{合|あ}わない。", "enx": "〜を前提に means 'on the premise of ~', and 結婚を前提に付き合う (dating with marriage in mind) is a fixed phrase. を皮切りに means starting with, を限りに means ending with, and をよそに means ignoring. Hook: 前提 = premise.",
       "en": "I hear the two of them are dating with marriage in mind.",
       "choices": ["を皮切りに", "を限りに", "を前提に", "をよそに"],
       "answer": 2
@@ -406,7 +406,7 @@
       "choices": ["ただの", "私に", "焼き直し", "言わせれば"],
       "order": [1, 3, 0, 2],
       "answer": 0,
-      "exp": "正しい順：私に／言わせれば／ただの／焼き直し。★（3番目）は「ただの」。「私に言わせれば」＝私の意見では。", "expR": "{正|ただ}しい{順|じゅん}：{私|わたし}に／{言|い}わせれば／ただの／{焼|や}き{直|なお}し。★（3{番目|ばんめ}）は「ただの」。「{私|わたし}に{言|い}わせれば」＝{私|わたし}の{意見|いけん}では。",
+      "exp": "正しい順：私に／言わせれば／ただの／焼き直し。★（3番目）は「ただの」。「私に言わせれば」＝私の意見では。", "expR": "{正|ただ}しい{順|じゅん}：{私|わたし}に／{言|い}わせれば／ただの／{焼|や}き{直|なお}し。★（3{番目|ばんめ}）は「ただの」。「{私|わたし}に{言|い}わせれば」＝{私|わたし}の{意見|いけん}では。", "enx": "The order is 私に / 言わせれば / ただの / 焼き直し, so the starred third slot is ただの. 私に言わせれば means 'if you ask me', and 焼き直し means a rehash. Tip: 私に and 言わせれば always stick together, and ただの must come right before a noun.",
       "en": "Critics rave about the film, but if you ask me it’s just a rehash."
     },
     {
@@ -415,7 +415,7 @@
       "level": "N1",
       "tags": ["補償"],
       "q": "工事の騒音による被害について、住民は建設会社に__補償__を求めた。",
-      "exp": "補償＝ほしょう（損害をお金などでうめ合わせること）。同じ読みの「保障（権利を守る）」「保証（確かだと請け合う）」と、漢字の意味で区別する。", "expR": "{補償|ほしょう}＝ほしょう（{損害|そんがい}をお{金|かね}などでうめ{合|あ}わせること）。{同|おな}じ{読|よ}みの「{保障|ほしょう}（{権利|けんり}を{守|まも}る）」「{保証|ほしょう}（{確|たし}かだと{請|う}け{合|あ}う）」と、{漢字|かんじ}の{意味|いみ}で{区別|くべつ}する。",
+      "exp": "補償＝ほしょう（損害をお金などでうめ合わせること）。同じ読みの「保障（権利を守る）」「保証（確かだと請け合う）」と、漢字の意味で区別する。", "expR": "{補償|ほしょう}＝ほしょう（{損害|そんがい}をお{金|かね}などでうめ{合|あ}わせること）。{同|おな}じ{読|よ}みの「{保障|ほしょう}（{権利|けんり}を{守|まも}る）」「{保証|ほしょう}（{確|たし}かだと{請|う}け{合|あ}う）」と、{漢字|かんじ}の{意味|いみ}で{区別|くべつ}する。", "enx": "補償 is read ほしょう: compensation for damage, often money. Tell it apart from its homophones 保障 (guarantee rights or security) and 保証 (vouch for, warranty) by the kanji meaning. ほうしょう stretches the vowel wrongly. Hook: 補 = make up for (補う), so 補償 makes up for loss.",
       "en": "Residents demanded compensation from the builder for construction noise.",
       "choices": ["ほうしょう", "ほしょう", "ふしょう", "ほそう"],
       "answer": 1
@@ -426,7 +426,7 @@
       "level": "N1",
       "tags": ["不審"],
       "q": "深夜、マンションの前を__不審__な男がうろうろしていた。",
-      "exp": "不審＝ふしん（様子がおかしく疑わしい）。同じ読みの「不振（成績がふるわない）」と混同しない。「ふじん」は「婦人・夫人」。", "expR": "{不審|ふしん}＝ふしん（{様子|ようす}がおかしく{疑|うたが}わしい）。{同|おな}じ{読|よ}みの「{不振|ふしん}（{成績|せいせき}がふるわない）」と{混同|こんどう}しない。「ふじん」は「{婦人|ふじん}・{夫人|ふじん}」。",
+      "exp": "不審＝ふしん（様子がおかしく疑わしい）。同じ読みの「不振（成績がふるわない）」と混同しない。「ふじん」は「婦人・夫人」。", "expR": "{不審|ふしん}＝ふしん（{様子|ようす}がおかしく{疑|うたが}わしい）。{同|おな}じ{読|よ}みの「{不振|ふしん}（{成績|せいせき}がふるわない）」と{混同|こんどう}しない。「ふじん」は「{婦人|ふじん}・{夫人|ふじん}」。", "enx": "不審 is read ふしん: suspicious, odd-looking. Don't confuse it with 不振 (also ふしん, slump in performance). ふじん is 婦人 or 夫人, and ぶしん voices it wrongly. Hook: 審 is in 審査 (inspection); 不審 = fails inspection.",
       "en": "Late at night a suspicious man was loitering outside the apartment building.",
       "choices": ["ふじん", "ぶしん", "ふしん", "ふしみ"],
       "answer": 2
@@ -437,7 +437,7 @@
       "level": "N1",
       "tags": ["追及"],
       "q": "記者会見で、記者たちは大臣の責任を厳しく（　　）した。",
-      "exp": "責任・罪を問いただすのは「追及」。「追究」は真理や原因を深く調べること、「追求」は利益や幸福を求めること。「追跡」は逃げるものを追いかけること。", "expR": "{責任|せきにん}・{罪|つみ}を{問|と}いただすのは「{追及|ついきゅう}」。「{追究|ついきゅう}」は{真理|しんり}や{原因|げんいん}を{深|ふか}く{調|しら}べること、「{追求|ついきゅう}」は{利益|りえき}や{幸福|こうふく}を{求|もと}めること。「{追跡|ついせき}」は{逃|に}げるものを{追|お}いかけること。",
+      "exp": "責任・罪を問いただすのは「追及」。「追究」は真理や原因を深く調べること、「追求」は利益や幸福を求めること。「追跡」は逃げるものを追いかけること。", "expR": "{責任|せきにん}・{罪|つみ}を{問|と}いただすのは「{追及|ついきゅう}」。「{追究|ついきゅう}」は{真理|しんり}や{原因|げんいん}を{深|ふか}く{調|しら}べること、「{追求|ついきゅう}」は{利益|りえき}や{幸福|こうふく}を{求|もと}めること。「{追跡|ついせき}」は{逃|に}げるものを{追|お}いかけること。", "enx": "追及 (ついきゅう) is used for pressing someone on responsibility or guilt, so 責任を追及する fits. 追究 is investigating truth or causes deeply, 追求 is pursuing profit or happiness, and 追跡 is chasing something that flees. Hook: 及 = reach; you chase until the blame reaches the person.",
       "en": "At the press conference, reporters grilled the minister over his responsibility.",
       "choices": ["追究", "追求", "追跡", "追及"],
       "answer": 3
@@ -448,7 +448,7 @@
       "level": "N1",
       "tags": ["精算"],
       "q": "乗り越した分の運賃は、降りる駅の（　　）機で払ってください。",
-      "exp": "料金の過不足を計算して払うのは「精算」（精算機）。「清算」は借金や関係をすっかり片づけること。「決算」は会社が一定期間の収支をまとめること。", "expR": "{料金|りょうきん}の{過不足|かふそく}を{計算|けいさん}して{払|はら}うのは「{精算|せいさん}」（{精算|せいさん}{機|き}）。「{清算|せいさん}」は{借金|しゃっきん}や{関係|かんけい}をすっかり{片|かた}づけること。「{決算|けっさん}」は{会社|かいしゃ}が{一定|いってい}{期間|きかん}の{収支|しゅうし}をまとめること。",
+      "exp": "料金の過不足を計算して払うのは「精算」（精算機）。「清算」は借金や関係をすっかり片づけること。「決算」は会社が一定期間の収支をまとめること。", "expR": "{料金|りょうきん}の{過不足|かふそく}を{計算|けいさん}して{払|はら}うのは「{精算|せいさん}」（{精算|せいさん}{機|き}）。「{清算|せいさん}」は{借金|しゃっきん}や{関係|かんけい}をすっかり{片|かた}づけること。「{決算|けっさん}」は{会社|かいしゃ}が{一定|いってい}{期間|きかん}の{収支|しゅうし}をまとめること。", "enx": "精算 (せいさん) means calculating and paying the exact difference in a fare, so 精算機 (fare-adjustment machine) fits. 清算 means settling debts or a relationship completely. 決算 is a company's financial closing, and 計算 is just calculation. Hook: 精 = precise; pay the precise amount.",
       "en": "Pay the extra fare for riding past your stop at the fare-adjustment machine.",
       "choices": ["清算", "精算", "決算", "計算"],
       "answer": 1
@@ -459,7 +459,7 @@
       "level": "N1",
       "tags": ["態勢"],
       "q": "態勢",
-      "exp": "態勢＝物事に対応するための準備・構え。「受け入れ態勢」が典型。体の姿勢なら「体勢」、国や組織の仕組みなら「体制」、体そのものは「体」。", "expR": "{態勢|たいせい}＝{物事|ものごと}に{対応|たいおう}するための{準備|じゅんび}・{構|かま}え。「{受|う}け{入|い}れ{態勢|たいせい}」が{典型|てんけい}。{体|からだ}の{姿勢|しせい}なら「{体勢|たいせい}」、{国|くに}や{組織|そしき}の{仕組|しく}みなら「{体制|たいせい}」、{体|からだ}そのものは「{体|からだ}」。",
+      "exp": "態勢＝物事に対応するための準備・構え。「受け入れ態勢」が典型。体の姿勢なら「体勢」、国や組織の仕組みなら「体制」、体そのものは「体」。", "expR": "{態勢|たいせい}＝{物事|ものごと}に{対応|たいおう}するための{準備|じゅんび}・{構|かま}え。「{受|う}け{入|い}れ{態勢|たいせい}」が{典型|てんけい}。{体|からだ}の{姿勢|しせい}なら「{体勢|たいせい}」、{国|くに}や{組織|そしき}の{仕組|しく}みなら「{体制|たいせい}」、{体|からだ}そのものは「{体|からだ}」。", "enx": "態勢 (たいせい) means readiness or preparedness to deal with something, and 受け入れ態勢 is the typical phrase, so choice 3. A body posture is 体勢 (choice 1), a political or organizational system is 体制 (choice 2), and choice 4 is about the body itself. Hook: 態 = attitude; 態勢 = standing ready.",
       "en": "With a typhoon approaching, the city added staff and set up 24-hour readiness to take people in.",
       "choices": [
         "彼は、ソファーに寝転んだ楽な態勢でテレビを見ていた。",
@@ -477,7 +477,7 @@
       "tags": ["筆者の主張"],
       "passage": "rd-s39",
       "q": "筆者の考えに合うのはどれか。",
-      "exp": "「本当に問われるべきなのは、報告してきた人をまず責めるような職場の雰囲気のほうではないだろうか」とある。「本人の責任感のなさに求める人は多い。だが」と、1の考えは否定している。", "expR": "「{本当|ほんとう}に{問|と}われるべきなのは、{報告|ほうこく}してきた{人|ひと}をまず{責|せ}めるような{職場|しょくば}の{雰囲気|ふんいき}のほうではないだろうか」とある。「{本人|ほんにん}の{責任|せきにん}{感|かん}のなさに{求|もと}める{人|ひと}は{多|おお}い。だが」と、1の{考|かんが}えは{否定|ひてい}している。",
+      "exp": "「本当に問われるべきなのは、報告してきた人をまず責めるような職場の雰囲気のほうではないだろうか」とある。「本人の責任感のなさに求める人は多い。だが」と、1の考えは否定している。", "expR": "「{本当|ほんとう}に{問|と}われるべきなのは、{報告|ほうこく}してきた{人|ひと}をまず{責|せ}めるような{職場|しょくば}の{雰囲気|ふんいき}のほうではないだろうか」とある。「{本人|ほんにん}の{責任|せきにん}{感|かん}のなさに{求|もと}める{人|ひと}は{多|おお}い。だが」と、1の{考|かんが}えは{否定|ひてい}している。", "enx": "The writer asks whether the real issue isn't a workplace atmosphere that first blames whoever reports a mistake. That's choice 3. Choice 1 is the view many people hold, which the writer rejects with だが. Choices 2 and 4 aren't argued. Tip: 〜のほうではないだろうか is the writer's real claim.",
       "en": "Late reporting stems from workplaces that blame whoever reports.",
       "evidence": {
         "quote": "本当に問われるべきなのは、報告してきた人をまず責めるような職場の雰囲気のほうではないだろうか",
@@ -503,7 +503,7 @@
       "tags": ["情報の読み取り"],
       "passage": "rd-s40",
       "q": "12月以降の出張の旅費精算について、正しいものはどれか。",
-      "exp": "「今後は社内システムからの申請のみ」「原本の提出は不要ですが…申請日から1年間は各自で保管してください」とある。紙の精算書が使えるのは11月30日までに終わった出張だけ。", "expR": "「{今後|こんご}は{社内|しゃない}システムからの{申請|しんせい}のみ」「{原本|げんぽん}の{提出|ていしゅつ}は{不要|ふよう}ですが…{申請|しんせい}{日|び}から1{年間|ねんかん}は{各自|かくじ}で{保管|ほかん}してください」とある。{紙|かみ}の{精算|せいさん}{書|しょ}が{使|つか}えるのは11{月|つき}30{日|にち}までに{終|お}わった{出張|しゅっちょう}だけ。",
+      "exp": "「今後は社内システムからの申請のみ」「原本の提出は不要ですが…申請日から1年間は各自で保管してください」とある。紙の精算書が使えるのは11月30日までに終わった出張だけ。", "expR": "「{今後|こんご}は{社内|しゃない}システムからの{申請|しんせい}のみ」「{原本|げんぽん}の{提出|ていしゅつ}は{不要|ふよう}ですが…{申請|しんせい}{日|び}から1{年間|ねんかん}は{各自|かくじ}で{保管|ほかん}してください」とある。{紙|かみ}の{精算|せいさん}{書|しょ}が{使|つか}えるのは11{月|つき}30{日|にち}までに{終|お}わった{出張|しゅっちょう}だけ。", "enx": "The notice says from now on only the in-house system can be used, and originals need not be submitted but must be kept by each person for one year. That's choice 3. Paper forms (1) only apply to trips finished by Nov 30. Sending originals (2) or images (4) isn't required. Tip: 不要ですが〜保管してください = no need to submit, but keep it.",
       "en": "Apply through the system and keep the original receipt yourself for a year.",
       "evidence": {
         "quote": "原本の提出は不要ですが、監査に備えて、申請日から1年間は各自で保管してください",
@@ -529,7 +529,7 @@
       "tags": ["下線部の意味"],
       "passage": "rd-m25",
       "q": "①「誠実な答え」とあるが、どのような答えか。",
-      "exp": "直前で「物事には例外や条件がつきもの」とし、「多くの場合はそうだが、この条件では当てはまらない」という説明を「誠実な答え」と呼んでいる。", "expR": "{直前|ちょくぜん}で「{物事|ものごと}には{例外|れいがい}や{条件|じょうけん}がつきもの」とし、「{多|おお}くの{場合|ばあい}はそうだが、この{条件|じょうけん}では{当|あ}てはまらない」という{説明|せつめい}を「{誠実|せいじつ}な{答|こた}え」と{呼|よ}んでいる。",
+      "exp": "直前で「物事には例外や条件がつきもの」とし、「多くの場合はそうだが、この条件では当てはまらない」という説明を「誠実な答え」と呼んでいる。", "expR": "{直前|ちょくぜん}で「{物事|ものごと}には{例外|れいがい}や{条件|じょうけん}がつきもの」とし、「{多|おお}くの{場合|ばあい}はそうだが、この{条件|じょうけん}では{当|あ}てはまらない」という{説明|せつめい}を「{誠実|せいじつ}な{答|こた}え」と{呼|よ}んでいる。", "enx": "Just before, the writer says things always come with exceptions and conditions, and calls an answer like 'usually yes, but not under this condition' an honest answer. That's choice 2. Choice 1, a confident one-word answer, is what the writer criticizes. Tip: 誠実 here means accurate, not simple.",
       "en": "An answer that keeps the exceptions and conditions to stay accurate.",
       "evidence": {
         "quote": "物事には例外や条件がつきものだとわかってくるからだ",
@@ -555,7 +555,7 @@
       "tags": ["筆者の主張"],
       "passage": "rd-m25",
       "q": "筆者は、専門家はどのように説明すべきだと考えているか。",
-      "exp": "「大切なのは…何が確かで何がまだわからないのかを分けて示すことだろう」。条件を並べすぎるのも、言い切るのも退けている。", "expR": "「{大切|たいせつ}なのは…{何|なに}が{確|たし}かで{何|なに}がまだわからないのかを{分|わ}けて{示|しめ}すことだろう」。{条件|じょうけん}を{並|なら}べすぎるのも、{言|い}い{切|き}るのも{退|しりぞ}けている。",
+      "exp": "「大切なのは…何が確かで何がまだわからないのかを分けて示すことだろう」。条件を並べすぎるのも、言い切るのも退けている。", "expR": "「{大切|たいせつ}なのは…{何|なに}が{確|たし}かで{何|なに}がまだわからないのかを{分|わ}けて{示|しめ}すことだろう」。{条件|じょうけん}を{並|なら}べすぎるのも、{言|い}い{切|き}るのも{退|しりぞ}けている。", "enx": "The writer says what matters is clearly separating what is certain from what is still unknown. That's choice 3. The writer rejects both piling on conditions (1) and squeezing everything into one phrase (2). Choice 4 isn't discussed. Tip: 大切なのは〜だろう marks the recommendation.",
       "en": "Separate what is certain from what is still unknown.",
       "evidence": {
         "quote": "何が確かで何がまだわからないのかを分けて示すことだろう",
@@ -581,7 +581,7 @@
       "tags": ["下線部の意味"],
       "passage": "rd-m25",
       "q": "②「受け手の側にも、そうした我慢が必要」とはどういうことか。",
-      "exp": "直前の「一言で言えないことを、一言で求めない」が「そうした我慢」の中身。続けて「わかりにくさに付き合う力」が必要だと述べている。", "expR": "{直前|ちょくぜん}の「{一言|ひとこと}で{言|い}えないことを、{一言|ひとこと}で{求|もと}めない」が「そうした{我慢|がまん}」の{中身|なかみ}。{続|つづ}けて「わかりにくさに{付|つ}き{合|あ}う{力|ちから}」が{必要|ひつよう}だと{述|の}べている。",
+      "exp": "直前の「一言で言えないことを、一言で求めない」が「そうした我慢」の中身。続けて「わかりにくさに付き合う力」が必要だと述べている。", "expR": "{直前|ちょくぜん}の「{一言|ひとこと}で{言|い}えないことを、{一言|ひとこと}で{求|もと}めない」が「そうした{我慢|がまん}」の{中身|なかみ}。{続|つづ}けて「わかりにくさに{付|つ}き{合|あ}う{力|ちから}」が{必要|ひつよう}だと{述|の}べている。", "enx": "The patience meant is 'not demanding a one-line answer for something that can't be said in one line', and the writer adds that we need the ability to stay with complexity. So choice 2. Choices 1, 3 and 4 misread 我慢 as literal patience with long talks or shows. Tip: そうした points back to the previous sentence.",
       "en": "Viewers should not demand simple answers to things that can’t be simplified.",
       "evidence": {
         "quote": "一言で言えないことを、一言で求めない",
@@ -614,7 +614,7 @@
         "週に何日か出社する日を決めるべきだ。"
       ],
       "answer": 0,
-      "exp": "Aは「最大の利点は、通勤の時間がなくなること」、Bも「通勤がなくなるのは確かにありがたい」と述べている。2と4はAだけ、3はBだけの内容。", "expR": "Aは「{最大|さいだい}の{利点|りてん}は、{通勤|つうきん}の{時間|じかん}がなくなること」、Bも「{通勤|つうきん}がなくなるのは{確|たし}かにありがたい」と{述|の}べている。2と4はAだけ、3はBだけの{内容|ないよう}。",
+      "exp": "Aは「最大の利点は、通勤の時間がなくなること」、Bも「通勤がなくなるのは確かにありがたい」と述べている。2と4はAだけ、3はBだけの内容。", "expR": "Aは「{最大|さいだい}の{利点|りてん}は、{通勤|つうきん}の{時間|じかん}がなくなること」、Bも「{通勤|つうきん}がなくなるのは{確|たし}かにありがたい」と{述|の}べている。2と4はAだけ、3はBだけの{内容|ないよう}。", "enx": "A says the biggest merit is no commuting time, and B also says losing the commute is certainly welcome. So choice 1. Concentration (2) and fixing office days (4) are only in A, and young staff struggling to learn (3) is only in B. Tip: find the matching point in both texts.",
       "en": "Both: no more commuting.",
       "evidence": {
         "quote": "通勤がなくなるのは確かにありがたい",
@@ -640,7 +640,7 @@
         "AもBも、若手を育てるために在宅勤務を広げるべきだと考えている。"
       ],
       "answer": 1,
-      "exp": "Aは利点を挙げたうえで「組み合わせ方を工夫すればよい」。Bは「手放しでは喜べない」とし、「失っているものにも、目を向けるべき」と言う。", "expR": "Aは{利点|りてん}を{挙|あ}げたうえで「{組|く}み{合|あ}わせ{方|かた}を{工夫|くふう}すればよい」。Bは「{手放|てばな}しでは{喜|よろこ}べない」とし、「{失|うしな}っているものにも、{目|め}を{向|む}けるべき」と{言|い}う。",
+      "exp": "Aは利点を挙げたうえで「組み合わせ方を工夫すればよい」。Bは「手放しでは喜べない」とし、「失っているものにも、目を向けるべき」と言う。", "expR": "Aは{利点|りてん}を{挙|あ}げたうえで「{組|く}み{合|あ}わせ{方|かた}を{工夫|くふう}すればよい」。Bは「{手放|てばな}しでは{喜|よろこ}べない」とし、「{失|うしな}っているものにも、{目|め}を{向|む}けるべき」と{言|い}う。", "enx": "A lists the merits and says just combine home and office days well. B says it can't be welcomed unreservedly and we should also look at what's being lost. That's choice 2. Choice 3 distorts both views, and 1 and 4 make them agree. Tip: 手放しでは喜べない = can't be wholeheartedly happy about it.",
       "en": "A: combine it with office days. B: notice what’s being lost.",
       "evidence": {
         "quote": "その便利さと引き換えに失っているものにも、目を向けるべきではないか",
@@ -660,7 +660,7 @@
       "script": [
         { "s": "F", "t": "そんなに心配せずとも、うちの子たち、二人だけでちゃんと帰ってこられますよ。" }
       ],
-      "exp": "「心配せずとも」＝心配しなくても大丈夫だ、という意味。安心して待つと答えるのが自然。迎えを頼むのは、女の人の言ったことと逆。", "expR": "「{心配|しんぱい}せずとも」＝{心配|しんぱい}しなくても{大丈夫|だいじょうぶ}だ、という{意味|いみ}。{安心|あんしん}して{待|ま}つと{答|こた}えるのが{自然|しぜん}。{迎|むか}えを{頼|たの}むのは、{女|おんな}の{人|ひと}の{言|い}ったことと{逆|ぎゃく}。",
+      "exp": "「心配せずとも」＝心配しなくても大丈夫だ、という意味。安心して待つと答えるのが自然。迎えを頼むのは、女の人の言ったことと逆。", "expR": "「{心配|しんぱい}せずとも」＝{心配|しんぱい}しなくても{大丈夫|だいじょうぶ}だ、という{意味|いみ}。{安心|あんしん}して{待|ま}つと{答|こた}えるのが{自然|しぜん}。{迎|むか}えを{頼|たの}むのは、{女|おんな}の{人|ひと}の{言|い}ったことと{逆|ぎゃく}。", "enx": "心配せずとも means 'you don't need to worry', so she's saying the kids can come home on their own. 'I'll stop worrying and wait' fits. Choice 1 asks her to pick them up, the opposite. Choice 3 misunderstands the situation. Hook: ずとも = even without.",
       "en": "All right, I’ll stop worrying and just wait.",
       "choices": [
         "じゃあ、迎えに行ってもらえますか。",
@@ -678,7 +678,7 @@
       "script": [
         { "s": "M", "t": "部長に言わせれば、最近の若い人は、会社の電話に出るのを怖がりすぎなんだって。" }
       ],
-      "exp": "「部長に言わせれば」＝部長の意見では。若い人についての部長の考えに、軽く反応するのが自然。部長自身が電話を怖がっているわけではない。", "expR": "「{部長|ぶちょう}に{言|い}わせれば」＝{部長|ぶちょう}の{意見|いけん}では。{若|わか}い{人|ひと}についての{部長|ぶちょう}の{考|かんが}えに、{軽|かる}く{反応|はんのう}するのが{自然|しぜん}。{部長|ぶちょう}{自身|じしん}が{電話|でんわ}を{怖|こわ}がっているわけではない。",
+      "exp": "「部長に言わせれば」＝部長の意見では。若い人についての部長の考えに、軽く反応するのが自然。部長自身が電話を怖がっているわけではない。", "expR": "「{部長|ぶちょう}に{言|い}わせれば」＝{部長|ぶちょう}の{意見|いけん}では。{若|わか}い{人|ひと}についての{部長|ぶちょう}の{考|かんが}えに、{軽|かる}く{反応|はんのう}するのが{自然|しぜん}。{部長|ぶちょう}{自身|じしん}が{電話|でんわ}を{怖|こわ}がっているわけではない。", "enx": "部長に言わせれば means 'according to the manager's opinion', so it's the manager's view of young people. A light reply like 'maybe they're just not used to it' fits. Choice 1 wrongly thinks the manager fears phones, and choice 2 is unrelated. Hook: 〜に言わせれば = in ~'s view.",
       "en": "Well, maybe they just aren’t used to it yet.",
       "choices": [
         "へえ、部長って電話が怖いんですか。",
@@ -704,7 +704,7 @@
         { "s": "F", "t": "三十分くらい延びたけど、電車で座れるから、むしろ勉強の時間になってるの。" }
       ],
       "ask": "女の人は、新しい部署で何が一番大変だと言っていますか。",
-      "exp": "「会議で話についていけないのが一番こたえる」。同僚は親切で、残業は減り、通勤が延びたことはむしろ勉強時間になっている。", "expR": "「{会議|かいぎ}で{話|はなし}についていけないのが{一番|いちばん}こたえる」。{同僚|どうりょう}は{親切|しんせつ}で、{残業|ざんぎょう}は{減|へ}り、{通勤|つうきん}が{延|の}びたことはむしろ{勉強|べんきょう}{時間|じかん}になっている。",
+      "exp": "「会議で話についていけないのが一番こたえる」。同僚は親切で、残業は減り、通勤が延びたことはむしろ勉強時間になっている。", "expR": "「{会議|かいぎ}で{話|はなし}についていけないのが{一番|いちばん}こたえる」。{同僚|どうりょう}は{親切|しんせつ}で、{残業|ざんぎょう}は{減|へ}り、{通勤|つうきん}が{延|の}びたことはむしろ{勉強|べんきょう}{時間|じかん}になっている。", "enx": "She says colleagues are kind and overtime has dropped, and the longer commute has become study time because she can sit. The hardest part is not being able to follow conversations in meetings because of jargon. That's choice 3. Hook: 一番こたえる = hits hardest.",
       "en": "Not being able to follow the meetings.",
       "choices": [
         "同僚があまり親切ではないこと",
@@ -731,7 +731,7 @@
         { "s": "M", "t": "そう。だから来月から、仕込みを一時間早めようと思ってる。" }
       ],
       "ask": "店長は、売り上げが落ちた一番の原因は何だと考えていますか。",
-      "exp": "新しい店は客層がかぶらない、天気は毎年のこと、と否定したうえで「それより気になってるのは、朝の焼きたてが七時に間に合ってないこと」と言っている。", "expR": "{新|あたら}しい{店|みせ}は{客層|きゃくそう}がかぶらない、{天気|てんき}は{毎年|まいとし}のこと、と{否定|ひてい}したうえで「それより{気|き}になってるのは、{朝|あさ}の{焼|や}きたてが{七|なな}{時|じ}に{間|ま}に{合|あ}ってないこと」と{言|い}っている。",
+      "exp": "新しい店は客層がかぶらない、天気は毎年のこと、と否定したうえで「それより気になってるのは、朝の焼きたてが七時に間に合ってないこと」と言っている。", "expR": "{新|あたら}しい{店|みせ}は{客層|きゃくそう}がかぶらない、{天気|てんき}は{毎年|まいとし}のこと、と{否定|ひてい}したうえで「それより{気|き}になってるのは、{朝|あさ}の{焼|や}きたてが{七|なな}{時|じ}に{間|ま}に{合|あ}ってないこと」と{言|い}っている。", "enx": "He dismisses the new bakery (its customers don't overlap because it's expensive) and the weather (it happens every year). What worries him is that freshly baked bread isn't ready by 7 a.m., so commuters walk past. That's choice 3. Tip: それより気になってるのは marks the real cause.",
       "en": "Fresh bread isn’t on the shelves in time in the morning.",
       "choices": [
         "近くに新しいパン屋ができたこと",
@@ -758,7 +758,7 @@
         { "s": "F", "t": "わかりました。すぐやります。" }
       ],
       "ask": "女の人はこのあとまず何をしますか。",
-      "exp": "ネット予約なので「予約サイトから領収書が出せる」「それが一番早い」。駅の利用証明書は不要。申請と承認は領収書をそろえた後。", "expR": "ネット{予約|よやく}なので「{予約|よやく}サイトから{領収|りょうしゅう}{書|しょ}が{出|だ}せる」「それが{一番|いちばん}{早|はや}い」。{駅|えき}の{利用|りよう}{証明|しょうめい}{書|しょ}は{不要|ふよう}。{申請|しんせい}と{承認|しょうにん}は{領収|りょうしゅう}{書|しょ}をそろえた{後|のち}。",
+      "exp": "ネット予約なので「予約サイトから領収書が出せる」「それが一番早い」。駅の利用証明書は不要。申請と承認は領収書をそろえた後。", "expR": "ネット{予約|よやく}なので「{予約|よやく}サイトから{領収|りょうしゅう}{書|しょ}が{出|だ}せる」「それが{一番|いちばん}{早|はや}い」。{駅|えき}の{利用|りよう}{証明|しょうめい}{書|しょ}は{不要|ふよう}。{申請|しんせい}と{承認|しょうにん}は{領収|りょうしゅう}{書|しょ}をそろえた{後|のち}。", "enx": "She booked online, so he says she can print a receipt from the booking site, and that's fastest. That's choice 2. The station certificate (1) is unnecessary, and the application and the manager's approval (3) come after she has the receipt. Tip: それが一番早い picks the first step.",
       "en": "First, print the receipt from the booking site.",
       "choices": [
         "駅で利用証明書を発行してもらう",
@@ -786,7 +786,7 @@
         { "s": "M", "t": "よかった。じゃあ、充電器をお願いします。" }
       ],
       "ask": "男の学生はこのあとまず何をしますか。",
-      "exp": "予約の確認はもう済んだ。電子学生証を見せるには、まずスマホを充電する必要がある。家に取りに帰る必要はない。", "expR": "{予約|よやく}の{確認|かくにん}はもう{済|す}んだ。{電子|でんし}{学生|がくせい}{証|しょう}を{見|み}せるには、まずスマホを{充電|じゅうでん}する{必要|ひつよう}がある。{家|いえ}に{取|と}りに{帰|かえ}る{必要|ひつよう}はない。",
+      "exp": "予約の確認はもう済んだ。電子学生証を見せるには、まずスマホを充電する必要がある。家に取りに帰る必要はない。", "expR": "{予約|よやく}の{確認|かくにん}はもう{済|す}んだ。{電子|でんし}{学生|がくせい}{証|しょう}を{見|み}せるには、まずスマホを{充電|じゅうでん}する{必要|ひつよう}がある。{家|いえ}に{取|と}りに{帰|かえ}る{必要|ひつよう}はない。", "enx": "He already asked about reservations and it's free to borrow. To show his digital student ID, he first needs to charge his dead phone with the library's charger. So choice 2. He doesn't need to go home (1), and showing the ID (3) comes after charging. Tip: じゃあ、充電器をお願いします is his next action.",
       "en": "First, borrow a charger and charge his phone.",
       "choices": [
         "家に学生証を取りに帰る",
