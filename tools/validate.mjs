@@ -232,6 +232,26 @@ for (const id of Object.keys(allPassages)) {
   if (!passageUse[id]) warn(`passage ${id}`, 'has no questions');
 }
 
+// v27 本番+ 読解 (his 12-04 note; data/research/n1-past-patterns.json → readingHonban): exam length or longer,
+// and the right answer must be a paraphrase — never a 12-character run copied from the passage.
+const READ_MIN = { short: 220, mid: 500, long: 1000, opinion: 1000, integrated: 600, info: 600 };
+for (const [id, p] of Object.entries(allPassages)) {
+  if (p.honban && typeof p.text === 'string' && p.text.length < (READ_MIN[p.kind] || 0)) {
+    err(`passage ${id}`, `honban ${p.kind} passage is ${p.text.length} chars, needs ≥ ${READ_MIN[p.kind]}`);
+  }
+}
+for (const q of allQuestions) {
+  const p = allPassages[q.passage];
+  if (q.type !== 'reading' || !p?.honban || typeof p.text !== 'string' || !Array.isArray(q.choices)) continue;
+  const c = String(q.choices[q.answer] || '').replace(/[。、]/g, '');
+  for (let i = 0; i + 12 <= c.length; i++) {
+    if (p.text.replace(/[。、]/g, '').includes(c.slice(i, i + 12))) {
+      err(q.id, `honban answer copies "${c.slice(i, i + 12)}" from the passage — paraphrase it`);
+      break;
+    }
+  }
+}
+
 // Near-duplicate prompts usually mean the generator repeated itself.
 const seenQ = new Map();
 for (const q of allQuestions) {

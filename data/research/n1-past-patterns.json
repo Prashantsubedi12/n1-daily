@@ -644,5 +644,19 @@
   "～んだって",
   "～んだもん",
   "Vんばかりの・Vんばかりだ"
- ]
+ ],
+ "readingHonban": {
+  "added": "2026-12-04",
+  "source": "jlpt.jp N1 guideline (問題の構成), via search 2026-12-04; past-session reviews in sources",
+  "lengths": {
+   "short": "≈200字",
+   "mid": "≈500字 評論・解説・エッセイ — 因果関係・理由",
+   "long": "≈1000字 解説・エッセイ・小説 — 概要・筆者の考え",
+   "opinion": "≈1000字 社説・評論, abstract/logical — 全体の主張",
+   "integrated": "合計≈600字, 2 texts — 比較・統合",
+   "info": "≈700字 広告・パンフレット・案内"
+  },
+  "appGap": "2026-12-04: 13/17 recent passages were 短文; 統合理解 avg ~380字; 長文 often 660–970字; no 主張理解 written; 12/54 right answers copied a 10-char run of the passage.",
+  "rule": "ROUTINE.md 読解 本番+; tools/validate.mjs enforces lengths and no copied 12-char run for passages marked honban."
+ }
 }

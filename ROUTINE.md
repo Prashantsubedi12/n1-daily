@@ -49,6 +49,24 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
        the author argues against). Passages are abstract 評論/エッセイ (society, language, science, art, work), with
        a turn (しかし/とはいえ) and the author's real point in the last paragraph. Length: 短文 220–250字, 中文 550–600字,
        長文 1000–1200字. 統合理解: two texts that partly agree and partly disagree.
+     - **読解 本番+ (v27, his 12-04 note "本番の読解はもっと難しい、難易度を上げて、過去の試験を調べてから").** Measured gap
+       (12-04): his 読解 is 93% but 13 of 17 recent passages were 短文; 統合理解 averaged 380字 (real ≈ 600), 長文 often
+       660–970字, 主張理解 (問題12, 4 questions on the real test) was never written, and 12 of 54 right answers copied a
+       10-char run of the passage. Official format (jlpt.jp N1 guideline): 中文 ≈500字 評論/解説/エッセイ asking
+       因果関係・理由; 長文 ≈1000字 解説/エッセイ/小説 asking 概要・筆者の考え; 主張理解 ≈1000字 社説/評論, abstract and
+       logical, asking the overall claim; since 2022-12 中文 is 4 passages × 2 questions. Rules for every new passage:
+       - Mark it `"honban": true`. tools/validate.mjs then enforces: 短文 ≥220, 中文 ≥500, 長文/主張理解 ≥1000,
+         統合理解 ≥600 (A+B together, each ≥280), 情報検索 ≥600 chars, and **the right answer may not share any
+         12-character run with the passage** — paraphrase it with different words (原因→背景, 減る→歯止めがかからない).
+       - Write it the way real 評論 is hard: abstract nouns (〜性, 〜化, 〜観), 筆者 first states the common view at
+         length, concedes (確かに〜。だが), and the claim is stated indirectly (〜のではないだろうか / 〜にほかならない)
+         or only implied in the last paragraph. One sentence of ≥80 chars with nested modifiers per paragraph.
+       - Questions: at least one per passage needs two separated paragraphs to answer (e.g. why the author
+         rejects the view in ¶1, answered in ¶3). Distractors: the common view the author argues against; a true
+         detail that is not the main point; a claim one step too strong (必ず/すべて/〜べきだ); cause and effect swapped.
+       - Mix: rotate 主張理解 (`kind: "opinion"`, 1000–1200字, 3 questions incl. 「筆者の主張に最も近いもの」) into the
+         長文 slot at least every other day; 中文 as post-2022 (2 questions each).
+       - 12-06 (exam morning): reading = 1 中文 + 1 短文, both `honban`, no long passage (he has no time on exam day).
      - 聴解 (v26, from data/research/n1-listening-patterns.json, his 12-04 request "listening is too easy"). Mark every
        new listening question `"honban": true`; tools/validate.mjs enforces the lengths below (chars of script text).
        - response (即時応答): 30–55 chars, and the meaning must be **indirect**: irony, a polite refusal that trails off,

@@ -163,6 +163,14 @@ function singleRound(pool, k, extraWeight = () => 1) {
   return shuffle(pick).map(q => q.id);
 }
 
+// v27 (his 12-04 note: 読解 is harder on the real test): unseen exam-length passages come first.
+// 本番+ passages (honban: true) and 主張理解/長文/統合理解 outweigh 短文, which he has done most.
+const HARD_KIND = { opinion: 4, long: 3, integrated: 3, mid: 2 };
+function hardWeight({ p, qs }, s) {
+  if (!p || qs.some(q => s[q.id])) return 1;
+  return (HARD_KIND[p.kind] || 1) * (p.honban ? 3 : 1);
+}
+
 // Picks whole passages (all of their questions, in order) until ~targetQ questions.
 function passageRound(pool, targetQ) {
   const s = srs();
@@ -174,7 +182,7 @@ function passageRound(pool, targetQ) {
   let cands = entries.filter(e => e.qs.every(q => !s[q.id]));
   if (!cands.length) cands = entries.filter(e => e.qs.some(q => !isMastered(s[q.id])));
   if (!cands.length) cands = entries;
-  const w = e => (e.p?.date === today ? 4 : 1) * typeWeight(agg, e.qs[0]);
+  const w = e => (e.p?.date === today ? 4 : 1) * typeWeight(agg, e.qs[0]) * hardWeight(e, s);
   const picked = [];
   let n = 0;
   for (const e of pickWeighted(cands, w, cands.length)) {
