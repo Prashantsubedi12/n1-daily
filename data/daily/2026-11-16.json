@@ -740,7 +740,7 @@
       "type": "listening",
       "sub": "summary",
       "level": "N1",
-      "printed": true,
+      "printed": false,
       "tags": ["要旨"],
       "intro": "ラジオで、大学の先生が話しています。",
       "script": [

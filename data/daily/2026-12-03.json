@@ -878,7 +878,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "テレビで、医者が話しています。",
       "script": [
         {
@@ -906,7 +906,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "講演会で、建築家が話しています。",
       "script": [
         {

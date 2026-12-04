@@ -861,7 +861,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "ラジオで、医者が話しています。",
       "script": [
         {
@@ -888,7 +888,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "商店街の集まりで、店の人が話しています。",
       "script": [
         {

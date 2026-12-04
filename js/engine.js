@@ -31,6 +31,7 @@ export const SUBS = {
     point: 'ポイント理解',
     summary: '概要理解',
     response: '即時応答',
+    integrated: '統合理解',
   },
 };
 
@@ -227,8 +228,14 @@ export function buildRound(kind, arg) {
       return singleRound(DB.list.filter(q => LANG_ROUND.includes(q.type)), sizes.lang);
     case 'read':
       return passageRound(DB.list.filter(q => q.passage && (q.type === 'reading' || q.type === 'textgrammar')), sizes.read);
-    case 'listen':
-      return singleRound(DB.list.filter(q => q.type === 'listening'), sizes.listen);
+    case 'listen': {
+      // v26: unseen 本番レベル items (honban: true) come first, so every round has the hardest material in it.
+      const pool = DB.list.filter(q => q.type === 'listening');
+      const s = srs();
+      const hard = shuffle(pool.filter(q => q.honban && !s[q.id])).slice(0, Math.ceil(sizes.listen / 2));
+      const rest = singleRound(pool.filter(q => !hard.includes(q)), sizes.listen - hard.length);
+      return shuffle([...hard.map(q => q.id), ...rest]);
+    }
     case 'type': {
       const [type, sub] = arg.split(':');
       const pool = DB.list.filter(q => q.type === type && (!sub || q.sub === sub));

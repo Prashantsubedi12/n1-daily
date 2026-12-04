@@ -997,7 +997,7 @@
       "type": "listening",
       "sub": "summary",
       "level": "N1",
-      "printed": true,
+      "printed": false,
       "tags": [
         "要旨"
       ],

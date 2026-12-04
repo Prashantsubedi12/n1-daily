@@ -897,7 +897,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "大学の授業で、先生が話しています。",
       "script": [
         {
@@ -925,7 +925,7 @@
       "tags": [
         "要旨"
       ],
-      "printed": true,
+      "printed": false,
       "intro": "ラジオで、建築家が話しています。",
       "script": [
         {

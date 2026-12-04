@@ -1,0 +1,130 @@
+{
+  "note": "JLPT N1 聴解: format, difficulty and trap types, used to write 本番レベル listening (v26). Structure and metrics only. No real question, script or choice is stored, because past tests are copyrighted (JEES / Japan Foundation).",
+  "built": "2026-12-04",
+  "sources": [
+    {
+      "id": "jlpt-change",
+      "title": "jlpt.jp notice on the 2022-12 change in item counts (N1 listening 35→30 items, 60→55 min)",
+      "url": "https://www.jlpt.jp/topics/202208051659678516.html",
+      "status": "confirmed via search result snippets; jlpt.jp itself showed a maintenance page on 2026-12-04"
+    },
+    {
+      "id": "jlpt-faq",
+      "title": "jlpt.jp FAQ: listening items reduced from the 2022-12 test, based on test-data research",
+      "url": "https://jlpt.jp/e/faq/",
+      "status": "search snippet"
+    },
+    {
+      "id": "jlpt-guide",
+      "title": "JLPT N1 guideline (section aims, per-mondai description)",
+      "url": "https://www.jlpt.jp/guideline/pdf/n1.pdf",
+      "status": "maintenance on 2026-12-04; format below is as described in the guideline and official sample booklets, recheck when the site is back"
+    },
+    {
+      "id": "itabashi",
+      "title": "Itabashi: answering process in 即時応答 (core.ac.uk). Even upper-intermediate learners misjudge te-form subordinate clauses, guess word meanings wrongly, and confuse who does the action",
+      "url": "https://core.ac.uk/download/230238108.pdf",
+      "status": "search summary"
+    },
+    {
+      "id": "104",
+      "title": "104學習: N1 listening, polite refusals have a friendly opening, a constraint, then the real arrangement",
+      "url": "https://blog.104.com.tw/jlpt-n1-listening-polite-refusal/",
+      "status": "search summary"
+    }
+  ],
+  "limits": [
+    "jlpt.jp was under maintenance on 2026-11-29 and 2026-12-04, so the official sample audio and scripts could not be read.",
+    "Full past listening scripts are not public (only 公式問題集, which is copyrighted). Lengths below are estimates from the format: about 300–350 chars per minute of natural speech at N1 speed."
+  ],
+  "section": {
+    "minutes_after_2022_12": 55,
+    "minutes_before": 60,
+    "items_after": 30,
+    "items_before": 35,
+    "passMinimum": 19,
+    "max": 60
+  },
+  "mondai": [
+    {
+      "n": 1,
+      "name": "課題理解",
+      "sub": "task",
+      "before": 6,
+      "after": 5,
+      "printed": "choices (words, or pictures and lists)",
+      "question": "heard before AND after the dialogue",
+      "audio": "dialogue, about 1–2 min, roughly 350–550 chars, 8–14 turns",
+      "asks": "what the person does first or next",
+      "difficulty": "several tasks are mentioned; some are done, some are not needed, some are for later; the order changes mid-talk (まず/先に/後で/それは後でいい)"
+    },
+    {
+      "n": 2,
+      "name": "ポイント理解",
+      "sub": "point",
+      "before": 7,
+      "after": 6,
+      "printed": "choices, with about 20 s of reading time before the audio",
+      "question": "heard before (then reading time) and again after",
+      "audio": "dialogue or interview, about 1.5–2 min, roughly 380–550 chars",
+      "asks": "reason, the main problem, what they're most worried about",
+      "difficulty": "the other speaker guesses wrong reasons one by one and each is denied (〜わけじゃない, それもないとは言えないけど); results are mixed up with reasons (結果的に); the real reason comes after 実は/ただ/でも"
+    },
+    {
+      "n": 3,
+      "name": "概要理解",
+      "sub": "summary",
+      "before": 6,
+      "after": 5,
+      "printed": "nothing",
+      "question": "heard only AFTER the talk",
+      "audio": "monologue (sometimes a dialogue), about 1–1.5 min, roughly 300–450 chars",
+      "asks": "the speaker's main point, theme or opinion",
+      "difficulty": "you can't know what to listen for; every choice is something mentioned; concessions (もちろん…ただ) and common views the speaker argues against become distractors; the point follows しかし/ところが and is restated with ですから/大切なのは"
+    },
+    {
+      "n": 4,
+      "name": "即時応答",
+      "sub": "response",
+      "before": 13,
+      "after": 11,
+      "printed": "nothing",
+      "question": "none; one short remark, then 3 spoken replies",
+      "audio": "one remark of about 2–4 s, roughly 25–50 chars",
+      "asks": "the most natural reply",
+      "difficulty": "the meaning is indirect: irony (おめでたい), polite refusal that trails off (〜ていてね……), double negatives (わからなくはない, ないはずがない), keigo bans (ご遠慮いただいております), N1 grammar (〜っこない, 〜ときたら, よりによって, 〜までもなく, 〜かねる). Wrong replies reuse the remark's words or answer the literal meaning"
+    },
+    {
+      "n": 5,
+      "name": "統合理解",
+      "sub": "integrated",
+      "before": 3,
+      "after": 3,
+      "printed": "1番: nothing (3-person discussion, spoken choices). 2番: the 4 options, with 2 questions on one audio",
+      "question": "1番 after the talk; 2番 質問1・質問2 after the talk",
+      "audio": "2–3 min, roughly 450–700 chars; info on 4 options (times, conditions), then 2 people with different constraints choose",
+      "asks": "which option each person picks, or what the group decides",
+      "difficulty": "you must hold four options' conditions in memory and match them to each speaker's limits; the first suggestion is usually dropped; a group decision comes with a condition (e.g. the same kind of place, but somewhere new)"
+    }
+  ],
+  "trapTaxonomy": [
+    "first idea later changed",
+    "reason mentioned but denied",
+    "result mistaken for reason (結果的に)",
+    "order of tasks changed (それは後でいい)",
+    "who does what mixed up",
+    "time, price or date that changes",
+    "polite refusal read as yes",
+    "irony or literal meaning",
+    "double negative read as negative",
+    "concession (もちろん) taken as the main point",
+    "a choice that reuses the audio's exact words"
+  ],
+  "appGapBeforeV26": {
+    "response": "108 items, avg 28 chars, literal",
+    "task": "45 items, avg 231 chars",
+    "point": "57 items, avg 206 chars",
+    "summary": "25 items, all printed on screen (real: audio only)",
+    "integrated": "0 items (sub didn't exist)"
+  }
+}

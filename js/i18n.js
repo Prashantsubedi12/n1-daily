@@ -18,7 +18,7 @@ const TYPE = {
   文法形式の判断: 'Grammar form', 文の組み立て: 'Sentence order', 文章の文法: 'Text grammar',
   言語知識: 'Vocab & grammar', 読解: 'Reading', 聴解: 'Listening', '語彙・文法': 'Vocab & grammar',
   '内容理解（短文）': 'Short passages', '内容理解（中文）': 'Mid-length passages', '内容理解（長文）': 'Long passages',
-  統合理解: 'Integrated reading', 主張理解: "Writer's opinion", 情報検索: 'Information search',
+  統合理解: 'Integrated comprehension', 主張理解: "Writer's opinion", 情報検索: 'Information search',
   課題理解: 'Task-based', ポイント理解: 'Key points', 概要理解: 'Gist', 即時応答: 'Quick response',
 };
 
@@ -104,6 +104,7 @@ const PHRASES = {
   間違えた問題を解き直す: 'Redo the ones you missed', もう一度: 'Again', 結果を見る: 'See results', '達成！': 'Done!',
   'タップで並べる・もう一度タップで戻す。★が答え。': 'Tap to place, tap again to take back. ★ is the answer.', 並べ方を確定: 'Confirm order',
   '短い発話を聞いて、最もよい返事を選んでください': 'Listen to the short remark and choose the best reply', 音声を聞いて答えてください: 'Listen and answer',
+  '質問と選択肢は音声だけ（本番と同じ）。最後まで聞いて答えてください': 'Question and choices are audio only, like the real test. Listen to the end, then answer',
   // Quests, levels, badges
   漢字読みで5問正解: '5 correct in kanji reading', 読解を6問解く: 'Answer 6 reading questions', 聴解を5問解く: 'Answer 5 listening questions',
   '5問連続で正解する': 'Get 5 right in a row', 'ラウンドを2回最後まで': 'Finish 2 rounds', 漢字マッチを1回クリア: 'Clear kanji match once',

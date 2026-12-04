@@ -13,7 +13,7 @@ const DATA = join(ROOT, 'data');
 const TYPES = ['kanji', 'context', 'paraphrase', 'usage', 'grammar', 'order', 'textgrammar', 'reading', 'listening'];
 const SUBS = {
   reading: ['short', 'mid', 'long', 'integrated', 'opinion', 'info'],
-  listening: ['task', 'point', 'summary', 'response'],
+  listening: ['task', 'point', 'summary', 'response', 'integrated'],
 };
 const PASSAGE_KINDS = ['short', 'mid', 'long', 'integrated', 'opinion', 'info', 'textgrammar'];
 
@@ -153,6 +153,13 @@ for (const f of files) {
       if (!Array.isArray(q.script) || !q.script.length) err(w, 'listening needs script');
       else if (q.script.some(l => !l || !['M', 'F', 'N'].includes(l.s) || !str(l.t))) err(w, 'script lines need s (M/F/N) and t');
       if (q.sub !== 'response' && !str(q.ask)) err(w, 'listening needs ask (the spoken question)');
+      // v26 本番レベル items must actually be exam-length (data/research/n1-listening-patterns.json).
+      if (q.honban && Array.isArray(q.script)) {
+        const chars = q.script.reduce((n, l) => n + String(l?.t || '').length, 0);
+        const min = { response: 30, task: 380, point: 380, summary: 300, integrated: 450 }[q.sub] || 0;
+        if (chars < min) err(w, `honban ${q.sub} script is ${chars} chars, needs ≥ ${min}`);
+        if (q.sub === 'summary' && q.printed) err(w, 'honban summary must not be printed (real 概要理解 is audio-only)');
+      }
     } else if (!str(q.q)) {
       err(w, 'missing question text (q)');
     }

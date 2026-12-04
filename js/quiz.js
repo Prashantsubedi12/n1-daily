@@ -343,7 +343,7 @@ function listenHTML(q) {
   return `<div class="listen">
     ${tts.supported ? '<button class="play" data-act="play" aria-label="音声を再生"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>' : ''}
     <div>
-      <div class="ltitle">${q.sub === 'response' ? '短い発話を聞いて、最もよい返事を選んでください' : '音声を聞いて答えてください'}</div>
+      <div class="ltitle">${q.sub === 'response' ? '短い発話を聞いて、最もよい返事を選んでください' : !q.printed ? '質問と選択肢は音声だけ（本番と同じ）。最後まで聞いて答えてください' : '音声を聞いて答えてください'}</div>
       <div class="lnote" id="lnote" role="status">${exam ? '本番モード：再生は1回だけ' : '何度でも再生できます'}</div>
       <button class="linkish" data-act="transcript" hidden>スクリプトで練習する</button>
     </div>
