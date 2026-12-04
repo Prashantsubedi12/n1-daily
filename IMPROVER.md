@@ -161,3 +161,12 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   rounds put unseen honban items first (up to half), old summaries now `printed: false`, validate enforces lengths,
   ROUTINE.md 聴解 spec + daily mix with 1 integrated. 366 clips recorded. Local + live smoke OK. Watch: listening accuracy
   on honban items vs old items; if it stays above 80%, the content still isn't hard enough.
+- 2026-12-04 v27 (agent, scheduled). Gate active (3 finished rounds, 30 answers, 1 note since the v26 mark). His note:
+  "本番の読解はもっと難しい — 難易度を上げて、過去の試験をリサーチしてから". Measured: 読解 93% but 13/17 recent passages were
+  短文; 統合理解 avg ~380字 (real ≈600), 長文 often 660–970字, 主張理解 never written, 12/54 right answers copied a 10-char run
+  of the passage. Research: official N1 guideline lengths/genres (search; jlpt.jp pages not fetched) → readingHonban in
+  data/research/n1-past-patterns.json. Change 1: ROUTINE.md 読解 本番+ (honban passages, ≥ exam length, 主張理解 every other
+  day, paraphrased answers, 2-paragraph questions; 12-06 = 1 中文 + 1 短文) + tools/validate.mjs enforces lengths and "no
+  12-char copy" for honban passages. Change 2: js/engine.js passageRound weights unseen opinion×4/long×3/integrated×3/mid×2,
+  honban×3. npm test 38/0, validate OK, local + live smoke OK. Watch: whether the generator's 12-06 set passes the copy check
+  first time, and his accuracy on honban passages (if still >85%, push harder).
