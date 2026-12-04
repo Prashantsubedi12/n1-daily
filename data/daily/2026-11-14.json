@@ -371,7 +371,7 @@
       "q": "今さら謝った（　　）、失った信頼はそう簡単には取り戻せない。",
       "choices": ["ところで", "ところを", "ばかりに", "からには"],
       "answer": 0,
-      "exp": "「〜たところで、…ない」＝たとえ〜しても、期待する結果にはならない。「ばかりに」は「謝ったせいで悪い結果になった」という意味になり、後ろとつながらない。", "expR": "「〜たところで、…ない」＝たとえ〜しても、{期待|きたい}する{結果|けっか}にはならない。「ばかりに」は「{謝|あやま}ったせいで{悪|わる}い{結果|けっか}になった」という{意味|いみ}になり、{後|うし}ろとつながらない。",
+      "exp": "「〜たところで、…ない」＝たとえ〜しても、期待する結果にはならない。「ばかりに」は「謝ったせいで悪い結果になった」という意味になり、後ろとつながらない。", "expR": "「〜たところで、…ない」＝たとえ〜しても、{期待|きたい}する{結果|けっか}にはならない。「ばかりに」は「{謝|あやま}ったせいで{悪|わる}い{結果|けっか}になった」という{意味|いみ}になり、{後|うし}ろとつながらない。", "enx": "〜たところで means 'even if you do ~, it won't help', and it pairs with a negative result like 取り戻せない. からには, your pick, means 'now that ~' and needs a resolution after it (謝ったからには二度としない). ばかりに means 'just because' and leads to a bad outcome, and ところを is a different pattern. Clue: 今さら + た-form + negative → たところで.",
       "en": "Even if you apologize now, lost trust won't come back easily."
     },
     {
@@ -416,7 +416,7 @@
       "q": "自分の足で山頂にたどり着き、そこからの景色を眺めることこそ、登山の（　　）だ。",
       "choices": ["醍醐味", "風情", "余韻", "趣向"],
       "answer": 0,
-      "exp": "その活動の本当のおもしろさ → 醍醐味。「風情」は町並みや景色そのものが持つしみじみとした味わいで、「登山の風情」とは言わない。", "expR": "その{活動|かつどう}の{本当|ほんとう}のおもしろさ → {醍醐味|だいごみ}。「{風情|ふぜい}」は{町並|まちな}みや{景色|けしき}そのものが{持|も}つしみじみとした{味|あじ}わいで、「{登山|とざん}の{風情|ふぜい}」とは{言|い}わない。",
+      "exp": "その活動の本当のおもしろさ → 醍醐味。「風情」は町並みや景色そのものが持つしみじみとした味わいで、「登山の風情」とは言わない。", "expR": "その{活動|かつどう}の{本当|ほんとう}のおもしろさ → {醍醐味|だいごみ}。「{風情|ふぜい}」は{町並|まちな}みや{景色|けしき}そのものが{持|も}つしみじみとした{味|あじ}わいで、「{登山|とざん}の{風情|ふぜい}」とは{言|い}わない。", "enx": "醍醐味 is the real pleasure at the heart of an activity, so reaching the summit and enjoying the view is 登山の醍醐味. 趣向, your pick, is a plan or idea someone designs to entertain (趣向を凝らす). 風情 is the quiet charm of a place, and 余韻 is a lingering after-feeling. How to tell: 醍醐味 is felt by the doer; 趣向 is created by an organiser.",
       "en": "Reaching the summit on your own feet is the real joy of climbing."
     },
     {
@@ -483,7 +483,7 @@
         "SNSで紹介された作品なら、実物を見なくてもかまわない。"
       ],
       "answer": 2,
-      "exp": "「撮るなとは言わない」と1を否定したうえで、「せめて、シャッターを押す前の数十秒だけでも、自分の目で作品を見てほしい」と述べている。宣伝効果は事実として紹介しているだけ。", "expR": "「{撮|と}るなとは{言|い}わない」と1を{否定|ひてい}したうえで、「せめて、シャッターを{押|お}す{前|まえ}の{数|すう}{十|じゅう}{秒|びょう}だけでも、{自分|じぶん}の{目|め}で{作品|さくひん}を{見|み}てほしい」と{述|の}べている。{宣伝|せんでん}{効果|こうか}は{事実|じじつ}として{紹介|しょうかい}しているだけ。",
+      "exp": "「撮るなとは言わない」と1を否定したうえで、「せめて、シャッターを押す前の数十秒だけでも、自分の目で作品を見てほしい」と述べている。宣伝効果は事実として紹介しているだけ。", "expR": "「{撮|と}るなとは{言|い}わない」と1を{否定|ひてい}したうえで、「せめて、シャッターを{押|お}す{前|まえ}の{数|すう}{十|じゅう}{秒|びょう}だけでも、{自分|じぶん}の{目|め}で{作品|さくひん}を{見|み}てほしい」と{述|の}べている。{宣伝|せんでん}{効果|こうか}は{事実|じじつ}として{紹介|しょうかい}しているだけ。", "enx": "The author says 'I'm not telling you not to take photos', rejecting option 1, then asks that people at least look at a work with their own eyes for a few seconds before pressing the shutter. Option 3 matches. The advertising effect is mentioned only as a fact, so option 2 isn't the author's claim.",
       "en": "Look with your own eyes before you shoot.",
       "evidence": {
         "quote": "せめて、シャッターを押す前の数十秒だけでも、自分の目で作品を見てほしい",
@@ -509,7 +509,7 @@
         "当日、参加費と一緒に送料を払う。"
       ],
       "answer": 1,
-      "exp": "「郵送を希望される方は、12月3日までにご連絡ください」とある。郵送は「着払い」なので、送料は作品を受け取るときに払う。工房へ取りに行くのは郵送を頼まない人。", "expR": "「{郵送|ゆうそう}を{希望|きぼう}される{方|ほう}は、12{月|つき}3{日|にち}までにご{連絡|れんらく}ください」とある。{郵送|ゆうそう}は「{着払|ちゃくばら}い」なので、{送料|そうりょう}は{作品|さくひん}を{受|う}け{取|と}るときに{払|はら}う。{工房|こうぼう}へ{取|と}りに{行|い}くのは{郵送|ゆうそう}を{頼|たの}まない{人|ひと}。",
+      "exp": "「郵送を希望される方は、12月3日までにご連絡ください」とある。郵送は「着払い」なので、送料は作品を受け取るときに払う。工房へ取りに行くのは郵送を頼まない人。", "expR": "「{郵送|ゆうそう}を{希望|きぼう}される{方|ほう}は、12{月|つき}3{日|にち}までにご{連絡|れんらく}ください」とある。{郵送|ゆうそう}は「{着払|ちゃくばら}い」なので、{送料|そうりょう}は{作品|さくひん}を{受|う}け{取|と}るときに{払|はら}う。{工房|こうぼう}へ{取|と}りに{行|い}くのは{郵送|ゆうそう}を{頼|たの}まない{人|ひと}。", "enx": "The email says anyone who wants their piece posted must contact the workshop by December 3. Option 2 matches. Postage is paid on delivery (着払い), so option 4 is wrong, and picking up at the workshop (option 3) is for people who don't want posting. Look for the sentence that starts with the target group: 郵送を希望される方は.",
       "en": "Contact the studio by December 3.",
       "evidence": {
         "quote": "郵送を希望される方は、12月3日までにご連絡ください",

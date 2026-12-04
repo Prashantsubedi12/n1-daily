@@ -347,7 +347,7 @@
       "q": "こんなに何度も修理に出すくらいなら、（　　）新しいのを買ったほうが安くつく。",
       "choices": ["ろくに", "せめて", "いっそ", "なまじ"],
       "answer": 2,
-      "exp": "いっそ＝中途半端にするより、思い切って。「〜くらいなら、いっそ〜」の形でよく使う。前に選んだ「ろくに」は「ろくに〜ない」と後ろに否定が来る。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}にするより、{思|おも}い{切|き}って。「〜くらいなら、いっそ〜」の{形|かたち}でよく{使|つか}う。{前|まえ}に{選|えら}んだ「ろくに」は「ろくに〜ない」と{後|うし}ろに{否定|ひてい}が{来|く}る。",
+      "exp": "いっそ＝中途半端にするより、思い切って。「〜くらいなら、いっそ〜」の形でよく使う。前に選んだ「ろくに」は「ろくに〜ない」と後ろに否定が来る。", "expR": "いっそ＝{中途半端|ちゅうとはんぱ}にするより、{思|おも}い{切|き}って。「〜くらいなら、いっそ〜」の{形|かたち}でよく{使|つか}う。{前|まえ}に{選|えら}んだ「ろくに」は「ろくに〜ない」と{後|うし}ろに{否定|ひてい}が{来|く}る。", "enx": "いっそ means 'might as well go all the way', and it fits 〜くらいなら…ほうがいい: rather than repairing again and again, just buy a new one. なまじ, your pick, means 'half-heartedly' and leads to a bad result. ろくに needs a negative after it, and せめて means 'at least'. Clue: くらいなら → いっそ.",
       "en": "If it keeps going in for repairs, it'd be cheaper to just buy a new one.",
       "level": "N1",
       "id": "d1125-12"
@@ -436,7 +436,7 @@
       "q": "今回の騒動の__発端__は、社内に送られた一通のメールだった。",
       "choices": ["はったん", "はつたん", "ほつたん", "ほったん"],
       "answer": 3,
-      "exp": "発端＝ほったん（物事の始まり）。「発」を「ほっ」と読む語は「発作（ほっさ）」「発足（ほっそく）」など。「はったん」と読みやすいので注意。", "expR": "{発端|ほったん}＝ほったん（{物事|ものごと}の{始|はじ}まり）。「{発|はつ}」を「ほっ」と{読|よ}む{語|かたり}は「{発作|ほっさ}（ほっさ）」「{発足|ほっそく}（ほっそく）」など。「はったん」と{読|よ}みやすいので{注意|ちゅうい}。",
+      "exp": "発端＝ほったん（物事の始まり）。「発」を「ほっ」と読む語は「発作（ほっさ）」「発足（ほっそく）」など。「はったん」と読みやすいので注意。", "expR": "{発端|ほったん}＝ほったん（{物事|ものごと}の{始|はじ}まり）。「{発|はつ}」を「ほっ」と{読|よ}む{語|かたり}は「{発作|ほっさ}（ほっさ）」「{発足|ほっそく}（ほっそく）」など。「はったん」と{読|よ}みやすいので{注意|ちゅうい}。", "enx": "発端 is read ほったん and means the starting point of an incident. 発 reads ほっ in a few words: 発作 (ほっさ), 発足 (ほっそく), 発端 (ほったん). You chose はったん, the reading most people guess. Hook: the three ほっ words are all about something starting suddenly.",
       "en": "This whole uproar began with a single email sent around the office.",
       "level": "N1",
       "id": "d1125-20"

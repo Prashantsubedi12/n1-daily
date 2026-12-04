@@ -495,7 +495,7 @@
       "q": "筆者の考えに合うものはどれか。",
       "choices": ["倍速で見ると、作品のあらすじも理解できなくなる。", "友人との会話についていくためなら、倍速で見るのはしかたがない。", "作品の「間」を飛ばしてしまうと、作品を本当に味わうことはできない。", "何も起こらない場面こそ、どの作品でもいちばん重要な部分である。"],
       "answer": 2,
-      "exp": "「間」を飛ばせば「あらすじは追えても、作品を味わったことにはならない」と述べている。", "expR": "「{間|ま}」を{飛|と}ばせば「あらすじは{追|お}えても、{作品|さくひん}を{味|あじ}わったことにはならない」と{述|の}べている。",
+      "exp": "「間」を飛ばせば「あらすじは追えても、作品を味わったことにはならない」と述べている。", "expR": "「{間|ま}」を{飛|と}ばせば「あらすじは{追|お}えても、{作品|さくひん}を{味|あじ}わったことにはならない」と{述|の}べている。", "enx": "The author says skipping the 'pauses' lets you follow the plot but means you haven't really experienced the work. Option 3 restates that. Option 1 overstates it (you can still follow the plot), option 2 is the excuse the author mentions but doesn't accept, and option 4 overgeneralises to every work.",
       "en": "Skipping the pauses means you never truly savor the work.",
       "evidence": {
         "quote": "あらすじは追えても、作品を味わったことにはならない",
@@ -600,7 +600,7 @@
       "q": "①「意見を変えることそのものが悪いわけではない」とあるが、筆者がそう考える理由は何か。",
       "choices": ["周りの多数派に合わせることも、ときには必要だから", "新しい事実がわかれば、考えを見直すのは当然だから", "一度言ったことを貫くのは、誠実な態度とはいえないから", "科学の世界では、古い説はいつか必ず覆されるから"],
       "answer": 1,
-      "exp": "直後に「新しい事実がわかれば、それまでの考えを見直すのは当然である」と理由を述べている。", "expR": "{直後|ちょくご}に「{新|あたら}しい{事実|じじつ}がわかれば、それまでの{考|かんが}えを{見直|みなお}すのは{当然|とうぜん}である」と{理由|りゆう}を{述|の}べている。",
+      "exp": "直後に「新しい事実がわかれば、それまでの考えを見直すのは当然である」と理由を述べている。", "expR": "{直後|ちょくご}に「{新|あたら}しい{事実|じじつ}がわかれば、それまでの{考|かんが}えを{見直|みなお}すのは{当然|とうぜん}である」と{理由|りゆう}を{述|の}べている。", "enx": "Right after the underline the author gives the reason: when new facts come to light, it is natural to revise one's views. Option 2 restates that. Option 1 is about following the majority, which the passage criticises, and option 4 overgeneralises to 'always overturned'.",
       "en": "Because revising your view when new facts emerge is only natural.",
       "evidence": {
         "quote": "新しい事実がわかれば、それまでの考えを見直すのは当然である",

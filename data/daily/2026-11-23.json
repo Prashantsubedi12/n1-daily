@@ -586,7 +586,7 @@
         "補填"
       ],
       "answer": 3,
-      "exp": "補填＝足りない分（特にお金）を埋め合わせること。「赤字を補填する」はよく使う組み合わせ。「補償」は他人に与えた損害をつぐなうことで、自分たちの赤字には使わない。", "expR": "{補填|ほてん}＝{足|た}りない{分|ぶん}（{特|とく}にお{金|かね}）を{埋|う}め{合|あ}わせること。「{赤字|あかじ}を{補填|ほてん}する」はよく{使|つか}う{組|く}み{合|あ}わせ。「{補償|ほしょう}」は{他人|たにん}に{与|あた}えた{損害|そんがい}をつぐなうことで、{自分|じぶん}たちの{赤字|あかじ}には{使|つか}わない。",
+      "exp": "補填＝足りない分（特にお金）を埋め合わせること。「赤字を補填する」はよく使う組み合わせ。「補償」は他人に与えた損害をつぐなうことで、自分たちの赤字には使わない。", "expR": "{補填|ほてん}＝{足|た}りない{分|ぶん}（{特|とく}にお{金|かね}）を{埋|う}め{合|あ}わせること。「{赤字|あかじ}を{補填|ほてん}する」はよく{使|つか}う{組|く}み{合|あ}わせ。「{補償|ほしょう}」は{他人|たにん}に{与|あた}えた{損害|そんがい}をつぐなうことで、{自分|じぶん}たちの{赤字|あかじ}には{使|つか}わない。", "enx": "補填 means covering a money shortfall, so 赤字を補填する fits using a reserve fund. 補足, your pick, adds information to an explanation. 補償 is compensation for damage done to someone else, and 補給 is resupplying fuel or water. How to tell: missing money → 補填; missing words → 補足.",
       "en": "This year's deficit will be covered by drawing on the reserve fund.",
       "level": "N1",
       "id": "d1123-24"

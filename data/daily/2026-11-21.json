@@ -270,7 +270,7 @@
       "level": "N1",
       "tags": ["まちまち"],
       "q": "会議の開始時刻についての認識が参加者ごとに（　　）だったため、全員がそろうまで三十分もかかった。",
-      "exp": "まちまち＝それぞれ違っていてそろわない。人によって認識が違っていたから、全員がそろうのに時間がかかった。前に選んだ「ありきたり」は“平凡でよくある”で、時間がかかった理由にならない。「まばら」は人や物がすき間だらけの様子。", "expR": "まちまち＝それぞれ{違|ちが}っていてそろわない。{人|ひと}によって{認識|にんしき}が{違|ちが}っていたから、{全員|ぜんいん}がそろうのに{時間|じかん}がかかった。{前|まえ}に{選|えら}んだ「ありきたり」は“{平凡|へいぼん}でよくある”で、{時間|じかん}がかかった{理由|りゆう}にならない。「まばら」は{人|ひと}や{物|もの}がすき{間|ま}だらけの{様子|ようす}。",
+      "exp": "まちまち＝それぞれ違っていてそろわない。人によって認識が違っていたから、全員がそろうのに時間がかかった。前に選んだ「ありきたり」は“平凡でよくある”で、時間がかかった理由にならない。「まばら」は人や物がすき間だらけの様子。", "expR": "まちまち＝それぞれ{違|ちが}っていてそろわない。{人|ひと}によって{認識|にんしき}が{違|ちが}っていたから、{全員|ぜんいん}がそろうのに{時間|じかん}がかかった。{前|まえ}に{選|えら}んだ「ありきたり」は“{平凡|へいぼん}でよくある”で、{時間|じかん}がかかった{理由|りゆう}にならない。「まばら」は{人|ひと}や{物|もの}がすき{間|ま}だらけの{様子|ようす}。", "enx": "まちまち means everyone has a different version, so people had different ideas of the start time and it took 30 minutes for all to arrive. ありきたり, your pick, means ordinary or clichéd, which doesn't explain the delay. まばら means sparse, and わずか means few. How to tell: まちまち compares differences; ありきたり judges something as boring.",
       "en": "Everyone had a different idea of the start time, so it took 30 minutes for all to gather.",
       "choices": ["ありきたり", "まちまち", "まばら", "わずか"],
       "answer": 1
@@ -437,7 +437,7 @@
       "level": "N1",
       "tags": ["追及"],
       "q": "記者会見で、記者たちは大臣の責任を厳しく（　　）した。",
-      "exp": "責任・罪を問いただすのは「追及」。「追究」は真理や原因を深く調べること、「追求」は利益や幸福を求めること。「追跡」は逃げるものを追いかけること。", "expR": "{責任|せきにん}・{罪|つみ}を{問|と}いただすのは「{追及|ついきゅう}」。「{追究|ついきゅう}」は{真理|しんり}や{原因|げんいん}を{深|ふか}く{調|しら}べること、「{追求|ついきゅう}」は{利益|りえき}や{幸福|こうふく}を{求|もと}めること。「{追跡|ついせき}」は{逃|に}げるものを{追|お}いかけること。",
+      "exp": "責任・罪を問いただすのは「追及」。「追究」は真理や原因を深く調べること、「追求」は利益や幸福を求めること。「追跡」は逃げるものを追いかけること。", "expR": "{責任|せきにん}・{罪|つみ}を{問|と}いただすのは「{追及|ついきゅう}」。「{追究|ついきゅう}」は{真理|しんり}や{原因|げんいん}を{深|ふか}く{調|しら}べること、「{追求|ついきゅう}」は{利益|りえき}や{幸福|こうふく}を{求|もと}めること。「{追跡|ついせき}」は{逃|に}げるものを{追|お}いかけること。", "enx": "Questioning someone's responsibility is 追及: 責任を追及する. 追求, your pick, is pursuing something you want, like profit or happiness. 追究 is investigating a truth or cause, and 追跡 is chasing someone who is running away. How to tell by the object: 責任 → 追及, 利益 → 追求, 真理 → 追究.",
       "en": "At the press conference, reporters grilled the minister over his responsibility.",
       "choices": ["追究", "追求", "追跡", "追及"],
       "answer": 3
@@ -786,7 +786,7 @@
         { "s": "M", "t": "よかった。じゃあ、充電器をお願いします。" }
       ],
       "ask": "男の学生はこのあとまず何をしますか。",
-      "exp": "予約の確認はもう済んだ。電子学生証を見せるには、まずスマホを充電する必要がある。家に取りに帰る必要はない。", "expR": "{予約|よやく}の{確認|かくにん}はもう{済|す}んだ。{電子|でんし}{学生|がくせい}{証|しょう}を{見|み}せるには、まずスマホを{充電|じゅうでん}する{必要|ひつよう}がある。{家|いえ}に{取|と}りに{帰|かえ}る{必要|ひつよう}はない。",
+      "exp": "予約の確認はもう済んだ。電子学生証を見せるには、まずスマホを充電する必要がある。家に取りに帰る必要はない。", "expR": "{予約|よやく}の{確認|かくにん}はもう{済|す}んだ。{電子|でんし}{学生|がくせい}{証|しょう}を{見|み}せるには、まずスマホを{充電|じゅうでん}する{必要|ひつよう}がある。{家|いえ}に{取|と}りに{帰|かえ}る{必要|ひつよう}はない。", "enx": "The reservation check is already done, and she doesn't need to go home because she can show the digital student ID. But her phone battery is dead, so first she must borrow a charger and charge it. Option 3 is the trap: it is the goal, but charging must come first. In 課題理解, ask 'what blocks the next step?'",
       "en": "First, borrow a charger and charge his phone.",
       "choices": [
         "家に学生証を取りに帰る",

@@ -563,7 +563,7 @@
         "未練"
       ],
       "answer": 0,
-      "exp": "未曾有（みぞう）＝今までに一度もなかったほどの。「未然」は「未然に防ぐ」の形で使い、「未然の不況」とは言わない。「未知数」は結果がまだわからないこと。", "expR": "{未曾有|みぞう}（みぞう）＝{今|いま}までに{一|いち}{度|ど}もなかったほどの。「{未然|みぜん}」は「{未然|みぜん}に{防|ふせ}ぐ」の{形|かたち}で{使|つか}い、「{未然|みぜん}の{不況|ふきょう}」とは{言|い}わない。「{未知数|みちすう}」は{結果|けっか}がまだわからないこと。",
+      "exp": "未曾有（みぞう）＝今までに一度もなかったほどの。「未然」は「未然に防ぐ」の形で使い、「未然の不況」とは言わない。「未知数」は結果がまだわからないこと。", "expR": "{未曾有|みぞう}（みぞう）＝{今|いま}までに{一|いち}{度|ど}もなかったほどの。「{未然|みぜん}」は「{未然|みぜん}に{防|ふせ}ぐ」の{形|かたち}で{使|つか}い、「{未然|みぜん}の{不況|ふきょう}」とは{言|い}わない。「{未知数|みちすう}」は{結果|けっか}がまだわからないこと。", "enx": "未曾有 (みぞう) means unprecedented, never seen before, and 未曾有の大不況 is a common phrase. 未然 is used only as 未然に防ぐ (prevent beforehand), 未知数 means still unknown, and 未練 is lingering attachment. Clue: 未曾有の + disaster or crisis.",
       "en": "That year the country was hit by an unprecedented recession, and many companies went bankrupt.",
       "level": "N1",
       "id": "d1126-19"
@@ -581,7 +581,7 @@
         "根拠を示しながら"
       ],
       "answer": 0,
-      "exp": "一概に＝細かい違いを考えずに、ひとまとめにして（後ろに否定が来る）。「急いで結論を出して」は近く見えるが、「一概に」に速さの意味はない。", "expR": "{一概|いちがい}に＝{細|こま}かい{違|ちが}いを{考|かんが}えずに、ひとまとめにして（{後|うし}ろに{否定|ひてい}が{来|く}る）。「{急|いそ}いで{結論|けつろん}を{出|だ}して」は{近|ちか}く{見|み}えるが、「{一概|いちがい}に」に{速|はや}さの{意味|いみ}はない。",
+      "exp": "一概に＝細かい違いを考えずに、ひとまとめにして（後ろに否定が来る）。「急いで結論を出して」は近く見えるが、「一概に」に速さの意味はない。", "expR": "{一概|いちがい}に＝{細|こま}かい{違|ちが}いを{考|かんが}えずに、ひとまとめにして（{後|うし}ろに{否定|ひてい}が{来|く}る）。「{急|いそ}いで{結論|けつろん}を{出|だ}して」は{近|ちか}く{見|み}えるが、「{一概|いちがい}に」に{速|はや}さの{意味|いみ}はない。", "enx": "一概に means 'across the board, without considering differences', and it comes with a negative: 一概に言えない (you can't generalise). So 'treating them all as the same' matches. 急いで結論を出して looks close, but 一概に has nothing to do with speed. Hook: 一概に〜ない = it depends.",
       "en": "You can't make the sweeping claim that young people today don't read.",
       "level": "N1",
       "id": "d1126-20"
@@ -599,7 +599,7 @@
         "遠慮していない"
       ],
       "answer": 0,
-      "exp": "遜色ない＝比べても劣るところがない。「色」の字にひかれて「色が変わらない」を選ばないこと。「遠慮」は「謙遜」の「遜」からの連想で、意味は違う。", "expR": "{遜色|そんしょく}ない＝{比|くら}べても{劣|おと}るところがない。「{色|いろ}」の{字|じ}にひかれて「{色|いろ}が{変|か}わらない」を{選|えら}ばないこと。「{遠慮|えんりょ}」は「{謙遜|けんそん}」の「{遜|へりくだ}」からの{連想|れんそう}で、{意味|いみ}は{違|ちが}う。",
+      "exp": "遜色ない＝比べても劣るところがない。「色」の字にひかれて「色が変わらない」を選ばないこと。「遠慮」は「謙遜」の「遜」からの連想で、意味は違う。", "expR": "{遜色|そんしょく}ない＝{比|くら}べても{劣|おと}るところがない。「{色|いろ}」の{字|じ}にひかれて「{色|いろ}が{変|か}わらない」を{選|えら}ばないこと。「{遠慮|えんりょ}」は「{謙遜|けんそん}」の「{遜|へりくだ}」からの{連想|れんそう}で、{意味|いみ}は{違|ちが}う。", "enx": "遜色ない means 'not inferior when compared', so his Japanese holds up next to a native speaker's. Don't be pulled by 色 (colour) or by 遜 from 謙遜 (modesty). Option 1, 劣っていない, is the match. Set phrase: Nと比べても遜色ない.",
       "en": "His Japanese is in no way inferior to a native speaker’s.",
       "level": "N1",
       "id": "d1126-21"
@@ -617,7 +617,7 @@
         "古い家具を払拭して、新しいものに買い替えた。"
       ],
       "answer": 2,
-      "exp": "払拭＝不安・疑い・悪いイメージなどをすっかり取り除くこと。3が正しい。1は「払う（支払う）」、2は「実る」、4は「処分する」を使う場面。", "expR": "{払拭|ふっしょく}＝{不安|ふあん}・{疑|うたが}い・{悪|わる}いイメージなどをすっかり{取|と}り{除|のぞ}くこと。3が{正|ただ}しい。1は「{払|はら}う（{支払|しはら}う）」、2は「{実|みの}る」、4は「{処分|しょぶん}する」を{使|つか}う{場面|ばめん}。",
+      "exp": "払拭＝不安・疑い・悪いイメージなどをすっかり取り除くこと。3が正しい。1は「払う（支払う）」、2は「実る」、4は「処分する」を使う場面。", "expR": "{払拭|ふっしょく}＝{不安|ふあん}・{疑|うたが}い・{悪|わる}いイメージなどをすっかり{取|と}り{除|のぞ}くこと。3が{正|ただ}しい。1は「{払|はら}う（{支払|しはら}う）」、2は「{実|みの}る」、4は「{処分|しょぶん}する」を{使|つか}う{場面|ばめん}。", "enx": "払拭 means wiping away worries, doubts or a bad image: 不安を払拭する. Sentence 3 fits. Sentence 1 wants 支払う (pay), sentence 2 wants 実る (bear fruit), and sentence 4 wants 処分する (get rid of furniture). 払拭 only takes abstract negative things as its object.",
       "en": "The players shouted to each other as if to shake off their pre-game nerves.",
       "level": "N1",
       "id": "d1126-22"
@@ -645,7 +645,7 @@
           "3": "「わかりやすさを求めること自体が悪いのではない」と、はっきり否定している。"
         }
       },
-      "exp": "最後に「それだけで何かを理解した気になってしまうことを、私は恐れている」とある。4は「わかりやすさを求めること自体が悪いのではない」という文と反対。", "expR": "{最後|さいご}に「それだけで{何|なに}かを{理解|りかい}した{気|き}になってしまうことを、{私|わたし}は{恐|おそ}れている」とある。4は「わかりやすさを{求|もと}めること{自体|じたい}が{悪|わる}いのではない」という{文|ぶん}と{反対|はんたい}。",
+      "exp": "最後に「それだけで何かを理解した気になってしまうことを、私は恐れている」とある。4は「わかりやすさを求めること自体が悪いのではない」という文と反対。", "expR": "{最後|さいご}に「それだけで{何|なに}かを{理解|りかい}した{気|き}になってしまうことを、{私|わたし}は{恐|おそ}れている」とある。4は「わかりやすさを{求|もと}めること{自体|じたい}が{悪|わる}いのではない」という{文|ぶん}と{反対|はんたい}。", "enx": "The author's point is in the last sentence: they fear people will feel they understand something from easy information alone. Option 2 matches. Option 4 is the trap: the author explicitly says seeking clarity itself isn't the problem. Option 1 and 3 are not claimed.",
       "en": "Thinking you understand something from easy summaries alone is risky.",
       "level": "N1",
       "id": "d1126-23"
@@ -673,7 +673,7 @@
           "3": "台所の水道は作業員が確認する。"
         }
       },
-      "exp": "「ご不在の予定の方は、12月4日（金）までに…鍵をお預けいただくか、立ち会いが可能な日時をお知らせください」とある。1は全員への「おすすめ」で、必ずしなければならないことではない。", "expR": "「ご{不在|ふざい}の{予定|よてい}の{方|ほう}は、12{月|つき}4{日|にち}（{金|きん}）までに…{鍵|かぎ}をお{預|あづ}けいただくか、{立|た}ち{会|あ}いが{可能|かのう}な{日時|にちじ}をお{知|し}らせください」とある。1は{全員|ぜんいん}への「おすすめ」で、{必|かなら}ずしなければならないことではない。",
+      "exp": "「ご不在の予定の方は、12月4日（金）までに…鍵をお預けいただくか、立ち会いが可能な日時をお知らせください」とある。1は全員への「おすすめ」で、必ずしなければならないことではない。", "expR": "「ご{不在|ふざい}の{予定|よてい}の{方|ほう}は、12{月|つき}4{日|にち}（{金|きん}）までに…{鍵|かぎ}をお{預|あづ}けいただくか、{立|た}ち{会|あ}いが{可能|かのう}な{日時|にちじ}をお{知|し}らせください」とある。1は{全員|ぜんいん}への「おすすめ」で、{必|かなら}ずしなければならないことではない。", "enx": "The notice says residents who will be away must, by Friday Dec 4, either leave a key with the management office or tell them a time they can be present. Option 1 is only a recommendation for everyone, not a requirement for those absent. Look for the line that names the target group (ご不在の予定の方).",
       "en": "Leave a key or give a possible time to be present by Dec 4.",
       "level": "N1",
       "id": "d1126-24"
@@ -701,7 +701,7 @@
           "3": "叱られると思ったのは筆者で、祖父は叱っていない。"
         }
       },
-      "exp": "第4段落に「祖父にとって、欠けた刃を研ぐことは、道具との関係を結び直すことだったのだろう」とある。1は、壊れたら買えばいいという子どもの頃の筆者の考え。", "expR": "{第|だい}4{段落|だんらく}に「{祖父|そふ}にとって、{欠|か}けた{刃|は}を{研|と}ぐことは、{道具|どうぐ}との{関係|かんけい}を{結|むす}び{直|なお}すことだったのだろう」とある。1は、{壊|こわ}れたら{買|か}えばいいという{子|こ}どもの{頃|ころ}の{筆者|ひっしゃ}の{考|かんが}え。",
+      "exp": "第4段落に「祖父にとって、欠けた刃を研ぐことは、道具との関係を結び直すことだったのだろう」とある。1は、壊れたら買えばいいという子どもの頃の筆者の考え。", "expR": "{第|だい}4{段落|だんらく}に「{祖父|そふ}にとって、{欠|か}けた{刃|は}を{研|と}ぐことは、{道具|どうぐ}との{関係|かんけい}を{結|むす}び{直|なお}すことだったのだろう」とある。1は、{壊|こわ}れたら{買|か}えばいいという{子|こ}どもの{頃|ころ}の{筆者|ひっしゃ}の{考|かんが}え。", "enx": "Paragraph 4 explains that for the grandfather, sharpening a chipped blade was a way of renewing his relationship with the tool. So option 2 fits his words 'I can stay with this one even longer'. Option 1 is the child's view that broken things should be replaced, which the passage contrasts with his.",
       "en": "He felt repairing the blade would deepen his bond with the tool.",
       "level": "N1",
       "id": "d1126-25"
@@ -729,7 +729,7 @@
           "3": "「多くは、高価なものではない」とある。"
         }
       },
-      "exp": "「その家具には決まって何かの記憶が結びついている。親が使っていた机、子どもが傷をつけた椅子」とある。2は「買い替えたほうが安いと知りながら」と反対。", "expR": "「その{家具|かぐ}には{決|き}まって{何|なに}かの{記憶|きおく}が{結|むす}びついている。{親|おや}が{使|つか}っていた{机|つくえ}、{子|こ}どもが{傷|きず}をつけた{椅子|いす}」とある。2は「{買|か}い{替|か}えたほうが{安|やす}いと{知|し}りながら」と{反対|はんたい}。",
+      "exp": "「その家具には決まって何かの記憶が結びついている。親が使っていた机、子どもが傷をつけた椅子」とある。2は「買い替えたほうが安いと知りながら」と反対。", "expR": "「その{家具|かぐ}には{決|き}まって{何|なに}かの{記憶|きおく}が{結|むす}びついている。{親|おや}が{使|つか}っていた{机|つくえ}、{子|こ}どもが{傷|きず}をつけた{椅子|いす}」とある。2は「{買|か}い{替|か}えたほうが{安|やす}いと{知|し}りながら」と{反対|はんたい}。", "enx": "The text says the furniture people want repaired is always tied to memories: a parent's desk, a chair a child scratched. Option 3 matches. Option 2 is reversed: clients ask for repair even knowing replacement would be cheaper. Options 1 and 4 aren't the reason given.",
       "en": "Because the furniture holds memories of family.",
       "level": "N1",
       "id": "d1126-26"
@@ -757,7 +757,7 @@
           "3": "専門家でなければ直せないとは書かれていない。"
         }
       },
-      "exp": "最後の段落に「何でもすぐに買い替えられる時代だからこそ…直すという選択肢を、もう一度見直してもいい」とある。1は「物は、壊れたときに終わるのではない」と反対。", "expR": "{最後|さいご}の{段落|だんらく}に「{何|なに}でもすぐに{買|か}い{替|か}えられる{時代|じだい}だからこそ…{直|なお}すという{選択肢|せんたくし}を、もう{一度|いちど}{見直|みなお}してもいい」とある。1は「{物|もの}は、{壊|こわ}れたときに{終|お}わるのではない」と{反対|はんたい}。",
+      "exp": "最後の段落に「何でもすぐに買い替えられる時代だからこそ…直すという選択肢を、もう一度見直してもいい」とある。1は「物は、壊れたときに終わるのではない」と反対。", "expR": "{最後|さいご}の{段落|だんらく}に「{何|なに}でもすぐに{買|か}い{替|か}えられる{時代|じだい}だからこそ…{直|なお}すという{選択肢|せんたくし}を、もう{一度|いちど}{見直|みなお}してもいい」とある。1は「{物|もの}は、{壊|こわ}れたときに{終|お}わるのではない」と{反対|はんたい}。", "enx": "The last paragraph says that precisely because we can replace anything instantly, repairing deserves a second look. Option 3 restates that. Option 1 contradicts 'things don't end when they break', and option 4 isn't claimed. The author's view sits in the final paragraph after the examples.",
       "en": "In an age of easy replacement, repairing deserves reconsideration.",
       "level": "N1",
       "id": "d1126-27"
@@ -785,7 +785,7 @@
           "3": "Aだけの内容。"
         }
       },
-      "exp": "Aは「量が多すぎて夜遅くまで机に向かっている子もいる」、Bは「宿題の量が多すぎるという声には、うなずける面もある」と、どちらも量の多さに触れている。2と4はA、3はBだけ。", "expR": "Aは「{量|りょう}が{多|おお}すぎて{夜|よる}{遅|おそ}くまで{机|つくえ}に{向|む}かっている{子|こ}もいる」、Bは「{宿題|しゅくだい}の{量|りょう}が{多|おお}すぎるという{声|こえ}には、うなずける{面|めん}もある」と、どちらも{量|りょう}の{多|おお}さに{触|ふ}れている。2と4はA、3はBだけ。",
+      "exp": "Aは「量が多すぎて夜遅くまで机に向かっている子もいる」、Bは「宿題の量が多すぎるという声には、うなずける面もある」と、どちらも量の多さに触れている。2と4はA、3はBだけ。", "expR": "Aは「{量|りょう}が{多|おお}すぎて{夜|よる}{遅|おそ}くまで{机|つくえ}に{向|む}かっている{子|こ}もいる」、Bは「{宿題|しゅくだい}の{量|りょう}が{多|おお}すぎるという{声|こえ}には、うなずける{面|めん}もある」と、どちらも{量|りょう}の{多|おお}さに{触|ふ}れている。2と4はA、3はBだけ。", "enx": "Both texts mention that the amount of homework can be too much: A says some children work late at night, and B admits the complaint about quantity has a point. Option 1 is shared. Options 2 and 4 appear only in A, and option 3 only in B. For 'both mention' questions, check each option against both texts.",
       "en": "Both mention that homework can be too much.",
       "level": "N1",
       "id": "d1126-28"
@@ -813,7 +813,7 @@
           "3": "どちらも今のままでよいとは言っていない。"
         }
       },
-      "exp": "Aは「家ではゆっくり休んだり、好きなことに打ち込んだりする時間にあてればいい」、Bは「宿題をなくすことではなく…量と内容に見直すことだ」と述べている。3は立場が逆。", "expR": "Aは「{家|いえ}ではゆっくり{休|やす}んだり、{好|す}きなことに{打|う}ち{込|こ}んだりする{時間|じかん}にあてればいい」、Bは「{宿題|しゅくだい}をなくすことではなく…{量|りょう}と{内容|ないよう}に{見直|みなお}すことだ」と{述|の}べている。3は{立場|たちば}が{逆|ぎゃく}。",
+      "exp": "Aは「家ではゆっくり休んだり、好きなことに打ち込んだりする時間にあてればいい」、Bは「宿題をなくすことではなく…量と内容に見直すことだ」と述べている。3は立場が逆。", "expR": "Aは「{家|いえ}ではゆっくり{休|やす}んだり、{好|す}きなことに{打|う}ち{込|こ}んだりする{時間|じかん}にあてればいい」、Bは「{宿題|しゅくだい}をなくすことではなく…{量|りょう}と{内容|ないよう}に{見直|みなお}すことだ」と{述|の}べている。3は{立場|たちば}が{逆|ぎゃく}。", "enx": "A wants homework abolished so children get their home time back; B wants to keep homework but review its amount and content. Option 2 states both positions correctly. Option 3 swaps the two writers' positions, which is the classic trap in 統合理解.",
       "en": "A favors abolishing homework; B wants to keep it but revise it.",
       "level": "N1",
       "id": "d1126-29"
@@ -836,7 +836,7 @@
         "使ってみないことはないよ、来週からだし。"
       ],
       "answer": 0,
-      "exp": "まだ使っていないソフトについて聞かれているので、「使ってみないことには（＝使ってみなければ）何とも言えない」と答える1が自然。2はもう使ったように話していて合わない。", "expR": "まだ{使|つか}っていないソフトについて{聞|き}かれているので、「{使|つか}ってみないことには（＝{使|つか}ってみなければ）{何|なに}とも{言|い}えない」と{答|こた}える1が{自然|しぜん}。2はもう{使|つか}ったように{話|はな}していて{合|あ}わない。",
+      "exp": "まだ使っていないソフトについて聞かれているので、「使ってみないことには（＝使ってみなければ）何とも言えない」と答える1が自然。2はもう使ったように話していて合わない。", "expR": "まだ{使|つか}っていないソフトについて{聞|き}かれているので、「{使|つか}ってみないことには（＝{使|つか}ってみなければ）{何|なに}とも{言|い}えない」と{答|こた}える1が{自然|しぜん}。2はもう{使|つか}ったように{話|はな}していて{合|あ}わない。", "enx": "The software hasn't been used yet, so 'I can't say until I actually try it' (使ってみないことには何とも言えない) is the natural reply. Option 2 talks as if it was already used and bought. Option 3 misuses ないことはない. Pattern: 〜ないことには = unless you ~.",
       "en": "Hmm, I can't really say until I actually try it.",
       "level": "N1",
       "id": "d1126-30"
@@ -859,7 +859,7 @@
         "ううん、値段に値するかどうか、行ってみたよ。"
       ],
       "answer": 0,
-      "exp": "感想を聞かれているので、「行ってみるに値する（＝行く価値がある）」と答える1が自然。2は「値しなかった」のに「また行きたい」と言っていて矛盾している。", "expR": "{感想|かんそう}を{聞|き}かれているので、「{行|おこな}ってみるに{値|あたい}する（＝{行|い}く{価値|かち}がある）」と{答|こた}える1が{自然|しぜん}。2は「{値|あたい}しなかった」のに「また{行|い}きたい」と{言|い}っていて{矛盾|むじゅん}している。",
+      "exp": "感想を聞かれているので、「行ってみるに値する（＝行く価値がある）」と答える1が自然。2は「値しなかった」のに「また行きたい」と言っていて矛盾している。", "expR": "{感想|かんそう}を{聞|き}かれているので、「{行|おこな}ってみるに{値|あたい}する（＝{行|い}く{価値|かち}がある）」と{答|こた}える1が{自然|しぜん}。2は「{値|あたい}しなかった」のに「また{行|い}きたい」と{言|い}っていて{矛盾|むじゅん}している。", "enx": "Asked how the new restaurant was, 'it was worth a visit' (行ってみるに値する) is a natural positive answer. Option 2 is contradictory: not worth going, yet wants to go again. Option 3 is ungrammatical nonsense with 値段に値する. Pattern: Vに値する = worth doing.",
       "en": "Yes, it's worth going to at least once.",
       "level": "N1",
       "id": "d1126-31"
@@ -914,7 +914,7 @@
         "週末に運動するようになったから"
       ],
       "answer": 2,
-      "exp": "寒さは「平気」、雨の日は「前から電車」と否定したあと、「会社の駐輪場がなくなっちゃって」と言っている。週末に走るのは、自転車をやめたあとの運動不足対策。", "expR": "{寒|さむ}さは「{平気|へいき}」、{雨|あめ}の{日|ひ}は「{前|まえ}から{電車|でんしゃ}」と{否定|ひてい}したあと、「{会社|かいしゃ}の{駐輪場|ちゅうりんじょう}がなくなっちゃって」と{言|い}っている。{週末|しゅうまつ}に{走|はし}るのは、{自転車|じてんしゃ}をやめたあとの{運動|うんどう}{不足|ふそく}{対策|たいさく}。",
+      "exp": "寒さは「平気」、雨の日は「前から電車」と否定したあと、「会社の駐輪場がなくなっちゃって」と言っている。週末に走るのは、自転車をやめたあとの運動不足対策。", "expR": "{寒|さむ}さは「{平気|へいき}」、{雨|あめ}の{日|ひ}は「{前|まえ}から{電車|でんしゃ}」と{否定|ひてい}したあと、「{会社|かいしゃ}の{駐輪場|ちゅうりんじょう}がなくなっちゃって」と{言|い}っている。{週末|しゅうまつ}に{走|はし}るのは、{自転車|じてんしゃ}をやめたあとの{運動|うんどう}{不足|ふそく}{対策|たいさく}。", "enx": "Cold is denied (he's fine with it) and rain is denied (he always took the train on rainy days). The real reason follows 実はね: the company bike parking was removed. Weekend running is what he started afterwards to stay fit, a result, not the reason.",
       "en": "Because the company's bicycle parking was removed.",
       "level": "N1",
       "id": "d1126-32"
@@ -961,7 +961,7 @@
         "文章が自分に合うかどうか"
       ],
       "answer": 3,
-      "exp": "表紙は「あまり気にしない」、ランキングは「参考程度」、書評は「読むことは読むけど」と軽く扱い、「結局…文章のリズムが合うかどうかで決めちゃう」と言っている。", "expR": "{表紙|ひょうし}は「あまり{気|き}にしない」、ランキングは「{参考|さんこう}{程度|ていど}」、{書評|しょひょう}は「{読|よ}むことは{読|よ}むけど」と{軽|かる}く{扱|あつか}い、「{結局|けっきょく}…{文章|ぶんしょう}のリズムが{合|あ}うかどうかで{決|き}めちゃう」と{言|い}っている。",
+      "exp": "表紙は「あまり気にしない」、ランキングは「参考程度」、書評は「読むことは読むけど」と軽く扱い、「結局…文章のリズムが合うかどうかで決めちゃう」と言っている。", "expR": "{表紙|ひょうし}は「あまり{気|き}にしない」、ランキングは「{参考|さんこう}{程度|ていど}」、{書評|しょひょう}は「{読|よ}むことは{読|よ}むけど」と{軽|かる}く{扱|あつか}い、「{結局|けっきょく}…{文章|ぶんしょう}のリズムが{合|あ}うかどうかで{決|き}めちゃう」と{言|い}っている。", "enx": "She downplays the cover (あまり気にしない), rankings (参考程度) and reviews (読むことは読むけど). Then 結局 (in the end) introduces the real basis: reading the first few pages to see whether the writing rhythm suits her. In point questions, 結局 often introduces the answer.",
       "en": "Whether the writing style suits her.",
       "level": "N1",
       "id": "d1126-33"

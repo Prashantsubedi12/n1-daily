@@ -1021,7 +1021,7 @@
         "推薦書を先に事務室に出す"
       ],
       "answer": 1,
-      "exp": "職員が「その前に、申請書のここ、学生番号が抜けています。書いてから出してください」と言っている。先生に頼むのはそのあと。", "expR": "{職員|しょくいん}が「その{前|まえ}に、{申請|しんせい}{書|しょ}のここ、{学生|がくせい}{番号|ばんごう}が{抜|ぬ}けています。{書|か}いてから{出|だ}してください」と{言|い}っている。{先生|せんせい}に{頼|たの}むのはそのあと。",
+      "exp": "職員が「その前に、申請書のここ、学生番号が抜けています。書いてから出してください」と言っている。先生に頼むのはそのあと。", "expR": "{職員|しょくいん}が「その{前|まえ}に、{申請|しんせい}{書|しょ}のここ、{学生|がくせい}{番号|ばんごう}が{抜|ぬ}けています。{書|か}いてから{出|だ}してください」と{言|い}っている。{先生|せんせい}に{頼|たの}むのはそのあと。", "enx": "The recommendation letter can be sent later, but the staff member says その前に (before that), the student number is missing from the form. So writing the student number comes first. Asking the teacher to send the letter is the step after. Listen for その前に: it usually marks the answer.",
       "en": "First, write her student number on the form.",
       "level": "N1",
       "id": "d1124-35"
