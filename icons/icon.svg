@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <rect width="512" height="512" rx="112" fill="#244ca6"/>
-  <g fill="#ffffff" transform="translate(10 -25)">
-    <path d="M103 356V156h47l79 124V156h44v200h-47l-79-124v124z"/>
-    <path d="M338 156h51v200h-44V193l-36 35v-44z"/>
-  </g>
-  <rect x="181" y="361" width="150" height="20" rx="10" fill="#e8553e"/>
+  <path fill="#ffffff" d="M111 329L111 129L163 129L235 249L235 129L281 129L281 329L229 329L157 209L157 329ZM355 129L401 129L401 329L355 329L355 173L315 209L315 165Z"/>
+  <rect x="181" y="359" width="150" height="24" rx="12" fill="#e8553e"/>
 </svg>

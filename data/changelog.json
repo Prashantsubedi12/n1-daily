@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-12-04",
+      "version": "v26",
+      "title": "ホーム画面のアイコンをくっきりに",
+      "detail": "N1のアイコンを描き直しました。見た目は同じまま、どのサイズでもぼやけず、赤い線も小さい画面で見えるようにしました。Androidでは丸いアイコンにもきれいに収まります。"
+    },
+    {
       "date": "2026-12-03",
       "version": "v25",
       "title": "最後の2日に文法のミスも追加",

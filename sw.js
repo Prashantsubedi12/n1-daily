@@ -1,7 +1,7 @@
 // Keep the app shell on one release until its replacement is ready to activate.
 const SCOPE = self.registration.scope;
 const PREFIX = 'n1daily:' + SCOPE + ':';
-const VERSION = PREFIX + 'v25';
+const VERSION = PREFIX + 'v26';
 const SHELL = [
   './',
   'index.html',
@@ -28,6 +28,9 @@ const SHELL = [
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
+  'icons/icon-32.png',
+  'icons/icon-maskable-192.png',
+  'icons/icon-maskable-512.png',
 ];
 
 const absolute = path => new URL(path, SCOPE).href;
