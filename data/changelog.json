@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-12-05",
+      "version": "v28",
+      "title": "本番当日の問題に今夜のミスを追加",
+      "detail": "今夜の90問で迷った読み（翻す ひるがえす/くつがえす、頑な、偽る、発端など）と言葉（きっぱり/めっきり、ずさん、うってつけ）、文法（〜を限りに、〜をふまえて）を、12/6の問題に入れます。試験前なのでアプリの画面は変えていません。がんばって！"
+    },
+    {
       "date": "2026-12-04",
       "version": "v27",
       "title": "読解を本番以上の難しさに",

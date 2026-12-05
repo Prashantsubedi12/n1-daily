@@ -17,6 +17,11 @@ Day 1 = 2026-10-29. Explanations: Japanese `exp` + one short English line (`en`)
   〜なくしては/をよそに, 〜をおいて/をもって, 〜たところで/からには. 1 文の組み立て on 〜べくして (forgotten item).
 - To keep the set ~35: grammar 8, 文の組み立て 2, 用法 2, no 文章の文法; reading 1 中文 + 1 短文; listening 6 (mix as in 本番レベル 聴解 below).
 - `report` names the 3 pairs he most needs to separate, nothing else new.
+- Added 2026-12-05 late (his 90-answer session the night before): for **12-06** the 漢字読み 6 must include his newest
+  look-alike readings with his wrong pick as a distractor: 翻す ひるがえす/くつがえす (×2 trap), 頑な かたくな/がんこ, 偽る いつわる/あざむく,
+  発端 ほったん/はったん, 遺憾 いかん/ゆいかん, 賄う まかなう/やしなう. 文脈規定 also covers きっぱり/めっきり, ずさん/ささやか,
+  うってつけ/うわのそら, いたわる/ためらう. Grammar misses to reuse: 〜を限りに/を皮切りに, 〜をふまえて/にひきかえ (forgotten),
+  〜かいもなく/うえに. Keep the set ~35 — replace older pairs he has since answered right, don't add questions.
 
 1. `git pull` and `git fetch origin progress`
 2. `node tools/analyze.mjs` → read the whole report: estimated score per section, accuracy by type, weak tags, recent mistakes with the wrong choice picked, reading speed, traps (same wrong option twice), forgotten items, slow-but-correct items, and reported questions.
