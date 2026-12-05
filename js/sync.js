@@ -1,14 +1,24 @@
 // Sends this device's study record to the repo's `progress` branch (one file per day per device)
 // so the nightly question generator and improver can read it.
 //
-// The token and sync bookkeeping live under their own localStorage key, never inside the
-// progress state, so backups stay token-free and a backup import can't overwrite them.
+// Normal setup: every device types the same 同期キー (sync key) once, and api/sync.js on Vercel
+// writes with the one GitHub token kept in Vercel's environment. No device holds a GitHub token,
+// so nothing on a phone can expire or be invalidated by regenerating a token elsewhere.
+// Fallback: a device may still hold its own GitHub token (the old way); it is used only when no
+// key is set, or when the server isn't set up yet.
+//
+// The key, token and sync bookkeeping live under their own localStorage key, never inside the
+// progress state, so backups stay secret-free and a backup import can't overwrite them.
 
 import { getState, APP_VERSION } from './store.js';
 
 const API = 'https://api.github.com';
 const KEY = 'n1daily.sync';
-const DEFAULTS = { token: '', repo: 'Prashantsubedi12/n1-daily', branch: 'progress', hashes: {}, shas: {}, last: 0, error: '' };
+const DEFAULTS = { key: '', token: '', repo: 'Prashantsubedi12/n1-daily', branch: 'progress', hashes: {}, shas: {}, last: 0, error: '' };
+
+// Same-origin on the Vercel address; the github.io copy (and tests) call the Vercel address.
+export const RELAY =
+  typeof location !== 'undefined' && /\.vercel\.app$/.test(location.hostname) ? '/api/sync' : 'https://n1-daily.vercel.app/api/sync';
 
 let conf = null;
 
@@ -32,11 +42,30 @@ function persist() {
 
 export function syncInfo() {
   const c = cfg();
-  return { configured: !!c.token, last: c.last, error: c.error };
+  return { configured: !!(c.key || c.token), key: !!c.key, token: !!c.token, last: c.last, error: c.error };
+}
+
+// Pasted secrets often carry spaces, line breaks or invisible characters (iOS copy, password apps).
+export function clean(v) {
+  return String(v || '').replace(/[\s\u200B-\u200D\u2060\uFEFF]+/g, '');
+}
+
+export function setKey(key) {
+  const c = cfg();
+  key = String(key || '').trim();
+  if (c.key === key) return;
+  c.key = key;
+  c.error = '';
+  persist();
+}
+
+export function hasKey() {
+  return !!cfg().key;
 }
 
 export function setToken(token) {
   const c = cfg();
+  token = clean(token);
   if (c.token === token) return;
   c.token = token;
   c.error = '';
@@ -45,6 +74,31 @@ export function setToken(token) {
 
 export function hasToken() {
   return !!cfg().token;
+}
+
+// True when this device can send at all (key or old-style token).
+export function isSetUp() {
+  const c = cfg();
+  return !!(c.key || c.token);
+}
+
+// A link that sets this device's key on another device in one tap. The key rides in the #hash,
+// which browsers never send to any server.
+export function pairLink(base) {
+  const k = cfg().key;
+  return k ? `${base}#pair=${encodeURIComponent(k)}` : '';
+}
+
+// Called on boot: `…/#pair=KEY` saves the key and returns true so the app can drop the hash.
+export function pairFromHash(hash) {
+  const m = /^#pair=(.+)$/.exec(hash || '');
+  if (!m) return false;
+  let key = m[1];
+  try {
+    key = decodeURIComponent(key);
+  } catch {}
+  setKey(key);
+  return !!cfg().key;
 }
 
 function b64encode(str) {
@@ -66,7 +120,7 @@ function gh(path, opts = {}) {
   });
 }
 
-const NOT_SET = 'トークンが空です：GitHubで作ったトークン（github_pat_…）を貼り付けてください';
+const NOT_SET = '未設定：設定で同期キーを入れてください';
 
 // Turns a failed GitHub response into a Japanese hint about which token setting is wrong.
 async function explain(res) {
@@ -95,12 +149,64 @@ function put(path, message, text, sha) {
   });
 }
 
-// The repo is public, so reading proves nothing — only a real write shows the token can sync.
+// Asks api/sync.js to write the file with the server's token.
+async function relayPut(path, message, text, sha) {
+  const r = await fetch(RELAY, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Sync-Key': cfg().key },
+    body: JSON.stringify({ path, message, text, ...(sha ? { sha } : {}) }),
+  });
+  let data = {};
+  try {
+    data = await r.json();
+  } catch {}
+  return { status: r.status, data };
+}
+
+function relayError({ status, data }) {
+  if (data.code === 'key') return '同期キーが違います：Vercel の SYNC_KEY と同じ合言葉を入れてください';
+  if (data.code === 'server-token')
+    return `サーバーのGitHubトークンが無効です（${data.status}）：Vercel の GITHUB_TOKEN を作り直してください（端末側は何もしなくてOK）`;
+  if (data.code === 'unconfigured') return 'サーバー未設定：Vercel に GITHUB_TOKEN と SYNC_KEY を入れてください';
+  return `エラー ${status} ${data.message || ''}`.trim();
+}
+
+// Writes one file under progress/ and returns its new sha, or throws with a Japanese hint.
+// With a key, the server writes; with only a token (or a server that isn't set up yet), the device does.
+async function write(path, message, text, sha) {
+  const c = cfg();
+  if (c.key) {
+    let r;
+    try {
+      r = await relayPut(path, message, text, sha);
+    } catch (e) {
+      if (!c.token) throw e;
+      r = null; // relay unreachable: fall back to this device's own token below
+    }
+    if (r && r.status === 200 && r.data.sha) return r.data.sha;
+    const serverMissing = !r || r.status === 404 || r.data.code === 'unconfigured';
+    if (!(serverMissing && c.token)) throw new Error(relayError(r));
+  }
+  if (!c.token) throw new Error(NOT_SET);
+  let res = await put(path, message, text, sha);
+  if (res.status === 409 || res.status === 422) {
+    // Our stored sha is stale or missing (e.g. after v13 cleared it) — fetch the current one and retry once.
+    res = await put(path, message, text, await currentSha(path));
+  }
+  if (!res.ok) throw new Error(await explain(res));
+  return (await res.json()).content.sha;
+}
+
+// The repo is public, so reading proves nothing — only a real write shows sync works.
 export async function testConnection() {
-  if (!hasToken()) return NOT_SET;
+  if (!isSetUp()) return NOT_SET;
   const path = `progress/.ping-${getState().deviceId}`;
-  const r = await put(path, 'sync test', new Date().toISOString(), await currentSha(path));
-  if (!r.ok) return explain(r);
+  try {
+    // The relay finds the current sha itself; the token path needs it up front.
+    await write(path, 'sync test', new Date().toISOString(), hasKey() ? undefined : await currentSha(path));
+  } catch (e) {
+    return e instanceof TypeError ? `通信エラー：${e.message}` : e.message;
+  }
   return 'OK：書き込みできます';
 }
 
@@ -138,7 +244,7 @@ function pending() {
 }
 
 export function hasPending() {
-  return hasToken() && pending().length > 0;
+  return isSetUp() && pending().length > 0;
 }
 
 async function putDay(date, json) {
@@ -148,13 +254,7 @@ async function putDay(date, json) {
   const rec = JSON.parse(json);
   const body = JSON.stringify({ device: st.deviceId, date, app: APP_VERSION, ...rec });
   const message = `progress ${date} (${rec.attempts.length})`;
-  let res = await put(path, message, body, c.shas[date]);
-  if (res.status === 409 || res.status === 422) {
-    // Our stored sha is stale or missing (e.g. after v13 cleared it) — fetch the current one and retry once.
-    res = await put(path, message, body, await currentSha(path));
-  }
-  if (!res.ok) throw new Error(await explain(res));
-  c.shas[date] = (await res.json()).content.sha;
+  c.shas[date] = await write(path, message, body, c.shas[date]);
   c.hashes[date] = hash(json);
   persist();
 }
@@ -162,7 +262,7 @@ async function putDay(date, json) {
 let running = null;
 
 export function syncNow() {
-  if (!hasToken()) return Promise.resolve({ ok: false, msg: NOT_SET });
+  if (!isSetUp()) return Promise.resolve({ ok: false, msg: NOT_SET });
   if (running) return running;
   if (!navigator.onLine) return Promise.resolve({ ok: false, msg: 'オフライン：つながったら自動で送ります' });
   running = (async () => {
@@ -176,7 +276,7 @@ export function syncNow() {
       const n = getState().log.length;
       return { ok: true, msg: todo.length ? `${todo.length}日分を送信しました（この端末の解答 ${n}問）` : `最新です（この端末の解答 ${n}問）` };
     } catch (e) {
-      // fetch itself throws (iOS: "Load failed") when the request never reached GitHub.
+      // fetch itself throws (iOS: "Load failed") when the request never reached the server.
       c.error = e instanceof TypeError ? `通信エラー：${e.message}` : e.message;
       persist();
       return { ok: false, msg: c.error };
@@ -194,7 +294,7 @@ let timer = 0;
 
 // Called after anything that records study; batches bursts of answers into one send.
 export function syncSoon(delay = 1500) {
-  if (!hasToken()) return;
+  if (!isSetUp()) return;
   clearTimeout(timer);
   timer = setTimeout(() => {
     if (hasPending()) syncNow();

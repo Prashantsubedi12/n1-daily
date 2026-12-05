@@ -38,7 +38,7 @@ const PHRASES = {
   試験当日: 'Exam day', 試験終了: 'Exam over', 本番まで: 'Exam in ', まだ: 'not yet',
   '一部の教材を読み込めませんでした。': "Some study files couldn't load.",
   '本日分はまだありません。問題集で練習できます。': "Today's set isn't ready yet. You can practise from the question bank.",
-  同期エラー: 'Sync error', '同期オフ：設定でトークンを入力': 'Sync off: add your token in Settings',
+  同期エラー: 'Sync error', '同期オフ：設定で同期キーを入力': 'Sync off: add your sync key in Settings',
   未同期: 'never', たった今: 'just now',
   '問題データを読み込めませんでした。接続を確認して、もう一度お試しください。': "Couldn't load the questions. Check your connection and try again.",
   再読み込み: 'Reload', 出題できる問題がありません: 'No questions available', 今日の復習はありません: 'Nothing to review today',
@@ -73,7 +73,14 @@ const PHRASES = {
   '録音をすべてダウンロード（電車・オフライン用）': 'Download all recordings (for offline / the train)',
   '録音の一覧を読み込み中…（オフラインでは端末の声を使います）': "Loading the recording list… (offline uses the phone's voice)",
   夜の問題作成と同期: 'Nightly questions & sync', '解答を送ると、夜のAIが間違いから翌日の問題を作ります。': "Send your answers and tonight's AI writes tomorrow's questions from your mistakes.",
-  トークン: 'Token', 接続テスト: 'Test connection', 今すぐ同期: 'Sync now', '確認中…': 'Checking…', '同期中…': 'Syncing…',
+  トークン: 'Token', 同期キー: 'Sync key', '合言葉（全端末で同じ）': 'Passphrase (same on every device)',
+  '全端末で同じ同期キーを1回入れるだけ。GitHubトークンはサーバーに1つだけ置くので、端末側で作り直す必要はありません。': 'Type the same sync key once on each device. The one GitHub token lives on the server, so devices never need a new token.',
+  '他の端末用リンクをコピー': 'Copy link for another device', '旧方式：この端末のGitHubトークン（予備）': 'Old way: this device’s GitHub token (backup)',
+  '同期キーがあればここは空でOK。サーバーが未設定のときだけ使います。': 'Leave empty if you have a sync key. Only used when the server isn’t set up.',
+  'コピーしました：他の端末でこのリンクを開くと同期キーが入ります': 'Copied: open this link on the other device to set its sync key',
+  '未設定：設定で同期キーを入れてください': 'Not set up: add your sync key in Settings',
+  '同期キーが違います：Vercel の SYNC_KEY と同じ合言葉を入れてください': 'Wrong sync key: use the same passphrase as SYNC_KEY on Vercel',
+  'サーバー未設定：Vercel に GITHUB_TOKEN と SYNC_KEY を入れてください': 'Server not set up: add GITHUB_TOKEN and SYNC_KEY on Vercel', 接続テスト: 'Test connection', 今すぐ同期: 'Sync now', '確認中…': 'Checking…', '同期中…': 'Syncing…',
   学習記録とバックアップ: 'Study record & backup', '記録はこの端末に保存されます。端末を移すときに使います。': 'Your record is saved on this device. Use this to move to another device.',
   バックアップを保存: 'Save backup', 復元方法: 'Restore mode', 現在の記録に追加: 'Add to current record', 記録と設定を置き換え: 'Replace record and settings',
   バックアップを読み込む: 'Load backup', 操作前の記録に戻す: 'Undo last restore/erase', 記録をすべて消す: 'Erase all records',
@@ -214,6 +221,7 @@ const PATTERNS = [
   [/^(\d+)日分を送信しました（この端末の解答 (\d+)問）$/, 'Sent $1 day(s) ($2 answers on this device)'],
   [/^最新です（この端末の解答 (\d+)問）$/, 'Up to date ($1 answers on this device)'],
   [/^OK：書き込みできます$/, 'OK: can write'],
+  [/^サーバーのGitHubトークンが無効です（(\d+)）：.*$/, 'The server’s GitHub token is invalid ($1): renew GITHUB_TOKEN on Vercel (nothing to do on this device)'],
 ];
 
 function agoEn(s) {

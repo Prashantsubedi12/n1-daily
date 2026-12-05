@@ -435,28 +435,41 @@ const flow = [
     await tap('#fbSend');
     await page.waitForFunction(() => document.querySelector('#fbStatus').textContent.includes('保存しました'));
   }),
-  step('設定: token-gated sync sends today’s file to the progress branch', async () => {
+  step('設定: the sync key sends today’s file through the server, never a GitHub token', async () => {
     await go('#/settings');
-    // Stand in for the GitHub API so the smoke test never writes to the real repo.
+    // Stand in for api/sync.js and the GitHub API so the smoke test never writes to the real repo.
     await page.evaluate(() => {
-      window.__puts = [];
+      window.__relay = [];
+      window.__github = [];
       const real = window.fetch;
       window.fetch = async (url, opts = {}) => {
-        if (!String(url).startsWith('https://api.github.com/')) return real(url, opts);
-        if (opts.method === 'PUT') {
-          window.__puts.push(String(url));
-          return new Response(JSON.stringify({ content: { sha: 'x' } }), { status: 201 });
+        const u = String(url);
+        if (u.startsWith('https://api.github.com/')) {
+          window.__github.push(u);
+          return new Response('{}', { status: 500 });
         }
-        return new Response('{}', { status: 404 });
+        if (!u.endsWith('/api/sync')) return real(url, opts);
+        window.__relay.push({ key: opts.headers['X-Sync-Key'], body: JSON.parse(opts.body) });
+        return new Response(JSON.stringify({ ok: true, sha: 'x' }), { status: 200 });
       };
     });
-    await page.type('#ghToken', 'github_pat_smoke');
+    await page.type('#syncKey', '  smoke-key ');
     await tap('#ghSync');
     await page.waitForFunction(() => /送信しました|最新です/.test(document.querySelector('#ghStatus').textContent));
-    const puts = await page.evaluate(() => window.__puts);
-    if (!puts.some(u => /contents\/progress\/\d{4}-\d{2}-\d{2}_[^/]+\.json$/.test(u))) throw new Error(`no day file sent: ${puts}`);
+    const { relay, github } = await page.evaluate(() => ({ relay: window.__relay, github: window.__github }));
+    if (github.length) throw new Error(`device called GitHub directly: ${github}`);
+    if (!relay.some(r => r.key === 'smoke-key' && /^progress\/\d{4}-\d{2}-\d{2}_[^/]+\.json$/.test(r.body.path))) throw new Error(`no day file sent: ${JSON.stringify(relay.map(r => r.body.path))}`);
     const backup = await page.evaluate(() => localStorage.getItem('n1daily.v1'));
-    if (backup.includes('github_pat_smoke')) throw new Error('token leaked into the progress state');
+    if (backup.includes('smoke-key')) throw new Error('sync key leaked into the progress state');
+    // The saved key shows as dots; focusing clears them so a paste replaces the key, and blurring restores them.
+    await go('#/');
+    await go('#/settings');
+    assert.equal(await page.$eval('#syncKey', el => el.value), '••••••••');
+    await page.focus('#syncKey');
+    assert.equal(await page.$eval('#syncKey', el => el.value), '');
+    await page.focus('#ghTest');
+    assert.equal(await page.$eval('#syncKey', el => el.value), '••••••••');
+    if (await page.$eval('#pairCopy', el => el.hidden)) throw new Error('pairing link button hidden with a key set');
     await go('#/');
     assert.match(await page.$eval('.sync-line', el => el.textContent), /同期：たった今/);
     await page.evaluate(() => localStorage.removeItem('n1daily.sync'));
