@@ -4315,7 +4315,7 @@
       "tags": [
         "～きらいがある"
       ],
-      "q": "彼は何でも自分一人で決めてしまう（　　）。",
+      "q": "彼女は物事を、つい悪いほうへ悪いほうへと考える（　　）。",
       "choices": [
         "きらいがある",
         "までもない",
@@ -4324,8 +4324,8 @@
       ],
       "answer": 0,
       "exp": "「〜きらいがある」＝よくない傾向がある（人の性質）。「おそれがある」は悪いことが起こる可能性。", "expR": "「〜きらいがある」＝よくない{傾向|けいこう}がある（{人|ひと}の{性質|せいしつ}）。「おそれがある」は{悪|わる}いことが{起|お}こる{可能|かのう}{性|せい}。",
-      "en": "He has a tendency to decide everything by himself.",
-      "enx": "〜きらいがある describes a person's undesirable tendency: 決めてしまうきらいがある. おそれがある is the trap: it means a bad event may happen (台風が上陸するおそれがある), not a habit. にかたくない means 'easy to imagine' (想像にかたくない). Habit → きらい; possible event → おそれ.",
+      "en": "She has a tendency to think the worst about everything.",
+      "enx": "〜きらいがある describes a person's undesirable tendency: 考えるきらいがある. おそれがある is the trap: it means a bad event may happen (台風が上陸するおそれがある), not a habit. にかたくない means 'easy to imagine' (想像にかたくない). Habit → きらい; possible event → おそれ.",
       "level": "N1"
     },
     {
