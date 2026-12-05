@@ -12,6 +12,9 @@ import { questList } from './quiz.js';
 import * as tts from './speech.js';
 import { progress, badges, XP, todayQuests } from './game.js';
 
+// What a saved secret (sync key, token) shows as in 設定.
+const DOTS = '••••••••';
+
 // ---------- 練習: by question type ----------
 
 export function viewPractice(view, runRound) {
@@ -284,12 +287,18 @@ export function viewSettings(view) {
     <section class="card form" id="syncCard">
       <div class="card-label">夜の問題作成と同期</div>
       <p class="small muted">解答を送ると、夜のAIが間違いから翌日の問題を作ります。</p>
-      <label class="field"><span>トークン</span><input id="ghToken" type="password" value="${sync.hasToken() ? '••••••••' : ''}" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <label class="field"><span>同期キー</span><input id="syncKey" class="secret" type="text" value="${sync.hasKey() ? DOTS : ''}" placeholder="合言葉（全端末で同じ）" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore></label>
+      <p class="small muted">全端末で同じ同期キーを1回入れるだけ。GitHubトークンはサーバーに1つだけ置くので、端末側で作り直す必要はありません。</p>
       <div class="row-btns">
         <button class="btn" id="ghTest">接続テスト</button>
         <button class="btn primary" id="ghSync">今すぐ同期</button>
       </div>
+      <button class="btn" id="pairCopy"${sync.hasKey() ? '' : ' hidden'}>他の端末用リンクをコピー</button>
       <p class="small muted" id="ghStatus" role="status">${syncStatus()}</p>
+      <details class="small"><summary>旧方式：この端末のGitHubトークン（予備）</summary>
+        <p class="small muted">同期キーがあればここは空でOK。サーバーが未設定のときだけ使います。</p>
+        <label class="field"><span>トークン</span><input id="ghToken" class="secret" type="text" value="${sync.hasToken() ? DOTS : ''}" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore></label>
+      </details>
     </section>
 
     <section class="card form">
@@ -345,14 +354,37 @@ export function viewSettings(view) {
     ]),
   );
 
-  // The field shows dots once a token is saved; only a newly typed value replaces it.
+  // A saved secret shows as dots. Focusing the field empties it, so a paste replaces the old value
+  // instead of being appended to the dots (and silently ignored, as before v28); leaving it empty
+  // without typing puts the dots back rather than erasing the saved value.
+  const secretField = (sel, has, save) => {
+    const el = $(sel);
+    el.addEventListener('focus', () => { if (el.value === DOTS) el.value = ''; });
+    el.addEventListener('blur', () => { if (!el.value.trim() && has()) el.value = DOTS; });
+    return () => {
+      const v = el.value.trim();
+      if (v && v !== DOTS && !v.startsWith('•')) save(v);
+    };
+  };
+  const saveKey = secretField('#syncKey', sync.hasKey, v => sync.setKey(v));
+  const saveToken = secretField('#ghToken', sync.hasToken, v => sync.setToken(v));
   const token = () => {
-    const v = $('#ghToken').value.trim();
-    if (v && !v.startsWith('•')) sync.setToken(v);
-    if (!v) sync.setToken('');
+    saveKey();
+    saveToken();
+    $('#pairCopy').hidden = !sync.hasKey();
   };
   const ghStatus = msg => { $('#ghStatus').textContent = msg; };
+  $('#syncKey').addEventListener('change', token);
   $('#ghToken').addEventListener('change', token);
+  $('#pairCopy').addEventListener('click', async () => {
+    const link = sync.pairLink(location.origin + location.pathname);
+    try {
+      await navigator.clipboard.writeText(link);
+      ghStatus('コピーしました：他の端末でこのリンクを開くと同期キーが入ります');
+    } catch {
+      ghStatus(link);
+    }
+  });
   $('#ghTest').addEventListener('click', async () => {
     token();
     ghStatus('確認中…');
@@ -452,7 +484,7 @@ export function viewFeedback(view) {
       <p class="small muted">使いにくい所・欲しい機能を書いてください。</p>
       <textarea id="fbText" rows="4" maxlength="1000" placeholder="例：読解の本文が長くて、問題に戻るのが大変"></textarea>
       <button class="btn primary wide" id="fbSend">送る</button>
-      <p class="small muted" id="fbStatus" role="status">${sync.hasToken() ? 'メモは夜の改善エージェントに届きます。' : '同期が未設定のため、メモはこの端末だけに保存されます。'}</p>
+      <p class="small muted" id="fbStatus" role="status">${sync.isSetUp() ? 'メモは夜の改善エージェントに届きます。' : '同期が未設定のため、メモはこの端末だけに保存されます。'}</p>
     </section>
 
     ${
@@ -480,7 +512,7 @@ export function viewFeedback(view) {
     addFeedback(text);
     $('#fbText').value = '';
     const err = getPersistenceError();
-    if (err || !sync.hasToken()) return void ($('#fbStatus').textContent = err || '端末に保存しました（同期は未設定）。');
+    if (err || !sync.isSetUp()) return void ($('#fbStatus').textContent = err || '端末に保存しました（同期は未設定）。');
     $('#fbStatus').textContent = '送信中…';
     const r = await sync.syncNow();
     $('#fbStatus').textContent = r.ok ? '送りました。今夜の改善エージェントが読みます。' : `保存しました。送信は後で再試行します（${r.msg}）`;

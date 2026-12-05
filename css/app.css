@@ -382,11 +382,13 @@ details.help > summary.card-label { color: var(--sub); margin: 0; min-height: 44
 
 /* ---------- settings ---------- */
 .form .field { display: flex; flex-direction: column; gap: 4px; margin: 10px 0; font-size: 0.9em; }
-.form input:not([type]), .form input[type="password"], .form select {
+.form input:not([type]), .form input[type="password"], .form input[type="text"], .form select {
   min-height: 44px; padding: 8px 12px; border-radius: 10px;
   border: 1px solid var(--line); background: var(--bg); font-size: 16px;
 }
 .form input[type="range"] { width: 100%; }
+/* Hide secrets without type=password, so iOS Keychain / password apps don't offer to fill or replace them. */
+.form input.secret { -webkit-text-security: disc; }
 .switch { display: flex; align-items: center; gap: 10px; margin: 10px 0; font-size: 0.92em; cursor: pointer; }
 .switch input { width: 22px; height: 22px; flex: none; }
 .help summary { cursor: pointer; color: var(--pri); font-size: 0.9em; margin-top: 6px; }

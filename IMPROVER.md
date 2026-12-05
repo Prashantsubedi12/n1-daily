@@ -40,9 +40,11 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
 - Never: add a runtime dependency or CDN; rename, move or remove the bottom tabs or the 今日のメニュー
   items (he studies on a train — the layout must stay familiar); change the meaning of stored fields
   (`log`, `events`, `feedback`, `learned`, `plans`, `settings`) — adding new optional fields is fine;
-  touch the token handling except to fix a bug; touch the `progress` branch; delete his data;
-  remove or break sync (js/sync.js) — without it the generator and you are blind (v13 did this by accident).
-  The token lives in its own localStorage key (`n1daily.sync`) and must never go into backups or the progress state.
+  touch the token/key handling except to fix a bug; touch the `progress` branch; delete his data;
+  remove or break sync (js/sync.js, api/sync.js) — without it the generator and you are blind (v13 did this by accident).
+  Since v28 devices hold only a 同期キー; the one GitHub token is the `GITHUB_TOKEN` env var on Vercel and api/sync.js
+  writes with it (key = `SYNC_KEY`). A device-side token is only a fallback. Key and token live in their own
+  localStorage key (`n1daily.sync`) and must never go into backups or the progress state.
 - Menus are English by default (js/i18n.js translates what is on screen; 設定 → 表示言語 switches back to 日本語).
   Any new UI text must get an English entry in js/i18n.js (PHRASES, or PATTERNS for text with numbers). Study content
   (questions, choices, passages, scripts, explanations) stays Japanese and must stay inside the CONTENT selectors.

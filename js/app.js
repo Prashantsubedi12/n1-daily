@@ -440,7 +440,7 @@ async function registerSW() {
 // One line on ホーム telling him whether tonight's generator will see today's answers.
 function syncLine() {
   const s = sync.syncInfo();
-  if (!s.configured) return '<a class="gear ng" href="#/settings">同期オフ：設定でトークンを入力</a>';
+  if (!s.configured) return '<a class="gear ng" href="#/settings">同期オフ：設定で同期キーを入力</a>';
   if (s.error) return `<span class="ng">同期エラー</span>`;
   return `同期：${s.last ? ago(s.last) : 'まだ'}`;
 }
@@ -456,6 +456,8 @@ function renderPersistenceStatus() {
 async function boot() {
   document.addEventListener('n1daily:persistence-error', renderPersistenceStatus);
   load();
+  // A pairing link (…/#pair=KEY from 設定 on another device) sets the sync key, then shows 設定.
+  if (sync.pairFromHash(location.hash)) history.replaceState(null, '', location.pathname + location.search + '#/settings');
   startI18n();
   renderPersistenceStatus();
   const st = getState();

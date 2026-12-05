@@ -2,6 +2,12 @@
   "note": "App updates shown in the app (意見・更新). Newest first. Written by the improver agent; see IMPROVER.md.",
   "entries": [
     {
+      "date": "2026-12-05",
+      "version": "v28",
+      "title": "同期はキー1つで全端末OKに",
+      "detail": "GitHubトークンはサーバー（Vercel）に1つだけ置き、端末には同期キー（合言葉）を1回入れるだけになりました。トークンを作り直すと他の端末の古いトークンが無効になり、毎日「認証エラー」になっていたのが原因でした。設定の「他の端末用リンクをコピー」で、もう1台もワンタップで設定できます。"
+    },
+    {
       "date": "2026-12-04",
       "version": "v27",
       "title": "読解を本番以上の難しさに",
