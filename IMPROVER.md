@@ -170,3 +170,11 @@ Reported questions (`Reported questions`) are NOT yours — the nightly generato
   12-char copy" for honban passages. Change 2: js/engine.js passageRound weights unseen opinion×4/long×3/integrated×3/mid×2,
   honban×3. npm test 38/0, validate OK, local + live smoke OK. Watch: whether the generator's 12-06 set passes the copy check
   first time, and his accuracy on honban passages (if still >85%, push harder).
+- 2026-12-05 v28 (agent, scheduled, night before the exam). Gate active (5 finished rounds, 90 answers, 55 min on 12-05).
+  Data: 言語知識 70% / 読解 79% / 聴解 79% (7 days); new trap 翻す→くつがえす ×2 plus fresh reading misses (頑な, 偽る, 発端,
+  遺憾, 賄う) and context misses (きっぱり, ずさん, うってつけ, いたわる). One change only, no app code (exam in ~10 h, keep the
+  app he uses on the train stable): ROUTINE.md 12-06 rule now targets those pairs + 〜を限りに/〜をふまえて/〜かいもなく,
+  swapping out older pairs to keep ~35. The 12-06 daily file did not exist yet when this ran (generator ~23:10 had not pushed).
+  npm test 38/0, validate OK, local smoke OK. First live smoke failed (意見・更新 save + sync steps, 30s timeouts, right after
+  the Pages build); re-run 1 min later with v28 confirmed live passed fully → treated as CDN lag, not reverted. Watch: if
+  live smoke fails right after a build again, add a short wait before it. After the exam: rounds still often left without an end.
