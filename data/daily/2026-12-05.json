@@ -11,7 +11,8 @@
     "追加練習（12/5 昼）：苦手語の新しい問題 59 問（漢字10・文脈14・言い換え6・用法3・文法12・並べ替え3・読解4）",
     "追加練習②（12/5 夜・本番形式）：言語知識 53 問（漢字8・文脈12・言い換え8・用法5・文法15・並べ替え5）。解説で「ワナの型」を説明",
     "追加練習③（12/5 夜・本番形式）：読解・文章の文法 15 問（文章の文法1・中文2・主張理解1・情報検索1・短文2）",
-    "追加練習④（12/5 夜・本番形式）：言語知識 46 問（漢字6・文脈10・言い換え6・用法4・文法15・並べ替え4）"
+    "追加練習④（12/5 夜・本番形式）：言語知識 46 問（漢字6・文脈10・言い換え6・用法4・文法15・並べ替え4）",
+    "追加練習⑤（12/5 夜・本番形式）：苦手な文脈・言い換え中心 38 問（文脈12・言い換え10・用法5・文法9・統合理解2）"
   ],
   "passages": [
     {
@@ -106,6 +107,14 @@
       "target": 150,
       "honban": true,
       "text": "社員各位\n来月一日より、社内の会議資料はすべて電子データで共有することになりました。これまでは会議のたびに大量の紙を印刷してきましたが、資源の節約と準備時間の短縮のため、この方針に切り替えます。資料は、会議の前日正午までに所定の共有フォルダに保存してください。当日の差し替えは混乱のもとになりますので、原則として認めません。なお、図面など画面上では確認しにくい資料に限り、必要な部数のみ印刷して配布しても構いません。その場合は、事前に総務部まで印刷部数をお知らせください。\n総務部"
+    },
+    {
+      "id": "rd-i15",
+      "kind": "integrated",
+      "title": "制服は必要か",
+      "target": 420,
+      "honban": true,
+      "text": "【A】\n近年、中学校や高校で制服を廃止し、服装を自由にする動きが少しずつ広がっている。服装は自己表現の一つであり、毎日何を着るかを自分で考えることは、主体性を育てる機会にもなるという考えからだ。確かに、制服には家庭による経済的な差を目立たなくする働きがあると言われる。しかし実際には、制服一式をそろえるだけでも数万円かかり、成長に合わせて買い直す負担は決して小さくない。また、性別によって服の形が決められていることに苦痛を感じる生徒もいる。毎日の服装を自分で選ぶ経験は、社会に出てから場面に応じた身なりを考える力にもつながるはずだ。一律に同じ服を着せる仕組みは、もはや時代に合わなくなっているのではないか。\n【B】\n制服を自由化すべきだという意見をよく耳にする。生徒が自分で服装を選ぶことに一定の意義があることは、私も否定しない。性別にかかわらず選べる制服を導入するなど、見直すべき点もあるだろう。ただ、自由化すれば、毎朝の服選びや流行の服をそろえる費用が、かえって家庭の負担になる場合もある。服装の違いが、生徒同士の比較やからかいのきっかけになることも心配だ。さらに、制服には、その学校の一員であるという意識や、登下校中の安全を地域の人々が見守りやすくなるといった、目に見えにくい役割もある。制服をなくすかどうかを一律に決めるのではなく、生徒や保護者が話し合い、学校ごとに望ましい形を探っていくことが大切ではないだろうか。"
     }
   ],
   "questions": [
@@ -4619,6 +4628,748 @@
       "expR": "{正|ただ}しい{順|じゅん}：{足|あし}の／けがの／{痛|いた}みを／ものともせず。★（2{番目|ばんめ}）は「けがの」。",
       "en": "Undaunted by the pain of her leg injury, she ran to the end.",
       "enx": "Nをものともせず means 'undaunted by N (a hardship)'. Build the noun phrase first: 足のけがの痛み (the pain of her leg injury), then を + ものともせず. Order: 足の, けがの, 痛みを, ものともせず. The ★ is in the second slot, so it is けがの. Trick: a chain of の-phrases goes from the general to the specific.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-210",
+      "type": "context",
+      "tags": [
+        "食い違う"
+      ],
+      "q": "事故の状況について、二人の証言が大きく（　　）いる。",
+      "choices": [
+        "行き違って",
+        "食い違って",
+        "入れ違って",
+        "擦れ違って"
+      ],
+      "answer": 1,
+      "exp": "「証言・意見が食い違う」＝内容が一致しない。「擦れ違う」は人や車がそばを通り過ぎる。", "expR": "「{証言|しょうげん}・{意見|いけん}が{食|く}い{違|ちが}う」＝{内容|ないよう}が{一致|いっち}しない。「{擦|す}れ{違|ちが}う」は{人|ひと}や{車|くるま}がそばを{通|とお}り{過|す}ぎる。",
+      "en": "The two witnesses' accounts of the accident differ greatly.",
+      "enx": "食い違う means two accounts or opinions don't match: 証言が食い違う. 擦れ違う is passing each other on a road, 入れ違う is one arriving as the other leaves, and 行き違う is letters or messages crossing. Trick: four 〜違う compounds; only 食い違う is about content not matching.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-211",
+      "type": "context",
+      "tags": [
+        "持ち越す"
+      ],
+      "q": "結論が出なかったため、この議題は次回に（　　）ことになった。",
+      "choices": [
+        "持ち越す",
+        "持ち出す",
+        "持ちこたえる",
+        "持ち寄る"
+      ],
+      "answer": 0,
+      "exp": "「次回に持ち越す」＝決着がつかず、次に回す。", "expR": "「{次回|じかい}に{持|も}ち{越|こ}す」＝{決着|けっちゃく}がつかず、{次|つぎ}に{回|まわ}す。",
+      "en": "Since no conclusion was reached, this item will be carried over to the next meeting.",
+      "enx": "持ち越す means carrying an unresolved matter over to a later time: 次回に持ち越す. 持ち出す is bringing up a topic or taking something out, 持ち寄る is everyone bringing something, and 持ちこたえる is holding out. Clue: 結論が出なかった + 次回に.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-212",
+      "type": "context",
+      "tags": [
+        "切実"
+      ],
+      "q": "過疎の村にとって、医師不足は（　　）な問題だ。",
+      "choices": [
+        "切迫",
+        "痛切",
+        "切実",
+        "深刻化"
+      ],
+      "answer": 2,
+      "exp": "「切実な問題」＝身にしみて重大で、差し迫った問題。", "expR": "「{切実|せつじつ}な{問題|もんだい}」＝{身|み}にしみて{重大|じゅうだい}で、{差|さ}し{迫|せま}った{問題|もんだい}。",
+      "en": "For depopulated villages, the doctor shortage is a pressing problem.",
+      "enx": "切実な問題 is a standard collocation for a problem felt keenly in daily life. 切迫 describes time or a situation closing in (事態が切迫している) and usually isn't used as 切迫な. 痛切 goes with feelings (痛切に感じる), and 深刻化 is a noun meaning 'getting worse', which can't take な. Trick: check which word actually forms 〜な問題.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-213",
+      "type": "context",
+      "tags": [
+        "裏付ける"
+      ],
+      "q": "新たに見つかった資料が、彼の説を（　　）結果となった。",
+      "choices": [
+        "裏をかく",
+        "裏付ける",
+        "裏返す",
+        "裏目に出る"
+      ],
+      "answer": 1,
+      "exp": "「説を裏付ける」＝証拠によって正しいと示す。", "expR": "「{説|せつ}を{裏付|うらづ}ける」＝{証拠|しょうこ}によって{正|ただ}しいと{示|しめ}す。",
+      "en": "Newly found documents ended up backing up his theory.",
+      "enx": "裏付ける means to back something up with evidence: 説を裏付ける, 証言を裏付ける. 裏目に出る (to backfire) can't take an object with を, 裏返す is to turn over, and 裏をかく is to outwit someone. Trick: four 裏 expressions; only 裏付ける takes 説を.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-214",
+      "type": "context",
+      "tags": [
+        "こぞって"
+      ],
+      "q": "新しい制度の導入に、住民は（　　）反対した。",
+      "choices": [
+        "まちまちに",
+        "おもむろに",
+        "こぞって",
+        "よってたかって"
+      ],
+      "answer": 2,
+      "exp": "「こぞって」＝みんなそろって、一人残らず。", "expR": "「こぞって」＝みんなそろって、{一|いち}{人|にん}{残|のこ}らず。",
+      "en": "The residents unanimously opposed introducing the new system.",
+      "enx": "こぞって means everyone together, all as one: こぞって反対する/参加する. まちまちに would mean each in a different way, the opposite. よってたかって is a group ganging up on one person, and おもむろに means slowly and deliberately. Clue: 住民は + 反対した as one group → こぞって.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-215",
+      "type": "context",
+      "tags": [
+        "見落とす"
+      ],
+      "q": "何度も確認したのに、大事な誤りを（　　）しまった。",
+      "choices": [
+        "見限って",
+        "見送って",
+        "見損なって",
+        "見落として"
+      ],
+      "answer": 3,
+      "exp": "「誤りを見落とす」＝注意していたのに気づかない。", "expR": "「{誤|あやま}りを{見落|みお}とす」＝{注意|ちゅうい}していたのに{気|き}づかない。",
+      "en": "Even though I checked many times, I overlooked an important error.",
+      "enx": "見落とす means failing to notice something while checking: 誤りを見落とす. 見送る is seeing someone off or putting a plan on hold, 見損なう is misjudging a person, and 見限る is giving up on someone. Clue: 何度も確認したのに → overlooked by accident.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-216",
+      "type": "context",
+      "tags": [
+        "いやおうなしに"
+      ],
+      "q": "グローバル化の波に、地方の小さな企業も（　　）巻き込まれている。",
+      "choices": [
+        "ことさらに",
+        "いやおうなしに",
+        "しいて",
+        "ひそかに"
+      ],
+      "answer": 1,
+      "exp": "「いやおうなしに」＝本人の意思に関係なく、どうしても。", "expR": "「いやおうなしに」＝{本人|ほんにん}の{意思|いし}に{関係|かんけい}なく、どうしても。",
+      "en": "Small regional companies too are being swept up in globalisation whether they like it or not.",
+      "enx": "いやおうなしに (否応なしに) means 'like it or not, without a choice': 巻き込まれる fits. ことさらに means deliberately or especially, ひそかに secretly, and しいて means 'if forced to'. Clue: a passive 巻き込まれている (dragged into) → no choice.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-217",
+      "type": "context",
+      "tags": [
+        "頭打ち"
+      ],
+      "q": "ここ数年、この商品の売り上げは（　　）の状態が続いている。",
+      "choices": [
+        "底値",
+        "頭打ち",
+        "下火",
+        "山場"
+      ],
+      "answer": 1,
+      "exp": "「頭打ち」＝伸びが止まり、それ以上上がらない状態。", "expR": "「{頭打|あたまう}ち」＝{伸|の}びが{止|と}まり、それ{以上|いじょう}{上|あ}がらない{状態|じょうたい}。",
+      "en": "For the past few years, sales of this product have plateaued.",
+      "enx": "頭打ち means growth hitting a ceiling: 売り上げが頭打ちになる. 山場 is the climax of an event, 底値 the bottom price, and 下火 a fading trend (人気が下火になる), which is close but means falling, not flat. Trick: 頭打ち = can't go up; 下火 = going down.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-218",
+      "type": "context",
+      "tags": [
+        "首をかしげる"
+      ],
+      "q": "彼の説明はつじつまが合わず、聞いていた人はみな（　　）。",
+      "choices": [
+        "首をすくめた",
+        "首を長くした",
+        "首をかしげた",
+        "首をつっこんだ"
+      ],
+      "answer": 2,
+      "exp": "「首をかしげる」＝疑問に思う、納得できない。", "expR": "「{首|くび}をかしげる」＝{疑問|ぎもん}に{思|おも}う、{納得|なっとく}できない。",
+      "en": "His explanation didn't add up, and everyone listening looked puzzled.",
+      "enx": "首をかしげる (tilting your head) means being puzzled or doubtful. 首をすくめる is shrinking back in fear or embarrassment, 首を長くする is waiting eagerly, and 首をつっこむ is poking your nose into something. Clue: つじつまが合わず (it didn't add up).",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-219",
+      "type": "context",
+      "tags": [
+        "手薄"
+      ],
+      "q": "年末は社員の多くが休むため、窓口が（　　）になりがちだ。",
+      "choices": [
+        "手狭",
+        "手軽",
+        "手薄",
+        "手近"
+      ],
+      "answer": 2,
+      "exp": "「手薄」＝人手や備えが少なく、不十分。", "expR": "「{手薄|てうす}」＝{人手|ひとで}や{備|そな}えが{少|すく}なく、{不十分|ふじゅうぶん}。",
+      "en": "At year-end many staff are off, so the counters tend to be short-handed.",
+      "enx": "手薄 means short of people or protection: 窓口が手薄になる, 警備が手薄だ. 手狭 is cramped (space), 手軽 easy, 手近 close at hand. Clue: 社員の多くが休む (many staff are off) → not enough hands.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-220",
+      "type": "context",
+      "tags": [
+        "ひしひし"
+      ],
+      "q": "試験が近づくにつれ、緊張感が（　　）と伝わってきた。",
+      "choices": [
+        "うずうず",
+        "ひしひし",
+        "すくすく",
+        "ちくちく"
+      ],
+      "answer": 1,
+      "exp": "「ひしひしと感じる・伝わる」＝強く身に迫って感じる。", "expR": "「ひしひしと{感|かん}じる・{伝|つた}わる」＝{強|つよ}く{身|み}に{迫|せま}って{感|かん}じる。",
+      "en": "As the exam approached, I could feel the tension keenly.",
+      "enx": "ひしひしと is used with 感じる / 伝わる for a feeling pressing in on you. すくすく is children growing healthily. ちくちく is a prickling pain, and うずうず is itching to do something. Clue: と伝わってきた.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-221",
+      "type": "context",
+      "tags": [
+        "滑り出し"
+      ],
+      "q": "新しい店は、開店から客が絶えず、順調な（　　）を見せている。",
+      "choices": [
+        "幕切れ",
+        "踏み切り",
+        "滑り出し",
+        "駆け出し"
+      ],
+      "answer": 2,
+      "exp": "「順調な滑り出し」＝物事のよい始まり。", "expR": "「{順調|じゅんちょう}な{滑|すべ}り{出|だ}し」＝{物事|ものごと}のよい{始|はじ}まり。",
+      "en": "The new shop has had a smooth start, with a steady stream of customers since opening.",
+      "enx": "滑り出し (a smooth glide off) is the set word for how a business or season starts: 順調な滑り出しを見せる. 幕切れ is the ending of something, the opposite. 踏み切り is a railway crossing or a decision, and 駆け出し is a beginner. Trick: the verb 見せる matches 滑り出し.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-222",
+      "type": "paraphrase",
+      "tags": [
+        "やみくもに"
+      ],
+      "q": "__やみくもに__勉強しても、成績はなかなか上がらない。",
+      "choices": [
+        "方法を考えずに",
+        "毎日休まずに",
+        "一人きりで",
+        "夜遅くまで"
+      ],
+      "answer": 0,
+      "exp": "やみくもに＝よく考えずに、むやみに。", "expR": "やみくもに＝よく{考|かんが}えずに、むやみに。",
+      "en": "Studying aimlessly won't raise your grades much.",
+      "enx": "やみくもに means blindly, without a plan or method. 毎日休まずに and 夜遅くまで describe effort or time, the trap: they fit 'studying hard', but not the meaning 'without thinking'.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-223",
+      "type": "paraphrase",
+      "tags": [
+        "つかの間"
+      ],
+      "q": "__つかの間__の休息を楽しんだ。",
+      "choices": [
+        "静かな",
+        "ほんの短い間",
+        "久しぶり",
+        "念願"
+      ],
+      "answer": 1,
+      "exp": "つかの間＝ほんの少しの時間。", "expR": "つかの{間|ま}＝ほんの{少|すこ}しの{時間|じかん}。",
+      "en": "I enjoyed a brief rest.",
+      "enx": "つかの間 (束の間) means a very short moment. 久しぶり (first in a long time) is the trap, because short rests often feel rare, but the word is about length, not frequency.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-224",
+      "type": "paraphrase",
+      "tags": [
+        "おおむね"
+      ],
+      "q": "計画は__おおむね__順調に進んでいる。",
+      "choices": [
+        "ようやく",
+        "だいたい",
+        "まったく",
+        "思ったより"
+      ],
+      "answer": 1,
+      "exp": "おおむね＝だいたい、おおよそ。", "expR": "おおむね＝だいたい、おおよそ。",
+      "en": "The plan is generally on track.",
+      "enx": "おおむね means 'for the most part, generally'. まったく is too strong, a degree trap, and ようやく (finally) and 思ったより (than expected) add ideas the word doesn't have.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-225",
+      "type": "paraphrase",
+      "tags": [
+        "ことさら"
+      ],
+      "q": "彼は自分の失敗を__ことさら__大げさに話した。",
+      "choices": [
+        "正直に",
+        "わざと",
+        "少しだけ",
+        "いつも"
+      ],
+      "answer": 1,
+      "exp": "ことさら＝わざと、特に。", "expR": "ことさら＝わざと、{特|とく}に。",
+      "en": "He deliberately exaggerated his own failure when talking about it.",
+      "enx": "ことさら (殊更) means deliberately, or especially. Here it's わざと. 正直に (honestly) clashes with 大げさに, and 少しだけ is the opposite degree.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-226",
+      "type": "paraphrase",
+      "tags": [
+        "にべもない"
+      ],
+      "q": "頼みに行ったが、__にべもなく__断られた。",
+      "choices": [
+        "丁寧に",
+        "まったく相手にされずに",
+        "申し訳なさそうに",
+        "少し考えてから"
+      ],
+      "answer": 1,
+      "exp": "にべもない＝愛想がなく、まったく取り合わない。", "expR": "にべもない＝{愛想|あいそ}がなく、まったく{取|と}り{合|あ}わない。",
+      "en": "I went to ask, but was flatly turned down.",
+      "enx": "にべもなく断る means refusing coldly, without any consideration. 丁寧に and 申し訳なさそうに describe a polite refusal, the opposite feel. Hook: にべ was a kind of glue; no glue = no stickiness, no warmth.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-227",
+      "type": "paraphrase",
+      "tags": [
+        "まちまち"
+      ],
+      "q": "参加者の意見は__まちまちだった__。",
+      "choices": [
+        "はっきりしなかった",
+        "みな同じだった",
+        "とても少なかった",
+        "人によって違っていた"
+      ],
+      "answer": 3,
+      "exp": "まちまち＝それぞれ違って、そろわない。", "expR": "まちまち＝それぞれ{違|ちが}って、そろわない。",
+      "en": "The participants' opinions varied.",
+      "enx": "まちまち means each one is different. 'All the same' is the opposite trap, and 'very few' is the meaning of まばら, the word you mixed it up with before. まちまち = varied; まばら = sparse.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-228",
+      "type": "paraphrase",
+      "tags": [
+        "一目置く"
+      ],
+      "q": "彼の知識には、専門家も__一目置いて__いる。",
+      "choices": [
+        "疑問を持って",
+        "注目し始めて",
+        "優れていると認めて",
+        "警戒して"
+      ],
+      "answer": 2,
+      "exp": "一目置く＝相手が自分より優れていると認め、敬意を払う。", "expR": "{一目|いちもく}{置|お}く＝{相手|あいて}が{自分|じぶん}より{優|すぐ}れていると{認|みと}め、{敬意|けいい}を{払|はら}う。",
+      "en": "Even experts respect his knowledge.",
+      "enx": "一目置く (from Go, giving a handicap stone) means acknowledging someone as superior. 注目し始めて (started paying attention) is the trap: 目 suggests looking, but the idiom is about respect, not attention.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-229",
+      "type": "paraphrase",
+      "tags": [
+        "ぎこちない"
+      ],
+      "q": "緊張のあまり、彼の挨拶は__ぎこちなかった__。",
+      "choices": [
+        "短かった",
+        "失礼だった",
+        "不自然だった",
+        "声が小さかった"
+      ],
+      "answer": 2,
+      "exp": "ぎこちない＝動作や話し方が滑らかでなく不自然。", "expR": "ぎこちない＝{動作|どうさ}や{話|はな}し{方|かた}が{滑|なめ}らかでなく{不自然|ふしぜん}。",
+      "en": "He was so nervous that his greeting was awkward.",
+      "enx": "ぎこちない means stiff and unnatural in movement or speech. 声が小さかった (quiet) and 短かった (short) are things a nervous greeting might also be, which is the trap: possible in the situation, but not the meaning.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-230",
+      "type": "paraphrase",
+      "tags": [
+        "いささか"
+      ],
+      "q": "その意見には__いささか__疑問がある。",
+      "choices": [
+        "少し",
+        "いつも",
+        "大いに",
+        "まったく"
+      ],
+      "answer": 0,
+      "exp": "いささか＝少し、わずかに。", "expR": "いささか＝{少|すこ}し、わずかに。",
+      "en": "I have some doubts about that opinion.",
+      "enx": "いささか means 'a little, somewhat', a formal softener. 大いに (greatly) is the opposite degree. N1 tests love degree adverbs: いささか (a little), すこぶる (very), いたって (extremely).",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-231",
+      "type": "paraphrase",
+      "tags": [
+        "うやむや"
+      ],
+      "q": "事件の責任は、__うやむやに__されたままだ。",
+      "choices": [
+        "明らかに",
+        "重大に",
+        "あいまいに",
+        "公平に"
+      ],
+      "answer": 2,
+      "exp": "うやむや＝はっきりさせないまま、あいまいにすること。", "expR": "うやむや＝はっきりさせないまま、あいまいにすること。",
+      "en": "Responsibility for the incident has been left vague.",
+      "enx": "うやむやにする means leaving something unclear so it fades away. 明らかに is the opposite. 公平に (fairly) is unrelated, and 重大に doesn't describe the vagueness.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-232",
+      "type": "usage",
+      "tags": [
+        "打ち明ける"
+      ],
+      "q": "打ち明ける",
+      "choices": [
+        "新しい商品の値段を、店頭のポスターで打ち明けた。",
+        "合格発表の日、掲示板で結果が打ち明けられた。",
+        "会議の最初に、司会者が今日の議題を打ち明けた。",
+        "長年隠していた悩みを、思い切って親友に打ち明けた。"
+      ],
+      "answer": 3,
+      "exp": "打ち明ける＝秘密や悩みを、信頼できる人に正直に話す。議題は「説明した」、値段は「知らせた」、結果は「発表された」。", "expR": "{打|う}ち{明|あ}ける＝{秘密|ひみつ}や{悩|なや}みを、{信頼|しんらい}できる{人|ひと}に{正直|しょうじき}に{話|はな}す。{議題|ぎだい}は「{説明|せつめい}した」、{値段|ねだん}は「{知|し}らせた」、{結果|けっか}は「{発表|はっぴょう}された」。",
+      "en": "I finally worked up the courage to confide my long-hidden worry to my best friend.",
+      "enx": "打ち明ける means to confide a secret or worry to someone you trust. Announcing an agenda (説明する), advertising prices (知らせる) and posting results (発表される) are public, so 打ち明ける doesn't fit. Test: is it a private secret told to one person?",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-233",
+      "type": "usage",
+      "tags": [
+        "こだわる"
+      ],
+      "q": "こだわる",
+      "choices": [
+        "駅前の工事にこだわって、バスが大幅に遅れた。",
+        "雨にこだわって、試合は来週に延期された。",
+        "母は風邪にこだわって、三日間寝込んでいた。",
+        "彼は素材にこだわって、野菜はすべて自分の畑で育てている。"
+      ],
+      "answer": 3,
+      "exp": "こだわる＝細かい点まで気にして、妥協しない。雨は「よって」、工事は「よって・影響で」、風邪は「かかって」。", "expR": "こだわる＝{細|こま}かい{点|てん}まで{気|き}にして、{妥協|だきょう}しない。{雨|あめ}は「よって」、{工事|こうじ}は「よって・{影響|えいきょう}で」、{風邪|かぜ}は「かかって」。",
+      "en": "He's particular about ingredients and grows all his vegetables in his own field.",
+      "enx": "こだわる means being particular about something and refusing to compromise: 素材にこだわる. The other sentences need a cause (雨によって, 工事の影響で) or 風邪にかかって. The trap is that 〜にこだわる looks like 〜によって; the subject of こだわる must be a person with a preference.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-234",
+      "type": "usage",
+      "tags": [
+        "ありふれる"
+      ],
+      "q": "ありふれる",
+      "choices": [
+        "喜びにありふれた彼の顔を見て、私もうれしくなった。",
+        "会場は人でありふれて、入ることもできなかった。",
+        "この川は、雨が降るとすぐに水がありふれる。",
+        "ありふれた話だが、その一言で人生が変わった。"
+      ],
+      "answer": 3,
+      "exp": "ありふれた＝どこにでもあって珍しくない。人が多いのは「あふれて」、喜びは「あふれた」。", "expR": "ありふれた＝どこにでもあって{珍|めずら}しくない。{人|ひと}が{多|おお}いのは「あふれて」、{喜|よろこ}びは「あふれた」。",
+      "en": "It's a commonplace story, but that one remark changed my life.",
+      "enx": "ありふれた means commonplace, found everywhere, and is almost always used as ありふれたN. The other sentences need あふれる (to overflow): 人であふれる, 喜びにあふれた, 水があふれる. Trick: ありふれる and あふれる look alike, but only あふれる means 'overflow'.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-235",
+      "type": "usage",
+      "tags": [
+        "まぎらわしい"
+      ],
+      "q": "まぎらわしい",
+      "choices": [
+        "彼はまぎらわしい性格で、すぐに人とけんかをする。",
+        "仕事がまぎらわしくて、昼ご飯を食べる時間もない。",
+        "このテレビは画面がまぎらわしくて、字がよく見えない。",
+        "この二つの薬は名前がまぎらわしいので、間違えないよう注意してください。"
+      ],
+      "answer": 3,
+      "exp": "まぎらわしい＝似ていて区別しにくい。仕事は「忙しくて」、性格は「怒りっぽい」、画面は「暗くて・ぼやけて」。", "expR": "まぎらわしい＝{似|に}ていて{区別|くべつ}しにくい。{仕事|しごと}は「{忙|いそが}しくて」、{性格|せいかく}は「{怒|おこ}りっぽい」、{画面|がめん}は「{暗|くら}くて・ぼやけて」。",
+      "en": "These two drugs have confusingly similar names, so be careful not to mix them up.",
+      "enx": "まぎらわしい means confusingly similar, easy to mistake for something else. Busy work is 忙しい (or わずらわしい for bothersome), a quick-tempered person is 怒りっぽい, and a blurry screen is ぼやけて. Trick: わずらわしい (bothersome) and まぎらわしい rhyme but differ.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-236",
+      "type": "usage",
+      "tags": [
+        "賄う"
+      ],
+      "q": "賄う",
+      "choices": [
+        "この施設の運営費は、すべて会員の会費で賄われている。",
+        "試験に落ちた友人を、優しい言葉で賄った。",
+        "壊れた椅子を、ひもで賄って使い続けた。",
+        "彼は病気の母を賄うために、毎晩遅くまで働いている。"
+      ],
+      "answer": 0,
+      "exp": "賄う＝必要な費用などを用意してまかなう。母は「養う」、椅子は「補修して・つくろって」、友人は「慰めた」。", "expR": "{賄|まかな}う＝{必要|ひつよう}な{費用|ひよう}などを{用意|ようい}してまかなう。{母|はは}は「{養|やしな}う」、{椅子|いす}は「{補修|ほしゅう}して・つくろって」、{友人|ゆうじん}は「{慰|なぐさ}めた」。",
+      "en": "This facility's running costs are entirely covered by members' fees.",
+      "enx": "賄う means covering costs with some source of money: 会費で賄う. Supporting your mother is 養う, the reading you once confused it with. Fixing a chair is つくろう, and comforting a friend is 慰める. Remember 賄 has 貝 (money).",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-237",
+      "type": "grammar",
+      "tags": [
+        "V（よ）うと（も）"
+      ],
+      "q": "どんなに反対されよう（　　）、私はこの道を進むつもりだ。",
+      "choices": [
+        "ものなら",
+        "とも",
+        "ものの",
+        "からには"
+      ],
+      "answer": 1,
+      "exp": "「Vようとも」＝たとえVしても（決意は変わらない）。", "expR": "「Vようとも」＝たとえVしても（{決意|けつい}は{変|か}わらない）。",
+      "en": "No matter how much I'm opposed, I intend to follow this path.",
+      "enx": "Vようと(も) means 'no matter how much V, still…', and どんなに is the usual partner. ようものなら means 'if you dare to (something terrible happens)', からには means 'since', and ものの means 'although', which can't follow the volitional form.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-238",
+      "type": "grammar",
+      "tags": [
+        "Vては"
+      ],
+      "q": "彼女は手紙を書い（　　）消し、また書いては消して、なかなか出せずにいる。",
+      "choices": [
+        "ても",
+        "ては",
+        "てから",
+        "たら"
+      ],
+      "answer": 1,
+      "exp": "「VてはV、VてはV」＝同じ動作を何度も繰り返す。", "expR": "「VてはV、VてはV」＝{同|おな}じ{動作|どうさ}を{何|なん}{度|ど}も{繰|く}り{返|かえ}す。",
+      "en": "She writes the letter and erases it, writes it again and erases it, and still can't send it.",
+      "enx": "VてはV is a repeated cycle: 書いては消し、書いては消し. The second half (書いては消して) shows the pattern, so the blank must match it with ては. たら, ても and てから don't express repetition.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-239",
+      "type": "grammar",
+      "tags": [
+        "でもあるまい"
+      ],
+      "q": "子どもでもある（　　）、自分のことは自分でしなさい。",
+      "choices": [
+        "まいと",
+        "まいか",
+        "まいし",
+        "まいに"
+      ],
+      "answer": 2,
+      "exp": "「Nでもあるまいし」＝Nではないのだから。", "expR": "「Nでもあるまいし」＝Nではないのだから。",
+      "en": "You're not a child, so take care of your own things.",
+      "enx": "Nでもあるまいし means 'it's not as if you were N', followed by advice or criticism, like じゃあるまいし in batch 3. まいか asks 'might it not be', まいに means 'though it surely isn't', and まいと means 'trying not to'. The command after it (しなさい) is the clue.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-240",
+      "type": "grammar",
+      "tags": [
+        "Vなくもない"
+      ],
+      "q": "そこまで言うなら、手伝ってあげ（　　）よ。",
+      "choices": [
+        "ないものか",
+        "なくもない",
+        "ずにすまない",
+        "ないまでもない"
+      ],
+      "answer": 1,
+      "exp": "「Vなくもない」＝しないわけではない＝してもいい（消極的な同意）。", "expR": "「Vなくもない」＝しないわけではない＝してもいい（{消極|しょうきょく}{的|てき}な{同意|どうい}）。",
+      "en": "If you insist that much, I suppose I could help you.",
+      "enx": "Vなくもない is a grudging yes: 'it's not that I won't'. そこまで言うなら (if you insist) leads naturally to reluctant agreement. ないものか is a wish ('isn't there some way to'), and the other two are not real patterns here. Double negative = weak yes again.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-241",
+      "type": "grammar",
+      "tags": [
+        "いざ～となると"
+      ],
+      "q": "普段は何でも話せるのに、（　　）本人を前にすると、言葉が出てこない。",
+      "choices": [
+        "いまさら",
+        "いずれ",
+        "いざ",
+        "いっそ"
+      ],
+      "answer": 2,
+      "exp": "「いざ〜となると・すると」＝実際にその場面になると。", "expR": "「いざ〜となると・すると」＝{実際|じっさい}にその{場面|ばめん}になると。",
+      "en": "I can usually talk about anything, but when it comes to actually facing the person, the words won't come.",
+      "enx": "いざ〜となると / すると means 'when it actually comes to it'. いずれ means 'sooner or later', いっそ 'might as well' and いまさら 'at this late stage'. The contrast 普段は…のに sets up いざ.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-242",
+      "type": "grammar",
+      "tags": [
+        "～を禁じ得ない"
+      ],
+      "q": "被害者の話を聞いて、加害者への怒りを（　　）。",
+      "choices": [
+        "禁じてならない",
+        "禁じ得ない",
+        "禁じかねる",
+        "禁じざるを得ない"
+      ],
+      "answer": 1,
+      "exp": "「Nを禁じ得ない」＝感情を抑えられない。", "expR": "「Nを{禁|きん}じ{得|え}ない」＝{感情|かんじょう}を{抑|おさ}えられない。",
+      "en": "Hearing the victim's story, I can't suppress my anger toward the perpetrator.",
+      "enx": "感情 + を禁じ得ない means you can't hold back an emotion (怒り, 涙, 同情). 禁じざるを得ない would mean 'have no choice but to forbid', the reverse. The other two aren't used. Learn it as a fixed set: 涙を禁じ得ない, 驚きを禁じ得ない.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-243",
+      "type": "grammar",
+      "tags": [
+        "～にたえない"
+      ],
+      "q": "最近のネット上の中傷は、読む（　　）ものが多い。",
+      "choices": [
+        "にほかならない",
+        "にかたくない",
+        "にたえない",
+        "に足る"
+      ],
+      "answer": 2,
+      "exp": "「Vにたえない」＝ひどくて〜していられない（見るに・聞くにたえない）。", "expR": "「Vにたえない」＝ひどくて〜していられない（{見|み}るに・{聞|き}くにたえない）。",
+      "en": "Much of the recent online abuse is too awful to read.",
+      "enx": "Vにたえない means something is so bad you can't bear to V: 読むにたえない, 見るにたえない. にかたくない means 'easy to (imagine)', に足る means 'worth V-ing', and にほかならない means 'nothing but'. Clue: 中傷 (abuse) is negative.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-244",
+      "type": "grammar",
+      "tags": [
+        "～までだ"
+      ],
+      "q": "電車がないなら、歩いて帰る（　　）。",
+      "choices": [
+        "しまつだ",
+        "きらいがある",
+        "までだ",
+        "ばかりだ"
+      ],
+      "answer": 2,
+      "exp": "「Vまでだ」＝ほかに方法がなければ、それをするだけだ（覚悟）。", "expR": "「Vまでだ」＝ほかに{方法|ほうほう}がなければ、それをするだけだ（{覚悟|かくご}）。",
+      "en": "If there are no trains, I'll simply walk home.",
+      "enx": "Vまでだ expresses calm resolve: 'then I'll just do V'. ばかりだ means 'keeps getting (worse)', しまつだ is a bad outcome, and きらいがある is a bad habit. Clue: 〜ないなら (if there's no other way).",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-245",
+      "type": "grammar",
+      "tags": [
+        "Vが最後"
+      ],
+      "q": "この森は、一度迷い込んだ（　　）、二度と出られないと言われている。",
+      "choices": [
+        "が最後",
+        "ものの",
+        "うえで",
+        "あげく"
+      ],
+      "answer": 0,
+      "exp": "「Vたが最後」＝一度Vしたら、もう取り返しがつかない。", "expR": "「Vたが{最後|さいご}」＝{一度|いちど}Vしたら、もう{取|と}り{返|かえ}しがつかない。",
+      "en": "They say that once you wander into this forest, you can never get out.",
+      "enx": "Vたが最後 means 'once you V, that's it, there's no going back'. ものの means 'although', うえで is 'after (doing it properly)', and あげく is 'after a long struggle, in the end'. Clue: 二度と出られない (never get out) → irreversible.",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-246",
+      "type": "reading",
+      "sub": "integrated",
+      "passage": "rd-i15",
+      "tags": [
+        "AとBの共通点"
+      ],
+      "q": "制服について、AとBに共通している考えはどれか。",
+      "choices": [
+        "今の制服のあり方には、改めたほうがよい点がある。",
+        "制服は、すべての学校で今すぐ廃止するべきだ。",
+        "制服をなくせば、家庭の経済的な負担は必ず軽くなる。",
+        "服装の違いは、生徒の間のいじめにつながりやすい。"
+      ],
+      "answer": 0,
+      "evidence": {
+        "quote": "性別にかかわらず選べる制服を導入するなど、見直すべき点もあるだろう。",
+        "distractors": {
+          "2": "Bは自由化で費用がかえって負担になる場合もあると述べている。「必ず」も言い過ぎ。",
+          "1": "Bは一律に決めるべきではないと述べている。Aも「今すぐ」とは言っていない。",
+          "3": "Bだけの心配で、Aは述べていない。"
+        }
+      },
+      "exp": "Aは「時代に合わなくなっている」、Bも「見直すべき点もある」と、今の制服に改善点があることは認めている。", "expR": "Aは「{時代|じだい}に{合|あ}わなくなっている」、Bも「{見直|みなお}すべき{点|てん}もある」と、{今|いま}の{制服|せいふく}に{改善|かいぜん}{点|てん}があることは{認|みと}めている。",
+      "en": "Both agree there are things about current uniforms that should change.",
+      "enx": "A argues uniforms are outdated (cost, gender-fixed designs). B opposes full abolition but still concedes 見直すべき点もある, such as gender-free options. So the shared view is that the current system has points to fix. Option 2 is A's argument with an extra 必ず, which B actually disputes; option 4 is B's worry only. In 統合理解, the shared point often hides in the concession of the opposing writer (B's ただ before).",
+      "level": "N1"
+    },
+    {
+      "id": "d1205-247",
+      "type": "reading",
+      "sub": "integrated",
+      "passage": "rd-i15",
+      "tags": [
+        "AとBの相違点"
+      ],
+      "q": "制服の費用について、AとBはどのように述べているか。",
+      "choices": [
+        "AもBも、費用の問題は話し合いで解決できると述べている。",
+        "Aは制服の費用は問題にならないとし、Bは制服が高すぎると述べている。",
+        "AもBも、制服があるほうが家庭の出費を抑えられると考えている。",
+        "Aは制服をそろえること自体が負担だとし、Bは自由化すると服の費用がかえってかさむ場合があるとしている。"
+      ],
+      "answer": 3,
+      "evidence": {
+        "quote": "毎朝の服選びや流行の服をそろえる費用が、かえって家庭の負担になる場合もある。",
+        "distractors": {
+          "2": "Aは制服一式の費用が負担だと述べており、制服で出費が抑えられるとは考えていない。",
+          "1": "逆。費用が負担だと言っているのはA。",
+          "0": "話し合いはBが学校の方針の決め方として述べているだけで、費用の話ではない。"
+        }
+      },
+      "exp": "Aは制服一式に数万円かかり買い直す負担が大きいと述べ、Bは自由化すると流行の服などの費用がかえって負担になる場合があると述べている。費用について反対の見方をしている。", "expR": "Aは{制服|せいふく}{一式|いっしき}に{数|すう}{万|まん}{円|えん}かかり{買|か}い{直|なお}す{負担|ふたん}が{大|おお}きいと{述|の}べ、Bは{自由|じゆう}{化|か}すると{流行|りゅうこう}の{服|ふく}などの{費用|ひよう}がかえって{負担|ふたん}になる{場合|ばあい}があると{述|の}べている。{費用|ひよう}について{反対|はんたい}の{見方|みかた}をしている。",
+      "en": "A says uniforms themselves are a burden; B says going free-dress can cost families more.",
+      "enx": "On cost, the writers disagree: A says a full uniform set costs tens of thousands of yen and must be rebought as kids grow, while B warns that free dress can raise costs (daily outfits, trendy clothes). Option 3 swaps the two writers, a classic 統合理解 trap. Option 4 attaches B's 'discuss it at each school' idea to cost, which B never does. Always check which writer said what.",
       "level": "N1"
     }
   ],
